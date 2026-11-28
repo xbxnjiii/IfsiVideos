@@ -1,36 +1,36 @@
 {
- "voice": "l-106-escarre-test-doigt.mp3",
- "duration": 44.8,
+ "voice": "p-106-escarre-test-doigt.wav",
+ "duration": 45.532,
  "sections": [
   {
    "id": "intro",
    "start": 0.0,
-   "end": 5.195
+   "end": 5.188
   },
   {
    "id": "geste",
-   "start": 6.006,
-   "end": 11.94
+   "start": 6.027,
+   "end": 11.964
   },
   {
    "id": "blanchit",
-   "start": 12.565,
-   "end": 21.171
+   "start": 12.77,
+   "end": 21.416
   },
   {
    "id": "rouge",
-   "start": 21.909,
-   "end": 31.858
+   "start": 22.269,
+   "end": 32.221
   },
   {
    "id": "foncee",
-   "start": 32.518,
-   "end": 39.08
+   "start": 33.105,
+   "end": 39.68
   },
   {
    "id": "fin",
-   "start": 39.767,
-   "end": 44.54
+   "start": 40.499,
+   "end": 45.28
   }
  ],
  "words": [
@@ -57,11 +57,11 @@
   {
    "text": "escarre,",
    "start": 1.56,
-   "end": 1.96
+   "end": 1.94
   },
   {
    "text": "ou",
-   "start": 1.96,
+   "start": 1.94,
    "end": 2.26
   },
   {
@@ -72,11 +72,11 @@
   {
    "text": "Un",
    "start": 3.04,
-   "end": 3.3
+   "end": 3.28
   },
   {
    "text": "seul",
-   "start": 3.3,
+   "start": 3.28,
    "end": 3.44
   },
   {
@@ -102,647 +102,647 @@
   {
    "text": "en",
    "start": 4.38,
-   "end": 4.6
+   "end": 4.58
   },
   {
    "text": "trois",
-   "start": 4.6,
+   "start": 4.58,
    "end": 4.78
   },
   {
    "text": "secondes.",
    "start": 4.78,
-   "end": 5.195
+   "end": 5.188
   },
   {
    "text": "Avec",
-   "start": 6.006,
+   "start": 6.027,
    "end": 6.3
   },
   {
    "text": "le",
    "start": 6.3,
-   "end": 6.54
+   "end": 6.56
   },
   {
    "text": "bout",
-   "start": 6.54,
-   "end": 6.62
+   "start": 6.56,
+   "end": 6.64
   },
   {
    "text": "du",
-   "start": 6.62,
-   "end": 6.88
+   "start": 6.64,
+   "end": 6.9
   },
   {
    "text": "doigt,",
-   "start": 6.88,
-   "end": 7.16
+   "start": 6.9,
+   "end": 7.2
   },
   {
    "text": "tu",
    "start": 7.32,
-   "end": 7.44
+   "end": 7.48
   },
   {
    "text": "appuies",
-   "start": 7.44,
-   "end": 7.72
+   "start": 7.48,
+   "end": 7.74
   },
   {
    "text": "sur",
-   "start": 7.72,
-   "end": 7.9
+   "start": 7.74,
+   "end": 7.92
   },
   {
    "text": "la",
-   "start": 7.9,
-   "end": 8.04
+   "start": 7.92,
+   "end": 8.06
   },
   {
    "text": "rougeur",
-   "start": 8.04,
-   "end": 8.44
+   "start": 8.06,
+   "end": 8.46
   },
   {
    "text": "pendant",
-   "start": 8.44,
-   "end": 8.76
+   "start": 8.46,
+   "end": 8.78
   },
   {
    "text": "trois",
-   "start": 8.76,
-   "end": 9.04
+   "start": 8.78,
+   "end": 9.06
   },
   {
    "text": "secondes.",
-   "start": 9.04,
-   "end": 9.8
+   "start": 9.06,
+   "end": 9.82
   },
   {
    "text": "Puis",
-   "start": 9.9,
-   "end": 10.08
+   "start": 9.92,
+   "end": 10.1
   },
   {
    "text": "tu",
-   "start": 10.08,
+   "start": 10.1,
    "end": 10.32
   },
   {
    "text": "relâches…",
    "start": 10.32,
-   "end": 10.96
+   "end": 10.84
   },
   {
    "text": "et",
-   "start": 10.96,
-   "end": 11.26
+   "start": 10.84,
+   "end": 11.28
   },
   {
    "text": "tu",
-   "start": 11.26,
-   "end": 11.48
+   "start": 11.28,
+   "end": 11.52
   },
   {
    "text": "regardes.",
-   "start": 11.48,
-   "end": 11.94
+   "start": 11.52,
+   "end": 11.964
   },
   {
    "text": "Si",
-   "start": 12.565,
-   "end": 12.78
-  },
-  {
-   "text": "la",
-   "start": 12.78,
+   "start": 12.77,
    "end": 12.98
   },
   {
-   "text": "peau",
+   "text": "la",
    "start": 12.98,
-   "end": 13.08
+   "end": 13.18
+  },
+  {
+   "text": "peau",
+   "start": 13.18,
+   "end": 13.3
   },
   {
    "text": "devient",
-   "start": 13.08,
-   "end": 13.4
+   "start": 13.3,
+   "end": 13.62
   },
   {
    "text": "blanche,",
-   "start": 13.4,
-   "end": 13.88
+   "start": 13.62,
+   "end": 14.1
   },
   {
    "text": "puis",
-   "start": 13.88,
-   "end": 14.18
-  },
-  {
-   "text": "rouge",
-   "start": 14.18,
+   "start": 14.1,
    "end": 14.38
   },
   {
-   "text": "à",
+   "text": "rouge",
    "start": 14.38,
-   "end": 14.54
+   "end": 14.58
+  },
+  {
+   "text": "à",
+   "start": 14.58,
+   "end": 14.76
   },
   {
    "text": "nouveau :",
-   "start": 14.54,
-   "end": 14.8
+   "start": 14.76,
+   "end": 15.0
   },
   {
    "text": "le",
-   "start": 15.36,
-   "end": 15.52
+   "start": 15.56,
+   "end": 15.7
   },
   {
    "text": "sang",
-   "start": 15.52,
-   "end": 15.6
+   "start": 15.7,
+   "end": 15.8
   },
   {
    "text": "circule",
-   "start": 15.6,
-   "end": 16.04
+   "start": 15.8,
+   "end": 16.26
   },
   {
    "text": "encore",
-   "start": 16.04,
-   "end": 16.38
+   "start": 16.26,
+   "end": 16.58
   },
   {
    "text": "dans",
-   "start": 16.38,
-   "end": 16.52
+   "start": 16.58,
+   "end": 16.72
   },
   {
    "text": "les",
-   "start": 16.52,
-   "end": 16.68
+   "start": 16.72,
+   "end": 16.88
   },
   {
    "text": "petits",
-   "start": 16.68,
-   "end": 16.9
+   "start": 16.88,
+   "end": 17.12
   },
   {
    "text": "vaisseaux.",
-   "start": 16.9,
-   "end": 17.48
+   "start": 17.12,
+   "end": 17.72
   },
   {
    "text": "Ce",
-   "start": 17.6,
-   "end": 17.74
-  },
-  {
-   "text": "n'est",
-   "start": 17.74,
+   "start": 17.8,
    "end": 17.94
   },
   {
-   "text": "pas",
+   "text": "n'est",
    "start": 17.94,
-   "end": 18.14
+   "end": 18.12
+  },
+  {
+   "text": "pas",
+   "start": 18.12,
+   "end": 18.34
   },
   {
    "text": "encore",
-   "start": 18.14,
-   "end": 18.4
+   "start": 18.34,
+   "end": 18.6
   },
   {
    "text": "une",
-   "start": 18.4,
-   "end": 18.64
+   "start": 18.6,
+   "end": 18.84
   },
   {
    "text": "escarre :",
-   "start": 18.64,
-   "end": 18.96
+   "start": 18.84,
+   "end": 19.18
   },
   {
    "text": "on",
-   "start": 19.24,
-   "end": 19.5
+   "start": 19.46,
+   "end": 19.72
   },
   {
    "text": "soulage",
-   "start": 19.5,
-   "end": 19.8
+   "start": 19.72,
+   "end": 20.02
   },
   {
    "text": "l'appui,",
-   "start": 19.8,
-   "end": 20.38
+   "start": 20.02,
+   "end": 20.6
   },
   {
    "text": "et",
-   "start": 20.38,
-   "end": 20.64
+   "start": 20.6,
+   "end": 20.84
   },
   {
    "text": "on",
-   "start": 20.64,
-   "end": 20.86
+   "start": 20.84,
+   "end": 21.08
   },
   {
    "text": "surveille.",
-   "start": 20.86,
-   "end": 21.171
+   "start": 21.08,
+   "end": 21.416
   },
   {
    "text": "Si",
-   "start": 21.909,
-   "end": 22.16
+   "start": 22.269,
+   "end": 22.52
   },
   {
    "text": "elle",
-   "start": 22.16,
-   "end": 22.32
+   "start": 22.52,
+   "end": 22.7
   },
   {
    "text": "reste",
-   "start": 22.32,
-   "end": 22.68
+   "start": 22.7,
+   "end": 23.02
   },
   {
    "text": "rouge :",
-   "start": 22.68,
-   "end": 23.04
+   "start": 23.02,
+   "end": 23.4
   },
   {
    "text": "le",
-   "start": 23.52,
-   "end": 23.7
+   "start": 23.9,
+   "end": 24.06
   },
   {
    "text": "sang",
-   "start": 23.7,
-   "end": 23.82
+   "start": 24.06,
+   "end": 24.18
   },
   {
    "text": "est",
-   "start": 23.82,
-   "end": 24.08
+   "start": 24.18,
+   "end": 24.44
   },
   {
    "text": "sorti",
-   "start": 24.08,
-   "end": 24.36
+   "start": 24.44,
+   "end": 24.72
   },
   {
    "text": "des",
-   "start": 24.36,
-   "end": 24.54
+   "start": 24.72,
+   "end": 24.9
   },
   {
    "text": "petits",
-   "start": 24.54,
-   "end": 24.82
+   "start": 24.9,
+   "end": 25.18
   },
   {
    "text": "vaisseaux",
-   "start": 24.82,
-   "end": 25.16
+   "start": 25.18,
+   "end": 25.52
   },
   {
    "text": "abîmés,",
-   "start": 25.16,
-   "end": 25.66
+   "start": 25.52,
+   "end": 26.02
   },
   {
    "text": "et",
-   "start": 25.66,
-   "end": 25.84
+   "start": 26.02,
+   "end": 26.2
   },
   {
    "text": "ton",
-   "start": 25.84,
-   "end": 26.04
+   "start": 26.2,
+   "end": 26.4
   },
   {
    "text": "doigt",
-   "start": 26.04,
-   "end": 26.16
+   "start": 26.4,
+   "end": 26.52
   },
   {
    "text": "ne",
-   "start": 26.16,
-   "end": 26.32
+   "start": 26.52,
+   "end": 26.68
   },
   {
    "text": "peut",
-   "start": 26.32,
-   "end": 26.48
+   "start": 26.68,
+   "end": 26.84
   },
   {
    "text": "plus",
-   "start": 26.48,
-   "end": 26.72
+   "start": 26.84,
+   "end": 27.08
   },
   {
    "text": "le",
-   "start": 26.72,
-   "end": 26.88
+   "start": 27.08,
+   "end": 27.24
   },
   {
    "text": "chasser.",
-   "start": 26.88,
-   "end": 27.2
+   "start": 27.24,
+   "end": 27.54
   },
   {
    "text": "C'est",
-   "start": 27.6,
-   "end": 27.78
+   "start": 27.54,
+   "end": 28.18
   },
   {
    "text": "une",
-   "start": 27.78,
-   "end": 27.96
+   "start": 28.18,
+   "end": 28.32
   },
   {
    "text": "escarre",
-   "start": 27.96,
-   "end": 28.24
+   "start": 28.32,
+   "end": 28.58
   },
   {
    "text": "de",
-   "start": 28.24,
-   "end": 28.48
+   "start": 28.58,
+   "end": 28.8
   },
   {
    "text": "stade",
-   "start": 28.48,
-   "end": 28.72
+   "start": 28.8,
+   "end": 29.08
   },
   {
    "text": "1 :",
-   "start": 28.72,
-   "end": 28.96
+   "start": 29.08,
+   "end": 29.32
   },
   {
    "text": "la",
-   "start": 28.96,
-   "end": 29.42
-  },
-  {
-   "text": "peau",
-   "start": 29.42,
-   "end": 29.58
-  },
-  {
-   "text": "est",
-   "start": 29.58,
+   "start": 29.7,
    "end": 29.82
   },
   {
-   "text": "intacte,",
+   "text": "peau",
    "start": 29.82,
-   "end": 30.34
+   "end": 29.94
+  },
+  {
+   "text": "est",
+   "start": 29.94,
+   "end": 30.18
+  },
+  {
+   "text": "intacte,",
+   "start": 30.18,
+   "end": 30.68
   },
   {
    "text": "mais",
-   "start": 30.42,
-   "end": 30.52
+   "start": 30.68,
+   "end": 30.84
   },
   {
    "text": "les",
-   "start": 30.52,
-   "end": 30.72
+   "start": 30.84,
+   "end": 31.06
   },
   {
    "text": "tissus",
-   "start": 30.72,
-   "end": 31.0
+   "start": 31.06,
+   "end": 31.34
   },
   {
    "text": "sont",
-   "start": 31.0,
-   "end": 31.18
+   "start": 31.34,
+   "end": 31.52
   },
   {
    "text": "déjà",
-   "start": 31.18,
-   "end": 31.6
+   "start": 31.52,
+   "end": 31.92
   },
   {
    "text": "touchés.",
-   "start": 31.6,
-   "end": 31.858
+   "start": 31.92,
+   "end": 32.221
   },
   {
    "text": "Sur",
-   "start": 32.518,
-   "end": 32.78
+   "start": 33.105,
+   "end": 33.36
   },
   {
    "text": "une",
-   "start": 32.78,
-   "end": 32.94
+   "start": 33.36,
+   "end": 33.52
   },
   {
    "text": "peau",
-   "start": 32.94,
-   "end": 33.1
+   "start": 33.52,
+   "end": 33.68
   },
   {
    "text": "foncée,",
-   "start": 33.1,
-   "end": 33.62
+   "start": 33.68,
+   "end": 34.22
   },
   {
    "text": "la",
-   "start": 33.8,
-   "end": 33.9
+   "start": 34.4,
+   "end": 34.48
   },
   {
    "text": "rougeur",
-   "start": 33.9,
-   "end": 34.2
+   "start": 34.48,
+   "end": 34.78
   },
   {
    "text": "se",
-   "start": 34.2,
-   "end": 34.38
+   "start": 34.78,
+   "end": 34.96
   },
   {
    "text": "voit",
-   "start": 34.38,
-   "end": 34.5
+   "start": 34.96,
+   "end": 35.08
   },
   {
    "text": "mal.",
-   "start": 34.5,
-   "end": 34.8
+   "start": 35.08,
+   "end": 35.4
   },
   {
    "text": "Cherche",
-   "start": 35.26,
-   "end": 35.5
+   "start": 35.82,
+   "end": 36.08
   },
   {
    "text": "plutôt",
-   "start": 35.5,
-   "end": 35.78
-  },
-  {
-   "text": "une",
-   "start": 35.78,
-   "end": 35.92
-  },
-  {
-   "text": "zone",
-   "start": 35.92,
-   "end": 36.14
-  },
-  {
-   "text": "plus",
-   "start": 36.14,
+   "start": 36.08,
    "end": 36.36
   },
   {
-   "text": "foncée,",
+   "text": "une",
    "start": 36.36,
-   "end": 36.84
+   "end": 36.5
+  },
+  {
+   "text": "zone",
+   "start": 36.5,
+   "end": 36.72
   },
   {
    "text": "plus",
-   "start": 37.02,
-   "end": 37.24
+   "start": 36.72,
+   "end": 36.96
   },
   {
-   "text": "chaude,",
-   "start": 37.24,
-   "end": 37.52
+   "text": "foncée,",
+   "start": 36.96,
+   "end": 37.44
   },
   {
-   "text": "ou",
-   "start": 37.52,
+   "text": "plus",
+   "start": 37.62,
    "end": 37.82
   },
   {
-   "text": "plus",
+   "text": "chaude,",
    "start": 37.82,
-   "end": 38.02
+   "end": 38.1
+  },
+  {
+   "text": "ou",
+   "start": 38.1,
+   "end": 38.38
+  },
+  {
+   "text": "plus",
+   "start": 38.38,
+   "end": 38.6
   },
   {
    "text": "dure",
-   "start": 38.02,
-   "end": 38.28
+   "start": 38.6,
+   "end": 38.88
   },
   {
    "text": "que",
-   "start": 38.28,
-   "end": 38.46
+   "start": 38.88,
+   "end": 39.04
   },
   {
    "text": "la",
-   "start": 38.46,
-   "end": 38.62
+   "start": 39.04,
+   "end": 39.2
   },
   {
    "text": "peau",
-   "start": 38.62,
-   "end": 38.78
+   "start": 39.2,
+   "end": 39.34
   },
   {
    "text": "autour.",
-   "start": 38.78,
-   "end": 39.08
+   "start": 39.34,
+   "end": 39.68
   },
   {
    "text": "Et",
-   "start": 39.767,
-   "end": 39.94
+   "start": 40.499,
+   "end": 40.66
   },
   {
    "text": "si",
-   "start": 39.94,
-   "end": 40.06
+   "start": 40.66,
+   "end": 40.8
   },
   {
    "text": "on",
-   "start": 40.06,
-   "end": 40.16
+   "start": 40.8,
+   "end": 40.9
   },
   {
    "text": "ne",
-   "start": 40.16,
-   "end": 40.26
+   "start": 40.9,
+   "end": 41.0
   },
   {
    "text": "fait",
-   "start": 40.26,
-   "end": 40.34
+   "start": 41.0,
+   "end": 41.08
   },
   {
    "text": "rien ?",
-   "start": 40.34,
-   "end": 40.6
+   "start": 41.08,
+   "end": 41.38
   },
   {
    "text": "L'escarre",
-   "start": 40.6,
-   "end": 41.44
+   "start": 41.38,
+   "end": 42.18
   },
   {
    "text": "s'aggrave,",
-   "start": 41.44,
-   "end": 42.04
+   "start": 42.18,
+   "end": 42.76
   },
   {
    "text": "en",
-   "start": 42.04,
-   "end": 42.3
-  },
-  {
-   "text": "quatre",
-   "start": 42.3,
-   "end": 42.66
-  },
-  {
-   "text": "stades.",
-   "start": 42.66,
+   "start": 42.76,
    "end": 43.04
   },
   {
+   "text": "quatre",
+   "start": 43.04,
+   "end": 43.4
+  },
+  {
+   "text": "stades.",
+   "start": 43.4,
+   "end": 43.76
+  },
+  {
    "text": "On",
-   "start": 43.36,
-   "end": 43.44
+   "start": 44.08,
+   "end": 44.16
   },
   {
    "text": "les",
-   "start": 43.44,
-   "end": 43.6
+   "start": 44.16,
+   "end": 44.34
   },
   {
    "text": "voit",
-   "start": 43.6,
-   "end": 43.68
+   "start": 44.34,
+   "end": 44.4
   },
   {
    "text": "dans",
-   "start": 43.68,
-   "end": 43.84
+   "start": 44.4,
+   "end": 44.58
   },
   {
    "text": "la",
-   "start": 43.84,
-   "end": 44.04
+   "start": 44.58,
+   "end": 44.76
   },
   {
    "text": "prochaine",
-   "start": 44.04,
-   "end": 44.26
+   "start": 44.76,
+   "end": 45.0
   },
   {
    "text": "vidéo !",
-   "start": 44.26,
-   "end": 44.54
+   "start": 45.0,
+   "end": 45.28
   }
  ]
 }
