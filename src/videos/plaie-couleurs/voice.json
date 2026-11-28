@@ -1,613 +1,613 @@
 {
- "voice": "voix.wav (tts_voix.py)",
- "duration": 48.734,
+ "voice": "l-108-plaie-couleurs.mp3",
+ "duration": 43.44,
  "sections": [
   {
    "id": "intro",
-   "start": 0.072,
-   "end": 6.263
+   "start": 0.0,
+   "end": 6.02
   },
   {
    "id": "noir",
-   "start": 7.213,
-   "end": 14.488
+   "start": 6.561,
+   "end": 13.963
   },
   {
    "id": "jaune",
-   "start": 15.443,
-   "end": 22.08
+   "start": 14.378,
+   "end": 20.96
   },
   {
    "id": "rouge",
-   "start": 23.061,
-   "end": 30.861
+   "start": 21.36,
+   "end": 28.677
   },
   {
    "id": "rose",
-   "start": 31.843,
-   "end": 38.468
+   "start": 28.942,
+   "end": 35.22
   },
   {
    "id": "fin",
-   "start": 39.424,
-   "end": 48.386
+   "start": 35.488,
+   "end": 43.22
   }
  ],
  "words": [
   {
    "text": "Noir,",
-   "start": 0.072,
-   "end": 0.505
+   "start": 0.0,
+   "end": 0.64
   },
   {
    "text": "jaune,",
-   "start": 0.733,
-   "end": 1.106
+   "start": 0.78,
+   "end": 1.24
   },
   {
    "text": "rouge,",
-   "start": 1.37,
-   "end": 1.743
+   "start": 1.5,
+   "end": 1.7
   },
   {
-   "text": "rose :",
-   "start": 2.019,
-   "end": 2.392
+   "text": "rose :",
+   "start": 2.02,
+   "end": 2.34
   },
   {
    "text": "la",
-   "start": 2.692,
-   "end": 2.752
+   "start": 2.82,
+   "end": 2.9
   },
   {
    "text": "couleur",
-   "start": 2.752,
-   "end": 3.017
+   "start": 2.9,
+   "end": 3.14
   },
   {
    "text": "d'une",
-   "start": 3.017,
-   "end": 3.197
+   "start": 3.14,
+   "end": 3.52
   },
   {
    "text": "plaie",
-   "start": 3.197,
-   "end": 3.377
+   "start": 3.52,
+   "end": 3.68
   },
   {
    "text": "te",
-   "start": 3.377,
-   "end": 3.498
+   "start": 3.68,
+   "end": 3.84
   },
   {
    "text": "dit",
-   "start": 3.498,
-   "end": 3.618
+   "start": 3.84,
+   "end": 4.04
   },
   {
    "text": "quel",
-   "start": 3.618,
-   "end": 3.774
+   "start": 4.04,
+   "end": 4.22
   },
   {
    "text": "soin",
-   "start": 3.774,
-   "end": 3.954
+   "start": 4.22,
+   "end": 4.54
   },
   {
    "text": "faire.",
-   "start": 3.954,
-   "end": 4.375
+   "start": 4.54,
+   "end": 4.8
   },
   {
    "text": "Tu",
-   "start": 4.713,
-   "end": 4.857
+   "start": 5.08,
+   "end": 5.22
   },
   {
    "text": "la",
-   "start": 4.857,
-   "end": 4.941
+   "start": 5.22,
+   "end": 5.44
   },
   {
    "text": "connais,",
-   "start": 4.941,
-   "end": 5.325
+   "start": 5.44,
+   "end": 5.58
   },
   {
    "text": "cette",
-   "start": 5.626,
-   "end": 5.83
+   "start": 5.58,
+   "end": 5.8
   },
   {
-   "text": "règle ?",
-   "start": 5.83,
-   "end": 6.263
+   "text": "règle ?",
+   "start": 5.8,
+   "end": 6.02
   },
   {
-   "text": "Noir :",
-   "start": 7.213,
-   "end": 7.65
+   "text": "Noir :",
+   "start": 6.561,
+   "end": 7.28
   },
   {
    "text": "c'est",
-   "start": 8.013,
-   "end": 8.125
+   "start": 7.48,
+   "end": 7.56
   },
   {
    "text": "la",
-   "start": 8.125,
-   "end": 8.2
+   "start": 7.56,
+   "end": 7.74
   },
   {
    "text": "nécrose,",
-   "start": 8.2,
-   "end": 8.763
+   "start": 7.74,
+   "end": 8.24
   },
   {
    "text": "un",
-   "start": 9.0,
-   "end": 9.037
+   "start": 8.5,
+   "end": 8.64
   },
   {
    "text": "tissu",
-   "start": 9.037,
-   "end": 9.363
+   "start": 8.64,
+   "end": 9.0
   },
   {
    "text": "mort,",
-   "start": 9.363,
-   "end": 9.688
+   "start": 9.0,
+   "end": 9.36
   },
   {
    "text": "sec",
-   "start": 9.9,
-   "end": 10.137
+   "start": 9.56,
+   "end": 9.76
   },
   {
    "text": "et",
-   "start": 10.137,
-   "end": 10.188
+   "start": 9.76,
+   "end": 10.1
   },
   {
    "text": "dur.",
-   "start": 10.188,
-   "end": 10.6
+   "start": 10.1,
+   "end": 10.34
   },
   {
    "text": "Il",
-   "start": 10.963,
-   "end": 11.175
+   "start": 10.74,
+   "end": 10.92
   },
   {
    "text": "empêche",
-   "start": 11.175,
-   "end": 11.488
+   "start": 10.92,
+   "end": 11.18
   },
   {
    "text": "la",
-   "start": 11.488,
-   "end": 11.588
+   "start": 11.18,
+   "end": 11.4
   },
   {
    "text": "plaie",
-   "start": 11.588,
-   "end": 11.75
+   "start": 11.4,
+   "end": 11.46
   },
   {
    "text": "de",
-   "start": 11.75,
-   "end": 11.85
+   "start": 11.46,
+   "end": 11.64
   },
   {
-   "text": "guérir :",
-   "start": 11.85,
-   "end": 12.288
+   "text": "guérir :",
+   "start": 11.64,
+   "end": 12.08
   },
   {
    "text": "il",
-   "start": 12.637,
-   "end": 12.713
+   "start": 12.32,
+   "end": 12.46
   },
   {
    "text": "faut",
-   "start": 12.713,
-   "end": 12.838
+   "start": 12.46,
+   "end": 12.56
   },
   {
    "text": "l'enlever,",
-   "start": 12.838,
-   "end": 13.338
+   "start": 12.56,
+   "end": 13.04
   },
   {
    "text": "c'est",
-   "start": 13.625,
-   "end": 13.725
+   "start": 13.18,
+   "end": 13.36
   },
   {
    "text": "la",
-   "start": 13.725,
-   "end": 13.812
+   "start": 13.36,
+   "end": 13.54
   },
   {
    "text": "détersion.",
-   "start": 13.812,
-   "end": 14.488
+   "start": 13.54,
+   "end": 13.963
   },
   {
-   "text": "Jaune :",
-   "start": 15.443,
-   "end": 15.905
+   "text": "Jaune :",
+   "start": 14.378,
+   "end": 14.96
   },
   {
    "text": "c'est",
-   "start": 16.218,
-   "end": 16.343
+   "start": 15.2,
+   "end": 15.32
   },
   {
    "text": "la",
-   "start": 16.343,
-   "end": 16.443
+   "start": 15.32,
+   "end": 15.54
   },
   {
    "text": "fibrine,",
-   "start": 16.443,
-   "end": 16.968
+   "start": 15.54,
+   "end": 16.02
   },
   {
    "text": "une",
-   "start": 17.268,
-   "end": 17.343
+   "start": 16.18,
+   "end": 16.34
   },
   {
    "text": "couche",
-   "start": 17.343,
-   "end": 17.605
+   "start": 16.34,
+   "end": 16.68
   },
   {
    "text": "molle",
-   "start": 17.605,
-   "end": 17.843
+   "start": 16.68,
+   "end": 16.98
   },
   {
    "text": "et",
-   "start": 17.843,
-   "end": 17.893
+   "start": 16.98,
+   "end": 17.24
   },
   {
    "text": "collante.",
-   "start": 17.893,
-   "end": 18.48
+   "start": 17.24,
+   "end": 17.62
   },
   {
    "text": "Elle",
-   "start": 18.818,
-   "end": 19.018
+   "start": 18.0,
+   "end": 18.16
   },
   {
    "text": "aussi",
-   "start": 19.018,
-   "end": 19.242
+   "start": 18.16,
+   "end": 18.44
   },
   {
    "text": "freine",
-   "start": 19.242,
-   "end": 19.505
+   "start": 18.44,
+   "end": 18.64
   },
   {
    "text": "la",
-   "start": 19.505,
-   "end": 19.593
+   "start": 18.64,
+   "end": 18.82
   },
   {
-   "text": "cicatrisation :",
-   "start": 19.593,
-   "end": 20.505
+   "text": "cicatrisation :",
+   "start": 18.82,
+   "end": 19.56
   },
   {
    "text": "on",
-   "start": 20.867,
-   "end": 20.905
+   "start": 19.9,
+   "end": 20.14
   },
   {
    "text": "continue",
-   "start": 20.905,
-   "end": 21.33
+   "start": 20.14,
+   "end": 20.4
   },
   {
    "text": "la",
-   "start": 21.33,
-   "end": 21.418
+   "start": 20.4,
+   "end": 20.58
   },
   {
    "text": "détersion.",
-   "start": 21.418,
-   "end": 22.08
+   "start": 20.58,
+   "end": 20.96
   },
   {
-   "text": "Rouge :",
-   "start": 23.061,
-   "end": 23.549
+   "text": "Rouge :",
+   "start": 21.36,
+   "end": 21.86
   },
   {
    "text": "c'est",
-   "start": 23.849,
-   "end": 23.986
+   "start": 22.2,
+   "end": 22.3
   },
   {
    "text": "le",
-   "start": 23.986,
-   "end": 24.073
+   "start": 22.3,
+   "end": 22.56
   },
   {
    "text": "bourgeonnement.",
-   "start": 24.073,
-   "end": 24.711
+   "start": 22.56,
+   "end": 23.12
   },
   {
    "text": "Un",
-   "start": 25.049,
-   "end": 25.198
+   "start": 23.48,
+   "end": 23.6
   },
   {
    "text": "tissu",
-   "start": 25.198,
-   "end": 25.524
+   "start": 23.6,
+   "end": 24.0
   },
   {
    "text": "neuf,",
-   "start": 25.524,
-   "end": 25.974
+   "start": 24.0,
+   "end": 24.34
   },
   {
    "text": "plein",
-   "start": 26.236,
-   "end": 26.424
+   "start": 24.52,
+   "end": 24.62
   },
   {
    "text": "de",
-   "start": 26.424,
-   "end": 26.511
+   "start": 24.62,
+   "end": 24.86
   },
   {
    "text": "petits",
-   "start": 26.511,
-   "end": 26.761
+   "start": 24.86,
+   "end": 25.08
   },
   {
    "text": "vaisseaux,",
-   "start": 26.761,
-   "end": 27.211
+   "start": 25.08,
+   "end": 25.5
   },
   {
    "text": "qui",
-   "start": 27.449,
-   "end": 27.561
+   "start": 25.5,
+   "end": 25.82
   },
   {
    "text": "comble",
-   "start": 27.561,
-   "end": 27.861
+   "start": 25.82,
+   "end": 26.08
   },
   {
    "text": "la",
-   "start": 27.861,
-   "end": 27.961
+   "start": 26.08,
+   "end": 26.34
   },
   {
    "text": "plaie.",
-   "start": 27.961,
-   "end": 28.336
+   "start": 26.34,
+   "end": 26.6
   },
   {
    "text": "On",
-   "start": 28.686,
-   "end": 28.773
+   "start": 26.8,
+   "end": 26.9
   },
   {
    "text": "le",
-   "start": 28.773,
-   "end": 28.861
+   "start": 26.9,
+   "end": 27.2
   },
   {
    "text": "protège,",
-   "start": 28.861,
-   "end": 29.486
+   "start": 27.2,
+   "end": 27.56
   },
   {
    "text": "dans",
-   "start": 29.799,
-   "end": 29.886
+   "start": 27.56,
+   "end": 27.82
   },
   {
    "text": "un",
-   "start": 29.886,
-   "end": 30.036
+   "start": 27.82,
+   "end": 28.02
   },
   {
    "text": "milieu",
-   "start": 30.036,
-   "end": 30.324
+   "start": 28.02,
+   "end": 28.24
   },
   {
    "text": "humide.",
-   "start": 30.324,
-   "end": 30.861
+   "start": 28.24,
+   "end": 28.677
   },
   {
-   "text": "Rose :",
-   "start": 31.843,
-   "end": 32.355
+   "text": "Rose :",
+   "start": 28.942,
+   "end": 29.4
   },
   {
    "text": "c'est",
-   "start": 32.643,
-   "end": 32.781
+   "start": 29.82,
+   "end": 29.94
   },
   {
    "text": "l'épidermisation.",
-   "start": 32.781,
-   "end": 33.818
+   "start": 29.94,
+   "end": 30.86
   },
   {
    "text": "La",
-   "start": 34.206,
-   "end": 34.318
+   "start": 31.28,
+   "end": 31.42
   },
   {
    "text": "nouvelle",
-   "start": 34.318,
-   "end": 34.618
+   "start": 31.42,
+   "end": 31.66
   },
   {
    "text": "peau",
-   "start": 34.618,
-   "end": 34.781
+   "start": 31.66,
+   "end": 32.02
   },
   {
    "text": "avance",
-   "start": 34.781,
-   "end": 35.23
+   "start": 32.02,
+   "end": 32.38
   },
   {
    "text": "depuis",
-   "start": 35.23,
-   "end": 35.48
+   "start": 32.38,
+   "end": 32.64
   },
   {
    "text": "les",
-   "start": 35.48,
-   "end": 35.568
+   "start": 32.64,
+   "end": 32.86
   },
   {
    "text": "bords.",
-   "start": 35.568,
-   "end": 36.005
+   "start": 32.86,
+   "end": 33.12
   },
   {
    "text": "Elle",
-   "start": 36.343,
-   "end": 36.531
+   "start": 33.28,
+   "end": 33.38
   },
   {
    "text": "est",
-   "start": 36.531,
-   "end": 36.568
+   "start": 33.38,
+   "end": 33.62
   },
   {
-   "text": "fragile :",
-   "start": 36.568,
-   "end": 37.143
+   "text": "fragile :",
+   "start": 33.62,
+   "end": 33.94
   },
   {
    "text": "on",
-   "start": 37.468,
-   "end": 37.493
+   "start": 34.28,
+   "end": 34.34
   },
   {
    "text": "la",
-   "start": 37.493,
-   "end": 37.581
+   "start": 34.34,
+   "end": 34.58
   },
   {
    "text": "protège",
-   "start": 37.581,
-   "end": 37.968
+   "start": 34.58,
+   "end": 34.84
   },
   {
    "text": "encore.",
-   "start": 37.968,
-   "end": 38.468
+   "start": 34.84,
+   "end": 35.22
   },
   {
    "text": "Retiens",
-   "start": 39.424,
-   "end": 39.799
+   "start": 35.488,
+   "end": 35.9
   },
   {
-   "text": "l'ordre :",
-   "start": 39.799,
-   "end": 40.187
+   "text": "l'ordre :",
+   "start": 35.9,
+   "end": 36.36
   },
   {
    "text": "noir,",
-   "start": 40.512,
-   "end": 40.887
+   "start": 36.7,
+   "end": 37.1
   },
   {
    "text": "jaune,",
-   "start": 41.249,
-   "end": 41.649
+   "start": 37.36,
+   "end": 37.62
   },
   {
    "text": "rouge,",
-   "start": 42.024,
-   "end": 42.437
+   "start": 37.84,
+   "end": 38.0
   },
   {
    "text": "rose.",
-   "start": 42.687,
-   "end": 43.149
+   "start": 38.34,
+   "end": 38.56
   },
   {
    "text": "Plus",
-   "start": 43.499,
-   "end": 43.736
+   "start": 38.96,
+   "end": 39.08
   },
   {
    "text": "la",
-   "start": 43.736,
-   "end": 43.849
+   "start": 39.08,
+   "end": 39.26
   },
   {
    "text": "plaie",
-   "start": 43.849,
-   "end": 44.049
+   "start": 39.26,
+   "end": 39.42
   },
   {
    "text": "s'éclaircit,",
-   "start": 44.049,
-   "end": 44.724
+   "start": 39.42,
+   "end": 40.02
   },
   {
    "text": "plus",
-   "start": 45.062,
-   "end": 45.249
+   "start": 40.32,
+   "end": 40.42
   },
   {
    "text": "elle",
-   "start": 45.249,
-   "end": 45.349
+   "start": 40.42,
+   "end": 40.6
   },
   {
    "text": "guérit.",
-   "start": 45.349,
-   "end": 45.799
+   "start": 40.6,
+   "end": 41.06
   },
   {
    "text": "Prochaine",
-   "start": 46.174,
-   "end": 46.537
+   "start": 41.48,
+   "end": 41.72
   },
   {
-   "text": "vidéo :",
-   "start": 46.537,
-   "end": 47.012
+   "text": "vidéo :",
+   "start": 41.72,
+   "end": 42.06
   },
   {
    "text": "le",
-   "start": 47.386,
-   "end": 47.449
+   "start": 42.4,
+   "end": 42.52
   },
   {
    "text": "pied",
-   "start": 47.449,
-   "end": 47.624
+   "start": 42.52,
+   "end": 42.7
   },
   {
    "text": "diabétique.",
-   "start": 47.624,
-   "end": 48.386
+   "start": 42.7,
+   "end": 43.22
   }
  ]
 }
