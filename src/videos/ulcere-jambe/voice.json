@@ -1,793 +1,793 @@
 {
- "voice": "voix.wav (tts_voix.py)",
- "duration": 55.358,
+ "voice": "l-110-ulcere-jambe.mp3",
+ "duration": 52.64,
  "sections": [
   {
    "id": "intro",
-   "start": 0.05,
-   "end": 6.358
+   "start": 0.0,
+   "end": 6.44
   },
   {
    "id": "veineux",
-   "start": 7.346,
-   "end": 17.221
+   "start": 7.391,
+   "end": 16.84
   },
   {
    "id": "arteriel",
-   "start": 18.178,
-   "end": 29.116
+   "start": 17.477,
+   "end": 28.76
   },
   {
    "id": "bande",
-   "start": 30.105,
-   "end": 38.543
+   "start": 28.76,
+   "end": 37.76
   },
   {
    "id": "ips",
-   "start": 39.498,
-   "end": 45.648
+   "start": 38.118,
+   "end": 44.763
   },
   {
    "id": "fin",
-   "start": 46.6,
-   "end": 55.0
+   "start": 45.059,
+   "end": 52.54
   }
  ],
  "words": [
   {
    "text": "Ulcère",
-   "start": 0.05,
-   "end": 0.446
+   "start": 0.0,
+   "end": 0.46
   },
   {
    "text": "de",
-   "start": 0.446,
-   "end": 0.554
+   "start": 0.46,
+   "end": 0.66
   },
   {
-   "text": "jambe :",
-   "start": 0.554,
-   "end": 0.879
+   "text": "jambe :",
+   "start": 0.66,
+   "end": 1.24
   },
   {
    "text": "une",
-   "start": 1.336,
-   "end": 1.408
+   "start": 1.36,
+   "end": 1.56
   },
   {
    "text": "même",
-   "start": 1.408,
-   "end": 1.6
+   "start": 1.56,
+   "end": 1.82
   },
   {
    "text": "bande",
-   "start": 1.6,
-   "end": 1.888
+   "start": 1.82,
+   "end": 2.02
   },
   {
    "text": "peut",
-   "start": 1.888,
-   "end": 1.997
+   "start": 2.02,
+   "end": 2.24
   },
   {
    "text": "soigner",
-   "start": 1.997,
-   "end": 2.309
+   "start": 2.24,
+   "end": 2.56
   },
   {
    "text": "l'un…",
-   "start": 2.309,
-   "end": 2.562
+   "start": 2.56,
+   "end": 2.8
   },
   {
    "text": "et",
-   "start": 2.754,
-   "end": 2.814
+   "start": 2.8,
+   "end": 3.2
   },
   {
    "text": "aggraver",
-   "start": 2.814,
-   "end": 3.15
+   "start": 3.2,
+   "end": 3.5
   },
   {
    "text": "l'autre.",
-   "start": 3.151,
-   "end": 3.595
+   "start": 3.5,
+   "end": 3.94
   },
   {
    "text": "Veineux",
-   "start": 3.966,
-   "end": 4.363
+   "start": 4.4,
+   "end": 4.68
   },
   {
    "text": "ou",
-   "start": 4.363,
-   "end": 4.459
+   "start": 4.68,
+   "end": 4.88
   },
   {
    "text": "artériel,",
-   "start": 4.459,
-   "end": 5.096
+   "start": 4.88,
+   "end": 5.46
   },
   {
    "text": "tu",
-   "start": 5.397,
-   "end": 5.517
+   "start": 5.7,
+   "end": 5.78
   },
   {
    "text": "sais",
-   "start": 5.517,
-   "end": 5.637
+   "start": 5.78,
+   "end": 5.88
   },
   {
    "text": "les",
-   "start": 5.637,
-   "end": 5.721
+   "start": 5.88,
+   "end": 6.04
   },
   {
-   "text": "reconnaître ?",
-   "start": 5.721,
-   "end": 6.358
+   "text": "reconnaître ?",
+   "start": 6.04,
+   "end": 6.44
   },
   {
    "text": "L'ulcère",
-   "start": 7.346,
-   "end": 7.796
+   "start": 7.391,
+   "end": 7.9
   },
   {
-   "text": "veineux :",
-   "start": 7.796,
-   "end": 8.196
+   "text": "veineux :",
+   "start": 7.9,
+   "end": 8.54
   },
   {
    "text": "le",
-   "start": 8.596,
-   "end": 8.684
+   "start": 8.72,
+   "end": 8.8
   },
   {
    "text": "sang",
-   "start": 8.684,
-   "end": 8.846
+   "start": 8.8,
+   "end": 8.98
   },
   {
    "text": "remonte",
-   "start": 8.846,
-   "end": 9.209
+   "start": 8.98,
+   "end": 9.4
   },
   {
    "text": "mal",
-   "start": 9.209,
-   "end": 9.434
+   "start": 9.4,
+   "end": 9.66
   },
   {
    "text": "vers",
-   "start": 9.434,
-   "end": 9.571
+   "start": 9.66,
+   "end": 9.84
   },
   {
    "text": "le",
-   "start": 9.571,
-   "end": 9.659
+   "start": 9.84,
+   "end": 10.06
   },
   {
    "text": "cœur.",
-   "start": 9.659,
-   "end": 10.134
+   "start": 10.06,
+   "end": 10.26
   },
   {
    "text": "Il",
-   "start": 10.471,
-   "end": 10.671
+   "start": 10.54,
+   "end": 10.76
   },
   {
    "text": "stagne",
-   "start": 10.671,
-   "end": 11.084
+   "start": 10.76,
+   "end": 11.08
   },
   {
    "text": "dans",
-   "start": 11.084,
-   "end": 11.184
+   "start": 11.08,
+   "end": 11.28
   },
   {
    "text": "la",
-   "start": 11.184,
-   "end": 11.284
+   "start": 11.28,
+   "end": 11.5
   },
   {
    "text": "jambe,",
-   "start": 11.284,
-   "end": 11.684
+   "start": 11.5,
+   "end": 11.82
   },
   {
    "text": "qui",
-   "start": 11.921,
-   "end": 12.059
+   "start": 11.94,
+   "end": 12.1
   },
   {
    "text": "gonfle.",
-   "start": 12.059,
-   "end": 12.596
+   "start": 12.1,
+   "end": 12.46
   },
   {
    "text": "La",
-   "start": 12.983,
-   "end": 13.108
+   "start": 12.86,
+   "end": 13.08
   },
   {
    "text": "plaie",
-   "start": 13.108,
-   "end": 13.296
+   "start": 13.08,
+   "end": 13.24
   },
   {
    "text": "est",
-   "start": 13.296,
-   "end": 13.346
+   "start": 13.24,
+   "end": 13.48
   },
   {
    "text": "grande,",
-   "start": 13.346,
-   "end": 13.809
+   "start": 13.48,
+   "end": 13.76
   },
   {
    "text": "peu",
-   "start": 14.021,
-   "end": 14.121
+   "start": 13.98,
+   "end": 14.18
   },
   {
    "text": "profonde,",
-   "start": 14.121,
-   "end": 14.721
+   "start": 14.18,
+   "end": 14.7
   },
   {
    "text": "souvent",
-   "start": 14.983,
-   "end": 15.271
+   "start": 14.98,
+   "end": 15.14
   },
   {
    "text": "près",
-   "start": 15.271,
-   "end": 15.434
+   "start": 15.14,
+   "end": 15.32
   },
   {
    "text": "de",
-   "start": 15.434,
-   "end": 15.508
+   "start": 15.32,
+   "end": 15.44
   },
   {
    "text": "la",
-   "start": 15.508,
-   "end": 15.596
+   "start": 15.44,
+   "end": 15.56
   },
   {
    "text": "cheville,",
-   "start": 15.596,
-   "end": 16.108
+   "start": 15.56,
+   "end": 15.9
   },
   {
    "text": "côté",
-   "start": 16.321,
-   "end": 16.584
+   "start": 16.2,
+   "end": 16.28
   },
   {
    "text": "intérieur.",
-   "start": 16.584,
-   "end": 17.221
+   "start": 16.28,
+   "end": 16.84
   },
   {
    "text": "L'ulcère",
-   "start": 18.178,
-   "end": 18.616
+   "start": 17.477,
+   "end": 17.92
   },
   {
    "text": "artériel,",
-   "start": 18.616,
-   "end": 19.191
+   "start": 17.92,
+   "end": 18.62
   },
   {
    "text": "c'est",
-   "start": 19.479,
-   "end": 19.604
+   "start": 18.7,
+   "end": 18.88
   },
   {
-   "text": "l'inverse :",
-   "start": 19.604,
-   "end": 20.216
+   "text": "l'inverse :",
+   "start": 18.88,
+   "end": 19.4
   },
   {
    "text": "le",
-   "start": 20.441,
-   "end": 20.541
+   "start": 19.62,
+   "end": 19.88
   },
   {
    "text": "sang",
-   "start": 20.541,
-   "end": 20.741
+   "start": 19.88,
+   "end": 20.08
   },
   {
    "text": "arrive",
-   "start": 20.741,
-   "end": 21.016
+   "start": 20.08,
+   "end": 20.5
   },
   {
    "text": "mal.",
-   "start": 21.016,
-   "end": 21.441
+   "start": 20.5,
+   "end": 20.78
   },
   {
    "text": "Le",
-   "start": 21.791,
-   "end": 21.979
+   "start": 21.06,
+   "end": 21.26
   },
   {
    "text": "pied",
-   "start": 21.979,
-   "end": 22.241
+   "start": 21.26,
+   "end": 21.46
   },
   {
    "text": "est",
-   "start": 22.241,
-   "end": 22.316
+   "start": 21.46,
+   "end": 21.86
   },
   {
    "text": "froid",
-   "start": 22.316,
-   "end": 22.591
+   "start": 21.86,
+   "end": 22.06
   },
   {
    "text": "et",
-   "start": 22.591,
-   "end": 22.654
+   "start": 22.06,
+   "end": 22.38
   },
   {
    "text": "pâle.",
-   "start": 22.654,
-   "end": 23.104
+   "start": 22.38,
+   "end": 22.7
   },
   {
    "text": "La",
-   "start": 23.491,
-   "end": 23.628
+   "start": 23.06,
+   "end": 23.26
   },
   {
    "text": "plaie",
-   "start": 23.628,
-   "end": 23.854
+   "start": 23.26,
+   "end": 23.44
   },
   {
    "text": "est",
-   "start": 23.854,
-   "end": 23.904
+   "start": 23.44,
+   "end": 23.62
   },
   {
    "text": "petite",
-   "start": 23.904,
-   "end": 24.266
+   "start": 23.62,
+   "end": 23.94
   },
   {
    "text": "et",
-   "start": 24.266,
-   "end": 24.303
+   "start": 23.94,
+   "end": 24.22
   },
   {
    "text": "creusée,",
-   "start": 24.303,
-   "end": 24.803
+   "start": 24.22,
+   "end": 24.7
   },
   {
    "text": "souvent",
-   "start": 25.104,
-   "end": 25.391
+   "start": 24.88,
+   "end": 25.06
   },
   {
    "text": "sur",
-   "start": 25.391,
-   "end": 25.541
+   "start": 25.06,
+   "end": 25.26
   },
   {
    "text": "le",
-   "start": 25.541,
-   "end": 25.641
+   "start": 25.26,
+   "end": 25.52
   },
   {
    "text": "pied",
-   "start": 25.641,
-   "end": 25.941
+   "start": 25.52,
+   "end": 25.64
   },
   {
    "text": "ou",
-   "start": 25.941,
-   "end": 25.991
+   "start": 25.64,
+   "end": 25.78
   },
   {
    "text": "les",
-   "start": 25.991,
-   "end": 26.091
+   "start": 25.78,
+   "end": 25.94
   },
   {
    "text": "orteils.",
-   "start": 26.091,
-   "end": 26.716
+   "start": 25.94,
+   "end": 26.42
   },
   {
    "text": "Elle",
-   "start": 27.053,
-   "end": 27.241
+   "start": 26.68,
+   "end": 26.9
   },
   {
    "text": "fait",
-   "start": 27.241,
-   "end": 27.341
+   "start": 26.9,
+   "end": 27.12
   },
   {
    "text": "très",
-   "start": 27.341,
-   "end": 27.541
+   "start": 27.12,
+   "end": 27.5
   },
   {
    "text": "mal,",
-   "start": 27.541,
-   "end": 27.878
+   "start": 27.5,
+   "end": 27.72
   },
   {
    "text": "surtout",
-   "start": 28.154,
-   "end": 28.466
+   "start": 27.98,
+   "end": 28.26
   },
   {
    "text": "jambe",
-   "start": 28.466,
-   "end": 28.729
+   "start": 28.26,
+   "end": 28.5
   },
   {
    "text": "levée.",
-   "start": 28.729,
-   "end": 29.116
+   "start": 28.5,
+   "end": 28.76
   },
   {
    "text": "Pour",
-   "start": 30.105,
-   "end": 30.23
+   "start": 28.76,
+   "end": 29.28
   },
   {
    "text": "l'ulcère",
-   "start": 30.23,
-   "end": 30.605
+   "start": 29.28,
+   "end": 29.74
   },
   {
    "text": "veineux,",
-   "start": 30.605,
-   "end": 31.006
+   "start": 29.74,
+   "end": 30.16
   },
   {
    "text": "le",
-   "start": 31.306,
-   "end": 31.355
+   "start": 30.34,
+   "end": 30.42
   },
   {
    "text": "traitement",
-   "start": 31.355,
-   "end": 31.668
+   "start": 30.42,
+   "end": 30.72
   },
   {
    "text": "de",
-   "start": 31.668,
-   "end": 31.768
+   "start": 30.72,
+   "end": 30.92
   },
   {
    "text": "base,",
-   "start": 31.768,
-   "end": 32.168
+   "start": 30.92,
+   "end": 31.16
   },
   {
    "text": "c'est",
-   "start": 32.38,
-   "end": 32.493
+   "start": 31.34,
+   "end": 31.5
   },
   {
    "text": "la",
-   "start": 32.493,
-   "end": 32.568
+   "start": 31.5,
+   "end": 31.7
   },
   {
-   "text": "compression :",
-   "start": 32.568,
-   "end": 33.206
+   "text": "compression :",
+   "start": 31.7,
+   "end": 32.12
   },
   {
    "text": "la",
-   "start": 33.618,
-   "end": 33.693
+   "start": 32.48,
+   "end": 32.6
   },
   {
    "text": "bande",
-   "start": 33.693,
-   "end": 33.956
+   "start": 32.6,
+   "end": 32.9
   },
   {
    "text": "aide",
-   "start": 33.956,
-   "end": 34.056
+   "start": 32.9,
+   "end": 33.2
   },
   {
    "text": "le",
-   "start": 34.056,
-   "end": 34.181
+   "start": 33.2,
+   "end": 33.42
   },
   {
    "text": "sang",
-   "start": 34.181,
-   "end": 34.393
+   "start": 33.42,
+   "end": 33.54
   },
   {
    "text": "à",
-   "start": 34.393,
-   "end": 34.443
+   "start": 33.54,
+   "end": 33.82
   },
   {
    "text": "remonter.",
-   "start": 34.443,
-   "end": 35.031
+   "start": 33.82,
+   "end": 34.14
   },
   {
    "text": "Mais",
-   "start": 35.368,
-   "end": 35.543
+   "start": 34.66,
+   "end": 34.76
   },
   {
    "text": "sur",
-   "start": 35.543,
-   "end": 35.706
+   "start": 34.76,
+   "end": 34.9
   },
   {
    "text": "des",
-   "start": 35.706,
-   "end": 35.793
+   "start": 34.9,
+   "end": 35.14
   },
   {
    "text": "artères",
-   "start": 35.793,
-   "end": 36.156
+   "start": 35.14,
+   "end": 35.36
   },
   {
    "text": "bouchées,",
-   "start": 36.156,
-   "end": 36.63
+   "start": 35.36,
+   "end": 35.9
   },
   {
    "text": "elle",
-   "start": 36.943,
-   "end": 37.068
+   "start": 36.02,
+   "end": 36.18
   },
   {
    "text": "couperait",
-   "start": 37.068,
-   "end": 37.368
+   "start": 36.18,
+   "end": 36.58
   },
   {
    "text": "le",
-   "start": 37.368,
-   "end": 37.468
+   "start": 36.58,
+   "end": 36.78
   },
   {
    "text": "peu",
-   "start": 37.468,
-   "end": 37.605
+   "start": 36.78,
+   "end": 36.9
   },
   {
    "text": "de",
-   "start": 37.605,
-   "end": 37.73
+   "start": 36.9,
+   "end": 37.1
   },
   {
    "text": "sang",
-   "start": 37.73,
-   "end": 37.893
+   "start": 37.1,
+   "end": 37.2
   },
   {
    "text": "qui",
-   "start": 37.893,
-   "end": 38.056
+   "start": 37.2,
+   "end": 37.46
   },
   {
    "text": "arrive.",
-   "start": 38.056,
-   "end": 38.543
+   "start": 37.46,
+   "end": 37.76
   },
   {
    "text": "Alors",
-   "start": 39.498,
-   "end": 39.836
+   "start": 38.118,
+   "end": 38.46
   },
   {
    "text": "avant",
-   "start": 39.836,
-   "end": 40.035
+   "start": 38.46,
+   "end": 38.78
   },
   {
    "text": "toute",
-   "start": 40.035,
-   "end": 40.198
+   "start": 38.78,
+   "end": 39.02
   },
   {
    "text": "compression,",
-   "start": 40.198,
-   "end": 40.81
+   "start": 39.02,
+   "end": 39.56
   },
   {
    "text": "on",
-   "start": 41.136,
-   "end": 41.16
+   "start": 39.84,
+   "end": 39.96
   },
   {
    "text": "vérifie",
-   "start": 41.16,
-   "end": 41.511
+   "start": 39.96,
+   "end": 40.32
   },
   {
    "text": "les",
-   "start": 41.511,
-   "end": 41.586
+   "start": 40.32,
+   "end": 40.58
   },
   {
-   "text": "artères :",
-   "start": 41.586,
-   "end": 42.098
+   "text": "artères :",
+   "start": 40.58,
+   "end": 40.96
   },
   {
    "text": "c'est",
-   "start": 42.498,
-   "end": 42.611
+   "start": 41.3,
+   "end": 41.5
   },
   {
    "text": "l'IPS,",
-   "start": 42.611,
-   "end": 43.373
+   "start": 41.5,
+   "end": 42.28
   },
   {
    "text": "la",
-   "start": 43.623,
-   "end": 43.723
+   "start": 42.72,
+   "end": 42.84
   },
   {
    "text": "pression",
-   "start": 43.723,
-   "end": 44.06
+   "start": 42.84,
+   "end": 43.18
   },
   {
    "text": "à",
-   "start": 44.06,
-   "end": 44.098
+   "start": 43.18,
+   "end": 43.28
   },
   {
    "text": "la",
-   "start": 44.098,
-   "end": 44.198
+   "start": 43.28,
+   "end": 43.44
   },
   {
    "text": "cheville",
-   "start": 44.198,
-   "end": 44.548
+   "start": 43.44,
+   "end": 43.72
   },
   {
    "text": "comparée",
-   "start": 44.548,
-   "end": 44.948
+   "start": 43.72,
+   "end": 44.24
   },
   {
    "text": "à",
-   "start": 44.948,
-   "end": 45.011
+   "start": 44.24,
+   "end": 44.3
   },
   {
    "text": "celle",
-   "start": 45.011,
-   "end": 45.223
+   "start": 44.3,
+   "end": 44.4
   },
   {
    "text": "du",
-   "start": 45.223,
-   "end": 45.336
+   "start": 44.4,
+   "end": 44.62
   },
   {
    "text": "bras.",
-   "start": 45.336,
-   "end": 45.648
+   "start": 44.62,
+   "end": 44.763
   },
   {
    "text": "Pour",
-   "start": 46.6,
-   "end": 46.8
+   "start": 45.059,
+   "end": 45.2
   },
   {
    "text": "l'ulcère",
-   "start": 46.8,
-   "end": 47.175
+   "start": 45.2,
+   "end": 45.6
   },
   {
    "text": "veineux,",
-   "start": 47.175,
-   "end": 47.587
+   "start": 45.6,
+   "end": 46.02
   },
   {
    "text": "on",
-   "start": 47.925,
-   "end": 47.962
+   "start": 46.1,
+   "end": 46.36
   },
   {
    "text": "comprime.",
-   "start": 47.962,
-   "end": 48.662
+   "start": 46.36,
+   "end": 46.74
   },
   {
    "text": "Pour",
-   "start": 49.012,
-   "end": 49.162
+   "start": 46.92,
+   "end": 47.08
   },
   {
    "text": "l'artériel,",
-   "start": 49.162,
-   "end": 49.787
+   "start": 47.08,
+   "end": 47.78
   },
   {
    "text": "jamais",
-   "start": 50.188,
-   "end": 50.487
+   "start": 48.2,
+   "end": 48.42
   },
   {
    "text": "sans",
-   "start": 50.487,
-   "end": 50.65
+   "start": 48.42,
+   "end": 48.68
   },
   {
    "text": "avis",
-   "start": 50.65,
-   "end": 50.912
+   "start": 48.68,
+   "end": 48.82
   },
   {
    "text": "médical.",
-   "start": 50.912,
-   "end": 51.587
+   "start": 48.82,
+   "end": 49.32
   },
   {
    "text": "Prochaine",
-   "start": 51.975,
-   "end": 52.35
+   "start": 49.78,
+   "end": 50.16
   },
   {
-   "text": "vidéo :",
-   "start": 52.35,
-   "end": 52.837
+   "text": "vidéo :",
+   "start": 50.16,
+   "end": 50.46
   },
   {
    "text": "le",
-   "start": 53.188,
-   "end": 53.25
+   "start": 50.78,
+   "end": 50.96
   },
   {
    "text": "tétanos…",
-   "start": 53.25,
-   "end": 53.938
+   "start": 50.96,
+   "end": 51.5
   },
   {
    "text": "et",
-   "start": 54.212,
-   "end": 54.237
+   "start": 51.5,
+   "end": 51.92
   },
   {
    "text": "le",
-   "start": 54.237,
-   "end": 54.325
+   "start": 51.92,
+   "end": 52.12
   },
   {
    "text": "clou",
-   "start": 54.325,
-   "end": 54.525
+   "start": 52.12,
+   "end": 52.22
   },
   {
    "text": "rouillé.",
-   "start": 54.525,
-   "end": 55.0
+   "start": 52.22,
+   "end": 52.54
   }
  ]
 }
