@@ -887,7 +887,7 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   pointillés) ; sur « mais », **cercle de scanner** qui part du point d'appui et ouvre la coupe (`pxReveal`) : on entre
   dans le corps, le thème devient sombre. La fin fait le chemin inverse (la coupe se referme, recul sur le plan large).
   Fond d'`Episode` = `LPI.paper`.
-- `Escarre-Test-Doigt` (n° 106, Les plaies 2/10, ≈ 46 s, voix gratuite d'abord) : « Une rougeur au sacrum : escarre, ou
+- `Escarre-Test-Doigt` (n° 106, Les plaies 2/10, ≈ 47 s, voix Laura après validation (890 crédits)) : « Une rougeur au sacrum : escarre, ou
   pas ? Un seul doigt te le dit… en trois secondes. » ; dehors = la peau du bas du dos **vue de dessus** (`pxSkinTop` :
   colonne, fossettes du sacrum, pli fessier, rougeur, main gantée dont l'index appuie, tache blanche ; peau claire ou
   foncée `SKIN_TONES`), chrono pixel 3 · 2 · 1 (`pxTimer`) ; 1 le geste (appuyer 3 s, relâcher, regarder) · 2 elle
@@ -901,7 +901,9 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   --break-system-packages --only-binary=:all: "av>=12,<16"`.
 
 - **Les 8 dernières vidéos de la série pixel** (n° 107 à 114, demandées : « lance le reste, je te fais confiance, il faut
-  simplement que l'accroche soit bonne » ; voix gratuite d'abord, Laura après validation) : `Escarre-Stades` (107),
+  simplement que l'accroche soit bonne » ; voix Laura après validation (28 novembre 2026, une prise par vidéo : 106 890 · 107 907 · 108 821 · 109 862 · 110 1 010 ·
+  111 895 · 112 793 · 113 792 · 114 891 = 7 861 crédits ; ≈ 550 restants jusqu'au 15 décembre ; série livrée en zip
+  `out/plaies-pixel-105-114.zip`)) : `Escarre-Stades` (107),
   `Plaie-Couleurs` (108), `Pied-Diabetique-Pixel` (109), `Ulcere-Jambe` (110), `Tetanos` (111), `Cicatrisation` (112),
   `Plaie-Chronique-Pixel` (113), `Score-Braden` (114, fin de série « SÉRIE TERMINÉE »). Accroches, déroulé et sources :
   `docs/lpi/storyboard-plaies-pixel.md` et l'en-tête de chaque `Scenes.tsx`. Kit commun **`src/brand/pixelshow.tsx`**
