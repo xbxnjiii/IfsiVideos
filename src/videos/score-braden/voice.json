@@ -1,708 +1,708 @@
 {
- "voice": "voix.wav (tts_voix.py)",
- "duration": 49.67,
+ "voice": "l-114-score-braden.mp3",
+ "duration": 48.88,
  "sections": [
   {
    "id": "intro",
-   "start": 0.049,
-   "end": 5.819
+   "start": 0.0,
+   "end": 6.05
   },
   {
    "id": "principe",
-   "start": 6.744,
-   "end": 14.019
+   "start": 7.062,
+   "end": 15.464
   },
   {
    "id": "criteres1",
-   "start": 14.986,
-   "end": 22.799
+   "start": 16.326,
+   "end": 24.26
   },
   {
    "id": "criteres2",
-   "start": 23.756,
-   "end": 32.669
+   "start": 24.792,
+   "end": 33.503
   },
   {
    "id": "seuil",
-   "start": 33.618,
-   "end": 40.768
+   "start": 33.845,
+   "end": 40.831
   },
   {
    "id": "fin",
-   "start": 41.742,
-   "end": 49.317
+   "start": 41.154,
+   "end": 48.68
   }
  ],
  "words": [
   {
    "text": "Score",
-   "start": 0.049,
-   "end": 0.386
+   "start": 0.0,
+   "end": 0.4
   },
   {
    "text": "de",
-   "start": 0.386,
-   "end": 0.482
+   "start": 0.4,
+   "end": 0.64
   },
   {
-   "text": "Braden :",
-   "start": 0.482,
-   "end": 0.951
+   "text": "Braden :",
+   "start": 0.64,
+   "end": 1.22
   },
   {
    "text": "douze.",
-   "start": 1.359,
-   "end": 1.804
+   "start": 1.46,
+   "end": 1.82
   },
   {
    "text": "Ton",
-   "start": 2.128,
-   "end": 2.285
+   "start": 2.28,
+   "end": 2.4
   },
   {
    "text": "patient",
-   "start": 2.285,
-   "end": 2.645
+   "start": 2.4,
+   "end": 2.74
   },
   {
    "text": "est-il",
-   "start": 2.645,
-   "end": 2.874
+   "start": 2.74,
+   "end": 3.06
   },
   {
    "text": "à",
-   "start": 2.874,
-   "end": 2.91
+   "start": 3.06,
+   "end": 3.2
   },
   {
    "text": "risque",
-   "start": 2.91,
-   "end": 3.198
+   "start": 3.2,
+   "end": 3.36
   },
   {
-   "text": "d'escarre ?",
-   "start": 3.198,
-   "end": 3.787
+   "text": "d'escarre ?",
+   "start": 3.36,
+   "end": 3.86
   },
   {
    "text": "Six",
-   "start": 4.112,
-   "end": 4.34
+   "start": 4.36,
+   "end": 4.52
   },
   {
    "text": "questions",
-   "start": 4.34,
-   "end": 4.677
+   "start": 4.52,
+   "end": 4.88
   },
   {
    "text": "suffisent",
-   "start": 4.677,
-   "end": 5.074
+   "start": 4.88,
+   "end": 5.3
   },
   {
    "text": "pour",
-   "start": 5.074,
-   "end": 5.206
+   "start": 5.3,
+   "end": 5.5
   },
   {
    "text": "le",
-   "start": 5.206,
-   "end": 5.278
+   "start": 5.5,
+   "end": 5.66
   },
   {
    "text": "savoir.",
-   "start": 5.278,
-   "end": 5.819
+   "start": 5.66,
+   "end": 6.05
   },
   {
    "text": "Le",
-   "start": 6.744,
-   "end": 6.931
+   "start": 7.062,
+   "end": 7.54
   },
   {
    "text": "score",
-   "start": 6.931,
-   "end": 7.181
+   "start": 7.54,
+   "end": 7.72
   },
   {
    "text": "de",
-   "start": 7.181,
-   "end": 7.269
+   "start": 7.72,
+   "end": 7.88
   },
   {
    "text": "Braden",
-   "start": 7.269,
-   "end": 7.681
+   "start": 7.88,
+   "end": 8.38
   },
   {
    "text": "évalue",
-   "start": 7.681,
-   "end": 8.006
+   "start": 8.38,
+   "end": 8.72
   },
   {
    "text": "le",
-   "start": 8.006,
-   "end": 8.107
+   "start": 8.72,
+   "end": 8.9
   },
   {
    "text": "risque",
-   "start": 8.107,
-   "end": 8.381
+   "start": 8.9,
+   "end": 9.16
   },
   {
    "text": "d'escarre",
-   "start": 8.381,
-   "end": 8.832
+   "start": 9.16,
+   "end": 9.72
   },
   {
    "text": "avec",
-   "start": 8.832,
-   "end": 9.019
+   "start": 9.72,
+   "end": 10.04
   },
   {
    "text": "six",
-   "start": 9.019,
-   "end": 9.144
+   "start": 10.04,
+   "end": 10.28
   },
   {
    "text": "critères.",
-   "start": 9.144,
-   "end": 9.744
+   "start": 10.28,
+   "end": 10.92
   },
   {
    "text": "Chacun",
-   "start": 10.082,
-   "end": 10.519
+   "start": 11.14,
+   "end": 11.46
   },
   {
    "text": "vaut",
-   "start": 10.519,
-   "end": 10.644
+   "start": 11.46,
+   "end": 11.64
   },
   {
    "text": "de",
-   "start": 10.644,
-   "end": 10.794
+   "start": 11.64,
+   "end": 11.88
   },
   {
    "text": "un",
-   "start": 10.794,
-   "end": 10.931
+   "start": 11.88,
+   "end": 12.14
   },
   {
    "text": "à",
-   "start": 10.931,
-   "end": 10.994
+   "start": 12.14,
+   "end": 12.24
   },
   {
    "text": "quatre",
-   "start": 10.994,
-   "end": 11.344
+   "start": 12.24,
+   "end": 12.64
   },
   {
    "text": "points,",
-   "start": 11.344,
-   "end": 11.657
+   "start": 12.64,
+   "end": 12.92
   },
   {
    "text": "et",
-   "start": 11.994,
-   "end": 12.019
+   "start": 13.24,
+   "end": 13.5
   },
   {
    "text": "plus",
-   "start": 12.019,
-   "end": 12.219
+   "start": 13.5,
+   "end": 13.66
   },
   {
    "text": "le",
-   "start": 12.219,
-   "end": 12.319
+   "start": 13.66,
+   "end": 13.86
   },
   {
    "text": "score",
-   "start": 12.319,
-   "end": 12.582
+   "start": 13.86,
+   "end": 13.98
   },
   {
    "text": "est",
-   "start": 12.582,
-   "end": 12.631
+   "start": 13.98,
+   "end": 14.2
   },
   {
    "text": "bas,",
-   "start": 12.631,
-   "end": 12.881
+   "start": 14.2,
+   "end": 14.44
   },
   {
    "text": "plus",
-   "start": 13.107,
-   "end": 13.319
+   "start": 14.66,
+   "end": 14.86
   },
   {
    "text": "le",
-   "start": 13.319,
-   "end": 13.419
+   "start": 14.86,
+   "end": 15.06
   },
   {
    "text": "risque",
-   "start": 13.419,
-   "end": 13.657
+   "start": 15.06,
+   "end": 15.22
   },
   {
    "text": "est",
-   "start": 13.657,
-   "end": 13.694
+   "start": 15.22,
+   "end": 15.4
   },
   {
    "text": "grand.",
-   "start": 13.694,
-   "end": 14.019
+   "start": 15.4,
+   "end": 15.464
   },
   {
-   "text": "Un :",
-   "start": 14.986,
-   "end": 15.236
+   "text": "Un :",
+   "start": 16.326,
+   "end": 16.66
   },
   {
    "text": "la",
-   "start": 15.574,
-   "end": 15.636
+   "start": 16.92,
+   "end": 17.2
   },
   {
    "text": "perception,",
-   "start": 15.636,
-   "end": 16.361
+   "start": 17.2,
+   "end": 17.7
   },
   {
    "text": "est-ce",
-   "start": 16.686,
-   "end": 16.811
+   "start": 17.96,
+   "end": 18.16
   },
   {
    "text": "qu'il",
-   "start": 16.811,
-   "end": 16.974
+   "start": 18.16,
+   "end": 18.34
   },
   {
    "text": "sent",
-   "start": 16.974,
-   "end": 17.111
+   "start": 18.34,
+   "end": 18.54
   },
   {
    "text": "la",
-   "start": 17.111,
-   "end": 17.199
+   "start": 18.54,
+   "end": 18.74
   },
   {
-   "text": "douleur ?",
-   "start": 17.199,
-   "end": 17.686
+   "text": "douleur ?",
+   "start": 18.74,
+   "end": 19.22
   },
   {
-   "text": "Deux :",
-   "start": 18.024,
-   "end": 18.436
+   "text": "Deux :",
+   "start": 19.5,
+   "end": 19.96
   },
   {
    "text": "l'humidité",
-   "start": 18.849,
-   "end": 19.299
+   "start": 20.26,
+   "end": 20.84
   },
   {
    "text": "de",
-   "start": 19.299,
-   "end": 19.412
+   "start": 20.84,
+   "end": 21.02
   },
   {
    "text": "sa",
-   "start": 19.412,
-   "end": 19.537
+   "start": 21.02,
+   "end": 21.14
   },
   {
    "text": "peau.",
-   "start": 19.537,
-   "end": 19.886
+   "start": 21.14,
+   "end": 21.34
   },
   {
-   "text": "Trois :",
-   "start": 20.236,
-   "end": 20.574
+   "text": "Trois :",
+   "start": 21.74,
+   "end": 22.22
   },
   {
    "text": "son",
-   "start": 20.874,
-   "end": 20.986
+   "start": 22.44,
+   "end": 22.7
   },
   {
    "text": "activité,",
-   "start": 20.986,
-   "end": 21.699
+   "start": 22.7,
+   "end": 23.36
   },
   {
    "text": "est-ce",
-   "start": 21.986,
-   "end": 22.149
+   "start": 23.58,
+   "end": 23.8
   },
   {
    "text": "qu'il",
-   "start": 22.149,
-   "end": 22.324
+   "start": 23.8,
+   "end": 23.94
   },
   {
-   "text": "marche ?",
-   "start": 22.324,
-   "end": 22.799
+   "text": "marche ?",
+   "start": 23.94,
+   "end": 24.26
   },
   {
-   "text": "Quatre :",
-   "start": 23.756,
-   "end": 24.181
+   "text": "Quatre :",
+   "start": 24.792,
+   "end": 25.3
   },
   {
    "text": "sa",
-   "start": 24.569,
-   "end": 24.681
+   "start": 25.48,
+   "end": 25.72
   },
   {
    "text": "mobilité,",
-   "start": 24.681,
-   "end": 25.369
+   "start": 25.72,
+   "end": 26.3
   },
   {
    "text": "peut-il",
-   "start": 25.706,
-   "end": 26.018
+   "start": 26.58,
+   "end": 26.84
   },
   {
    "text": "bouger",
-   "start": 26.018,
-   "end": 26.281
+   "start": 26.84,
+   "end": 27.24
   },
   {
    "text": "seul",
-   "start": 26.281,
-   "end": 26.531
+   "start": 27.24,
+   "end": 27.44
   },
   {
    "text": "dans",
-   "start": 26.543,
-   "end": 26.656
+   "start": 27.44,
+   "end": 27.66
   },
   {
    "text": "son",
-   "start": 26.656,
-   "end": 26.831
+   "start": 27.66,
+   "end": 27.82
   },
   {
-   "text": "lit ?",
-   "start": 26.831,
-   "end": 27.081
+   "text": "lit ?",
+   "start": 27.82,
+   "end": 27.98
   },
   {
-   "text": "Cinq :",
-   "start": 27.418,
-   "end": 27.944
+   "text": "Cinq :",
+   "start": 28.34,
+   "end": 28.9
   },
   {
    "text": "sa",
-   "start": 28.218,
-   "end": 28.356
+   "start": 29.2,
+   "end": 29.4
   },
   {
    "text": "nutrition.",
-   "start": 28.356,
-   "end": 29.031
+   "start": 29.4,
+   "end": 30.08
   },
   {
    "text": "Sixième",
-   "start": 29.381,
-   "end": 29.768
+   "start": 30.52,
+   "end": 30.08
   },
   {
-   "text": "critère :",
-   "start": 29.768,
-   "end": 30.343
+   "text": "critère :",
+   "start": 30.52,
+   "end": 30.66
   },
   {
    "text": "les",
-   "start": 30.794,
-   "end": 30.856
+   "start": 31.34,
+   "end": 31.82
   },
   {
    "text": "frottements,",
-   "start": 30.856,
-   "end": 31.393
+   "start": 31.82,
+   "end": 32.3
   },
   {
    "text": "quand",
-   "start": 31.631,
-   "end": 31.731
+   "start": 32.3,
+   "end": 32.6
   },
   {
    "text": "il",
-   "start": 31.731,
-   "end": 31.931
+   "start": 32.6,
+   "end": 32.84
   },
   {
    "text": "glisse",
-   "start": 31.931,
-   "end": 32.169
+   "start": 32.84,
+   "end": 33.08
   },
   {
    "text": "dans",
-   "start": 32.169,
-   "end": 32.294
+   "start": 33.08,
+   "end": 33.24
   },
   {
    "text": "le",
-   "start": 32.294,
-   "end": 32.381
+   "start": 33.24,
+   "end": 33.4
   },
   {
    "text": "lit.",
-   "start": 32.381,
-   "end": 32.669
+   "start": 33.4,
+   "end": 33.503
   },
   {
    "text": "Le",
-   "start": 33.618,
-   "end": 33.818
+   "start": 33.845,
+   "end": 34.1
   },
   {
    "text": "total",
-   "start": 33.818,
-   "end": 34.23
+   "start": 34.1,
+   "end": 34.34
   },
   {
    "text": "va",
-   "start": 34.23,
-   "end": 34.331
+   "start": 34.34,
+   "end": 34.52
   },
   {
    "text": "de",
-   "start": 34.331,
-   "end": 34.456
+   "start": 34.52,
+   "end": 34.72
   },
   {
    "text": "six",
-   "start": 34.456,
-   "end": 34.718
+   "start": 34.72,
+   "end": 35.12
   },
   {
    "text": "à",
-   "start": 34.718,
-   "end": 34.768
+   "start": 35.12,
+   "end": 35.34
   },
   {
    "text": "vingt-trois.",
-   "start": 34.768,
-   "end": 35.305
+   "start": 35.34,
+   "end": 35.76
   },
   {
    "text": "À",
-   "start": 35.643,
-   "end": 35.805
+   "start": 36.16,
+   "end": 36.34
   },
   {
    "text": "dix-huit",
-   "start": 35.805,
-   "end": 36.18
+   "start": 36.34,
+   "end": 36.66
   },
   {
    "text": "ou",
-   "start": 36.18,
-   "end": 36.23
+   "start": 36.66,
+   "end": 36.86
   },
   {
    "text": "moins,",
-   "start": 36.23,
-   "end": 36.505
+   "start": 36.86,
+   "end": 37.06
   },
   {
    "text": "le",
-   "start": 36.793,
-   "end": 36.855
+   "start": 37.32,
+   "end": 37.4
   },
   {
    "text": "patient",
-   "start": 36.855,
-   "end": 37.193
+   "start": 37.4,
+   "end": 37.68
   },
   {
    "text": "est",
-   "start": 37.193,
-   "end": 37.243
+   "start": 37.68,
+   "end": 37.92
   },
   {
    "text": "à",
-   "start": 37.243,
-   "end": 37.368
+   "start": 37.92,
+   "end": 38.04
   },
   {
    "text": "risque.",
-   "start": 37.368,
-   "end": 37.855
+   "start": 38.04,
+   "end": 38.34
   },
   {
    "text": "Et",
-   "start": 38.193,
-   "end": 38.38
+   "start": 38.64,
+   "end": 38.76
   },
   {
    "text": "à",
-   "start": 38.38,
-   "end": 38.443
+   "start": 38.76,
+   "end": 38.86
   },
   {
    "text": "douze,",
-   "start": 38.443,
-   "end": 38.893
+   "start": 38.86,
+   "end": 39.2
   },
   {
    "text": "comme",
-   "start": 39.118,
-   "end": 39.305
+   "start": 39.36,
+   "end": 39.5
   },
   {
    "text": "lui,",
-   "start": 39.305,
-   "end": 39.581
+   "start": 39.5,
+   "end": 39.76
   },
   {
    "text": "le",
-   "start": 39.905,
-   "end": 39.98
+   "start": 40.04,
+   "end": 40.14
   },
   {
    "text": "risque",
-   "start": 39.98,
-   "end": 40.23
+   "start": 40.14,
+   "end": 40.34
   },
   {
    "text": "est",
-   "start": 40.23,
-   "end": 40.268
+   "start": 40.34,
+   "end": 40.58
   },
   {
    "text": "élevé.",
-   "start": 40.268,
-   "end": 40.768
+   "start": 40.58,
+   "end": 40.831
   },
   {
    "text": "Alors",
-   "start": 41.742,
-   "end": 41.992
+   "start": 41.154,
+   "end": 41.48
   },
   {
    "text": "on",
-   "start": 41.992,
-   "end": 42.054
+   "start": 41.48,
+   "end": 41.76
   },
   {
-   "text": "agit :",
-   "start": 42.054,
-   "end": 42.442
+   "text": "agit :",
+   "start": 41.76,
+   "end": 42.2
   },
   {
    "text": "changements",
-   "start": 42.742,
-   "end": 43.079
+   "start": 42.2,
+   "end": 42.76
   },
   {
    "text": "de",
-   "start": 43.079,
-   "end": 43.167
+   "start": 42.76,
+   "end": 42.96
   },
   {
    "text": "position,",
-   "start": 43.167,
-   "end": 43.804
+   "start": 42.96,
+   "end": 43.38
   },
   {
    "text": "matelas",
-   "start": 44.167,
-   "end": 44.404
+   "start": 43.68,
+   "end": 43.96
   },
   {
    "text": "adapté,",
-   "start": 44.404,
-   "end": 45.004
+   "start": 43.96,
+   "end": 44.44
   },
   {
    "text": "et",
-   "start": 45.342,
-   "end": 45.417
+   "start": 44.44,
+   "end": 44.78
   },
   {
    "text": "on",
-   "start": 45.417,
-   "end": 45.467
+   "start": 44.78,
+   "end": 45.04
   },
   {
    "text": "surveille",
-   "start": 45.467,
-   "end": 45.804
+   "start": 45.04,
+   "end": 45.28
   },
   {
    "text": "la",
-   "start": 45.804,
-   "end": 45.892
+   "start": 45.28,
+   "end": 45.44
   },
   {
    "text": "peau.",
-   "start": 45.892,
-   "end": 46.229
+   "start": 45.44,
+   "end": 45.74
   },
   {
    "text": "Série",
-   "start": 46.579,
-   "end": 46.954
+   "start": 46.08,
+   "end": 46.3
   },
   {
-   "text": "terminée :",
-   "start": 46.954,
-   "end": 47.504
+   "text": "terminée :",
+   "start": 46.3,
+   "end": 46.86
   },
   {
    "text": "les",
-   "start": 47.867,
-   "end": 47.942
+   "start": 47.18,
+   "end": 47.4
   },
   {
    "text": "plaies",
-   "start": 47.942,
-   "end": 48.117
+   "start": 47.4,
+   "end": 47.56
   },
   {
    "text": "n'ont",
-   "start": 48.117,
-   "end": 48.254
+   "start": 47.56,
+   "end": 47.82
   },
   {
    "text": "plus",
-   "start": 48.254,
-   "end": 48.417
+   "start": 47.82,
+   "end": 48.02
   },
   {
    "text": "de",
-   "start": 48.417,
-   "end": 48.529
+   "start": 48.02,
+   "end": 48.22
   },
   {
    "text": "secret",
-   "start": 48.529,
-   "end": 48.829
+   "start": 48.22,
+   "end": 48.32
   },
   {
    "text": "pour",
-   "start": 48.829,
-   "end": 48.992
+   "start": 48.32,
+   "end": 48.54
   },
   {
-   "text": "toi !",
-   "start": 48.992,
-   "end": 49.317
+   "text": "toi !",
+   "start": 48.54,
+   "end": 48.68
   }
  ]
 }
