@@ -1,0 +1,703 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 44.822,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.084,
+   "end": 6.936
+  },
+  {
+   "id": "nerfs",
+   "start": 7.885,
+   "end": 15.397
+  },
+  {
+   "id": "plaie",
+   "start": 16.342,
+   "end": 22.605
+  },
+  {
+   "id": "sang",
+   "start": 23.54,
+   "end": 27.865
+  },
+  {
+   "id": "geste",
+   "start": 28.868,
+   "end": 36.568
+  },
+  {
+   "id": "fin",
+   "start": 37.504,
+   "end": 44.479
+  }
+ ],
+ "words": [
+  {
+   "text": "Pied",
+   "start": 0.084,
+   "end": 0.24
+  },
+  {
+   "text": "diabétique :",
+   "start": 0.24,
+   "end": 0.817
+  },
+  {
+   "text": "un",
+   "start": 1.286,
+   "end": 1.346
+  },
+  {
+   "text": "caillou",
+   "start": 1.346,
+   "end": 1.611
+  },
+  {
+   "text": "dans",
+   "start": 1.611,
+   "end": 1.707
+  },
+  {
+   "text": "la",
+   "start": 1.707,
+   "end": 1.791
+  },
+  {
+   "text": "chaussure",
+   "start": 1.791,
+   "end": 2.139
+  },
+  {
+   "text": "depuis",
+   "start": 2.139,
+   "end": 2.344
+  },
+  {
+   "text": "trois",
+   "start": 2.344,
+   "end": 2.536
+  },
+  {
+   "text": "jours…",
+   "start": 2.536,
+   "end": 2.873
+  },
+  {
+   "text": "et",
+   "start": 3.101,
+   "end": 3.125
+  },
+  {
+   "text": "il",
+   "start": 3.125,
+   "end": 3.209
+  },
+  {
+   "text": "ne",
+   "start": 3.209,
+   "end": 3.317
+  },
+  {
+   "text": "sent",
+   "start": 3.317,
+   "end": 3.462
+  },
+  {
+   "text": "rien.",
+   "start": 3.462,
+   "end": 3.798
+  },
+  {
+   "text": "Une",
+   "start": 4.124,
+   "end": 4.328
+  },
+  {
+   "text": "petite",
+   "start": 4.328,
+   "end": 4.652
+  },
+  {
+   "text": "plaie,",
+   "start": 4.652,
+   "end": 4.941
+  },
+  {
+   "text": "ici,",
+   "start": 5.109,
+   "end": 5.518
+  },
+  {
+   "text": "peut",
+   "start": 5.77,
+   "end": 5.866
+  },
+  {
+   "text": "mener",
+   "start": 5.866,
+   "end": 6.131
+  },
+  {
+   "text": "à",
+   "start": 6.131,
+   "end": 6.167
+  },
+  {
+   "text": "l'amputation.",
+   "start": 6.167,
+   "end": 6.936
+  },
+  {
+   "text": "Pourquoi ?",
+   "start": 7.885,
+   "end": 8.409
+  },
+  {
+   "text": "Le",
+   "start": 8.809,
+   "end": 8.947
+  },
+  {
+   "text": "sucre",
+   "start": 8.947,
+   "end": 9.259
+  },
+  {
+   "text": "en",
+   "start": 9.259,
+   "end": 9.309
+  },
+  {
+   "text": "trop",
+   "start": 9.309,
+   "end": 9.585
+  },
+  {
+   "text": "abîme",
+   "start": 9.585,
+   "end": 9.947
+  },
+  {
+   "text": "les",
+   "start": 9.947,
+   "end": 10.022
+  },
+  {
+   "text": "petits",
+   "start": 10.022,
+   "end": 10.272
+  },
+  {
+   "text": "nerfs",
+   "start": 10.272,
+   "end": 10.447
+  },
+  {
+   "text": "des",
+   "start": 10.447,
+   "end": 10.534
+  },
+  {
+   "text": "pieds.",
+   "start": 10.534,
+   "end": 10.947
+  },
+  {
+   "text": "Le",
+   "start": 11.335,
+   "end": 11.434
+  },
+  {
+   "text": "pied",
+   "start": 11.434,
+   "end": 11.622
+  },
+  {
+   "text": "ne",
+   "start": 11.622,
+   "end": 11.735
+  },
+  {
+   "text": "sent",
+   "start": 11.735,
+   "end": 11.872
+  },
+  {
+   "text": "plus",
+   "start": 11.872,
+   "end": 12.035
+  },
+  {
+   "text": "la",
+   "start": 12.035,
+   "end": 12.134
+  },
+  {
+   "text": "douleur :",
+   "start": 12.134,
+   "end": 12.547
+  },
+  {
+   "text": "ni",
+   "start": 13.009,
+   "end": 13.11
+  },
+  {
+   "text": "le",
+   "start": 13.11,
+   "end": 13.197
+  },
+  {
+   "text": "caillou,",
+   "start": 13.197,
+   "end": 13.622
+  },
+  {
+   "text": "ni",
+   "start": 13.91,
+   "end": 13.985
+  },
+  {
+   "text": "la",
+   "start": 13.985,
+   "end": 14.072
+  },
+  {
+   "text": "brûlure,",
+   "start": 14.072,
+   "end": 14.572
+  },
+  {
+   "text": "ni",
+   "start": 14.86,
+   "end": 14.947
+  },
+  {
+   "text": "la",
+   "start": 14.947,
+   "end": 15.047
+  },
+  {
+   "text": "plaie.",
+   "start": 15.047,
+   "end": 15.397
+  },
+  {
+   "text": "Alors",
+   "start": 16.342,
+   "end": 16.642
+  },
+  {
+   "text": "ça",
+   "start": 16.642,
+   "end": 16.767
+  },
+  {
+   "text": "appuie,",
+   "start": 16.767,
+   "end": 17.205
+  },
+  {
+   "text": "toujours",
+   "start": 17.48,
+   "end": 17.792
+  },
+  {
+   "text": "au",
+   "start": 17.792,
+   "end": 17.83
+  },
+  {
+   "text": "même",
+   "start": 17.83,
+   "end": 18.017
+  },
+  {
+   "text": "endroit.",
+   "start": 18.017,
+   "end": 18.417
+  },
+  {
+   "text": "Sous",
+   "start": 18.755,
+   "end": 18.955
+  },
+  {
+   "text": "la",
+   "start": 18.955,
+   "end": 19.055
+  },
+  {
+   "text": "corne,",
+   "start": 19.055,
+   "end": 19.467
+  },
+  {
+   "text": "la",
+   "start": 19.73,
+   "end": 19.792
+  },
+  {
+   "text": "peau",
+   "start": 19.792,
+   "end": 19.942
+  },
+  {
+   "text": "s'abîme…",
+   "start": 19.942,
+   "end": 20.405
+  },
+  {
+   "text": "et",
+   "start": 20.78,
+   "end": 20.805
+  },
+  {
+   "text": "une",
+   "start": 20.805,
+   "end": 20.917
+  },
+  {
+   "text": "plaie",
+   "start": 20.917,
+   "end": 21.08
+  },
+  {
+   "text": "se",
+   "start": 21.08,
+   "end": 21.205
+  },
+  {
+   "text": "creuse,",
+   "start": 21.205,
+   "end": 21.667
+  },
+  {
+   "text": "sans",
+   "start": 21.855,
+   "end": 22.017
+  },
+  {
+   "text": "faire",
+   "start": 22.017,
+   "end": 22.217
+  },
+  {
+   "text": "mal.",
+   "start": 22.217,
+   "end": 22.605
+  },
+  {
+   "text": "Et",
+   "start": 23.54,
+   "end": 23.677
+  },
+  {
+   "text": "les",
+   "start": 23.677,
+   "end": 23.74
+  },
+  {
+   "text": "artères",
+   "start": 23.74,
+   "end": 24.052
+  },
+  {
+   "text": "abîmées",
+   "start": 24.052,
+   "end": 24.402
+  },
+  {
+   "text": "apportent",
+   "start": 24.402,
+   "end": 24.777
+  },
+  {
+   "text": "moins",
+   "start": 24.777,
+   "end": 24.952
+  },
+  {
+   "text": "de",
+   "start": 24.952,
+   "end": 25.065
+  },
+  {
+   "text": "sang :",
+   "start": 25.065,
+   "end": 25.34
+  },
+  {
+   "text": "la",
+   "start": 25.777,
+   "end": 25.84
+  },
+  {
+   "text": "plaie",
+   "start": 25.84,
+   "end": 26.065
+  },
+  {
+   "text": "guérit",
+   "start": 26.065,
+   "end": 26.327
+  },
+  {
+   "text": "mal,",
+   "start": 26.327,
+   "end": 26.627
+  },
+  {
+   "text": "et",
+   "start": 26.852,
+   "end": 26.89
+  },
+  {
+   "text": "s'infecte",
+   "start": 26.89,
+   "end": 27.39
+  },
+  {
+   "text": "vite.",
+   "start": 27.39,
+   "end": 27.865
+  },
+  {
+   "text": "Le",
+   "start": 28.868,
+   "end": 28.98
+  },
+  {
+   "text": "bon",
+   "start": 28.98,
+   "end": 29.105
+  },
+  {
+   "text": "réflexe :",
+   "start": 29.105,
+   "end": 29.73
+  },
+  {
+   "text": "regarder",
+   "start": 30.018,
+   "end": 30.368
+  },
+  {
+   "text": "ses",
+   "start": 30.368,
+   "end": 30.493
+  },
+  {
+   "text": "pieds",
+   "start": 30.493,
+   "end": 30.643
+  },
+  {
+   "text": "tous",
+   "start": 30.643,
+   "end": 30.768
+  },
+  {
+   "text": "les",
+   "start": 30.768,
+   "end": 30.893
+  },
+  {
+   "text": "jours,",
+   "start": 30.893,
+   "end": 31.23
+  },
+  {
+   "text": "même",
+   "start": 31.581,
+   "end": 31.756
+  },
+  {
+   "text": "dessous,",
+   "start": 31.756,
+   "end": 32.181
+  },
+  {
+   "text": "avec",
+   "start": 32.355,
+   "end": 32.605
+  },
+  {
+   "text": "un",
+   "start": 32.605,
+   "end": 32.643
+  },
+  {
+   "text": "miroir.",
+   "start": 32.643,
+   "end": 33.181
+  },
+  {
+   "text": "Vérifier",
+   "start": 33.518,
+   "end": 33.98
+  },
+  {
+   "text": "ses",
+   "start": 33.98,
+   "end": 34.105
+  },
+  {
+   "text": "chaussures",
+   "start": 34.105,
+   "end": 34.493
+  },
+  {
+   "text": "avant",
+   "start": 34.493,
+   "end": 34.643
+  },
+  {
+   "text": "de",
+   "start": 34.643,
+   "end": 34.718
+  },
+  {
+   "text": "les",
+   "start": 34.718,
+   "end": 34.793
+  },
+  {
+   "text": "mettre,",
+   "start": 34.793,
+   "end": 35.168
+  },
+  {
+   "text": "et",
+   "start": 35.456,
+   "end": 35.48
+  },
+  {
+   "text": "ne",
+   "start": 35.48,
+   "end": 35.593
+  },
+  {
+   "text": "jamais",
+   "start": 35.593,
+   "end": 35.831
+  },
+  {
+   "text": "marcher",
+   "start": 35.831,
+   "end": 36.118
+  },
+  {
+   "text": "pieds",
+   "start": 36.118,
+   "end": 36.306
+  },
+  {
+   "text": "nus.",
+   "start": 36.306,
+   "end": 36.568
+  },
+  {
+   "text": "Et",
+   "start": 37.504,
+   "end": 37.629
+  },
+  {
+   "text": "la",
+   "start": 37.629,
+   "end": 37.729
+  },
+  {
+   "text": "moindre",
+   "start": 37.729,
+   "end": 38.079
+  },
+  {
+   "text": "plaie ?",
+   "start": 38.079,
+   "end": 38.416
+  },
+  {
+   "text": "On",
+   "start": 38.754,
+   "end": 38.892
+  },
+  {
+   "text": "consulte",
+   "start": 38.892,
+   "end": 39.367
+  },
+  {
+   "text": "vite.",
+   "start": 39.379,
+   "end": 39.829
+  },
+  {
+   "text": "Prochaine",
+   "start": 40.191,
+   "end": 40.554
+  },
+  {
+   "text": "vidéo :",
+   "start": 40.554,
+   "end": 41.029
+  },
+  {
+   "text": "ulcère",
+   "start": 41.342,
+   "end": 41.654
+  },
+  {
+   "text": "veineux",
+   "start": 41.654,
+   "end": 41.979
+  },
+  {
+   "text": "ou",
+   "start": 41.979,
+   "end": 42.066
+  },
+  {
+   "text": "artériel…",
+   "start": 42.066,
+   "end": 42.629
+  },
+  {
+   "text": "et",
+   "start": 43.092,
+   "end": 43.117
+  },
+  {
+   "text": "la",
+   "start": 43.117,
+   "end": 43.229
+  },
+  {
+   "text": "bande",
+   "start": 43.229,
+   "end": 43.529
+  },
+  {
+   "text": "qui",
+   "start": 43.529,
+   "end": 43.654
+  },
+  {
+   "text": "peut",
+   "start": 43.654,
+   "end": 43.767
+  },
+  {
+   "text": "tout",
+   "start": 43.767,
+   "end": 43.892
+  },
+  {
+   "text": "aggraver.",
+   "start": 43.892,
+   "end": 44.479
+  }
+ ]
+}

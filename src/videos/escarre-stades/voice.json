@@ -1,0 +1,728 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 48.708,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.05,
+   "end": 7.031
+  },
+  {
+   "id": "stade1",
+   "start": 7.968,
+   "end": 14.131
+  },
+  {
+   "id": "stade2",
+   "start": 15.082,
+   "end": 21.145
+  },
+  {
+   "id": "stade3",
+   "start": 22.1,
+   "end": 27.775
+  },
+  {
+   "id": "stade4",
+   "start": 28.735,
+   "end": 34.834
+  },
+  {
+   "id": "inclassable",
+   "start": 35.776,
+   "end": 41.251
+  },
+  {
+   "id": "fin",
+   "start": 42.218,
+   "end": 48.356
+  }
+ ],
+ "words": [
+  {
+   "text": "Escarre",
+   "start": 0.05,
+   "end": 0.471
+  },
+  {
+   "text": "de",
+   "start": 0.471,
+   "end": 0.567
+  },
+  {
+   "text": "stade",
+   "start": 0.567,
+   "end": 0.843
+  },
+  {
+   "text": "quatre :",
+   "start": 0.843,
+   "end": 1.24
+  },
+  {
+   "text": "on",
+   "start": 1.54,
+   "end": 1.564
+  },
+  {
+   "text": "voit",
+   "start": 1.564,
+   "end": 1.721
+  },
+  {
+   "text": "l'os.",
+   "start": 1.721,
+   "end": 2.153
+  },
+  {
+   "text": "Et",
+   "start": 2.477,
+   "end": 2.598
+  },
+  {
+   "text": "pourtant,",
+   "start": 2.598,
+   "end": 3.078
+  },
+  {
+   "text": "tout",
+   "start": 3.367,
+   "end": 3.463
+  },
+  {
+   "text": "a",
+   "start": 3.463,
+   "end": 3.559
+  },
+  {
+   "text": "commencé…",
+   "start": 3.559,
+   "end": 4.136
+  },
+  {
+   "text": "par",
+   "start": 4.352,
+   "end": 4.485
+  },
+  {
+   "text": "une",
+   "start": 4.485,
+   "end": 4.581
+  },
+  {
+   "text": "simple",
+   "start": 4.581,
+   "end": 4.905
+  },
+  {
+   "text": "rougeur.",
+   "start": 4.905,
+   "end": 5.47
+  },
+  {
+   "text": "Voici",
+   "start": 5.805,
+   "end": 6.154
+  },
+  {
+   "text": "les",
+   "start": 6.154,
+   "end": 6.238
+  },
+  {
+   "text": "quatre",
+   "start": 6.238,
+   "end": 6.551
+  },
+  {
+   "text": "stades.",
+   "start": 6.551,
+   "end": 7.031
+  },
+  {
+   "text": "Stade",
+   "start": 7.968,
+   "end": 8.331
+  },
+  {
+   "text": "un :",
+   "start": 8.331,
+   "end": 8.53
+  },
+  {
+   "text": "la",
+   "start": 9.005,
+   "end": 9.081
+  },
+  {
+   "text": "peau",
+   "start": 9.081,
+   "end": 9.23
+  },
+  {
+   "text": "est",
+   "start": 9.23,
+   "end": 9.28
+  },
+  {
+   "text": "intacte,",
+   "start": 9.28,
+   "end": 9.868
+  },
+  {
+   "text": "mais",
+   "start": 10.093,
+   "end": 10.181
+  },
+  {
+   "text": "la",
+   "start": 10.181,
+   "end": 10.268
+  },
+  {
+   "text": "rougeur",
+   "start": 10.268,
+   "end": 10.618
+  },
+  {
+   "text": "ne",
+   "start": 10.618,
+   "end": 10.706
+  },
+  {
+   "text": "blanchit",
+   "start": 10.706,
+   "end": 11.018
+  },
+  {
+   "text": "pas",
+   "start": 11.018,
+   "end": 11.143
+  },
+  {
+   "text": "sous",
+   "start": 11.143,
+   "end": 11.28
+  },
+  {
+   "text": "le",
+   "start": 11.28,
+   "end": 11.368
+  },
+  {
+   "text": "doigt.",
+   "start": 11.368,
+   "end": 11.693
+  },
+  {
+   "text": "En",
+   "start": 12.03,
+   "end": 12.193
+  },
+  {
+   "text": "dessous,",
+   "start": 12.193,
+   "end": 12.655
+  },
+  {
+   "text": "les",
+   "start": 12.968,
+   "end": 13.03
+  },
+  {
+   "text": "tissus",
+   "start": 13.03,
+   "end": 13.381
+  },
+  {
+   "text": "souffrent",
+   "start": 13.381,
+   "end": 13.706
+  },
+  {
+   "text": "déjà.",
+   "start": 13.706,
+   "end": 14.131
+  },
+  {
+   "text": "Stade",
+   "start": 15.082,
+   "end": 15.445
+  },
+  {
+   "text": "deux :",
+   "start": 15.445,
+   "end": 15.72
+  },
+  {
+   "text": "la",
+   "start": 16.095,
+   "end": 16.183
+  },
+  {
+   "text": "peau",
+   "start": 16.183,
+   "end": 16.357
+  },
+  {
+   "text": "s'ouvre",
+   "start": 16.357,
+   "end": 16.645
+  },
+  {
+   "text": "en",
+   "start": 16.645,
+   "end": 16.683
+  },
+  {
+   "text": "surface.",
+   "start": 16.683,
+   "end": 17.395
+  },
+  {
+   "text": "Une",
+   "start": 17.745,
+   "end": 17.933
+  },
+  {
+   "text": "cloque,",
+   "start": 17.933,
+   "end": 18.32
+  },
+  {
+   "text": "ou",
+   "start": 18.633,
+   "end": 18.683
+  },
+  {
+   "text": "une",
+   "start": 18.683,
+   "end": 18.808
+  },
+  {
+   "text": "plaie",
+   "start": 18.808,
+   "end": 18.982
+  },
+  {
+   "text": "peu",
+   "start": 18.982,
+   "end": 19.108
+  },
+  {
+   "text": "profonde",
+   "start": 19.108,
+   "end": 19.532
+  },
+  {
+   "text": "et",
+   "start": 19.532,
+   "end": 19.57
+  },
+  {
+   "text": "rose :",
+   "start": 19.57,
+   "end": 19.957
+  },
+  {
+   "text": "le",
+   "start": 20.32,
+   "end": 20.395
+  },
+  {
+   "text": "derme",
+   "start": 20.395,
+   "end": 20.62
+  },
+  {
+   "text": "est",
+   "start": 20.62,
+   "end": 20.657
+  },
+  {
+   "text": "touché.",
+   "start": 20.657,
+   "end": 21.145
+  },
+  {
+   "text": "Stade",
+   "start": 22.1,
+   "end": 22.45
+  },
+  {
+   "text": "trois :",
+   "start": 22.45,
+   "end": 22.812
+  },
+  {
+   "text": "toute",
+   "start": 23.1,
+   "end": 23.275
+  },
+  {
+   "text": "l'épaisseur",
+   "start": 23.275,
+   "end": 23.688
+  },
+  {
+   "text": "de",
+   "start": 23.688,
+   "end": 23.775
+  },
+  {
+   "text": "la",
+   "start": 23.775,
+   "end": 23.875
+  },
+  {
+   "text": "peau",
+   "start": 23.875,
+   "end": 24.05
+  },
+  {
+   "text": "est",
+   "start": 24.05,
+   "end": 24.1
+  },
+  {
+   "text": "détruite.",
+   "start": 24.1,
+   "end": 24.738
+  },
+  {
+   "text": "On",
+   "start": 25.075,
+   "end": 25.213
+  },
+  {
+   "text": "voit",
+   "start": 25.213,
+   "end": 25.35
+  },
+  {
+   "text": "la",
+   "start": 25.35,
+   "end": 25.45
+  },
+  {
+   "text": "graisse,",
+   "start": 25.45,
+   "end": 25.95
+  },
+  {
+   "text": "mais",
+   "start": 26.25,
+   "end": 26.363
+  },
+  {
+   "text": "pas",
+   "start": 26.363,
+   "end": 26.488
+  },
+  {
+   "text": "encore",
+   "start": 26.488,
+   "end": 26.75
+  },
+  {
+   "text": "le",
+   "start": 26.75,
+   "end": 26.837
+  },
+  {
+   "text": "muscle",
+   "start": 26.837,
+   "end": 27.175
+  },
+  {
+   "text": "ni",
+   "start": 27.175,
+   "end": 27.3
+  },
+  {
+   "text": "l'os.",
+   "start": 27.3,
+   "end": 27.775
+  },
+  {
+   "text": "Stade",
+   "start": 28.735,
+   "end": 29.059
+  },
+  {
+   "text": "quatre :",
+   "start": 29.059,
+   "end": 29.485
+  },
+  {
+   "text": "la",
+   "start": 29.922,
+   "end": 29.985
+  },
+  {
+   "text": "plaie",
+   "start": 29.985,
+   "end": 30.147
+  },
+  {
+   "text": "descend",
+   "start": 30.147,
+   "end": 30.46
+  },
+  {
+   "text": "jusqu'au",
+   "start": 30.46,
+   "end": 30.759
+  },
+  {
+   "text": "muscle,",
+   "start": 30.759,
+   "end": 31.134
+  },
+  {
+   "text": "au",
+   "start": 31.297,
+   "end": 31.335
+  },
+  {
+   "text": "tendon…",
+   "start": 31.335,
+   "end": 31.785
+  },
+  {
+   "text": "ou",
+   "start": 31.985,
+   "end": 32.072
+  },
+  {
+   "text": "à",
+   "start": 32.072,
+   "end": 32.135
+  },
+  {
+   "text": "l'os.",
+   "start": 32.135,
+   "end": 32.609
+  },
+  {
+   "text": "Le",
+   "start": 32.947,
+   "end": 33.16
+  },
+  {
+   "text": "risque",
+   "start": 33.16,
+   "end": 33.447
+  },
+  {
+   "text": "d'infection",
+   "start": 33.447,
+   "end": 33.959
+  },
+  {
+   "text": "grave",
+   "start": 33.959,
+   "end": 34.209
+  },
+  {
+   "text": "est",
+   "start": 34.209,
+   "end": 34.247
+  },
+  {
+   "text": "majeur.",
+   "start": 34.247,
+   "end": 34.834
+  },
+  {
+   "text": "Et",
+   "start": 35.776,
+   "end": 35.913
+  },
+  {
+   "text": "si",
+   "start": 35.913,
+   "end": 36.076
+  },
+  {
+   "text": "une",
+   "start": 36.076,
+   "end": 36.151
+  },
+  {
+   "text": "croûte",
+   "start": 36.151,
+   "end": 36.463
+  },
+  {
+   "text": "noire",
+   "start": 36.463,
+   "end": 36.826
+  },
+  {
+   "text": "recouvre",
+   "start": 36.826,
+   "end": 37.251
+  },
+  {
+   "text": "le",
+   "start": 37.251,
+   "end": 37.351
+  },
+  {
+   "text": "fond ?",
+   "start": 37.351,
+   "end": 37.651
+  },
+  {
+   "text": "On",
+   "start": 37.989,
+   "end": 38.126
+  },
+  {
+   "text": "ne",
+   "start": 38.126,
+   "end": 38.201
+  },
+  {
+   "text": "peut",
+   "start": 38.201,
+   "end": 38.301
+  },
+  {
+   "text": "pas",
+   "start": 38.301,
+   "end": 38.426
+  },
+  {
+   "text": "voir",
+   "start": 38.426,
+   "end": 38.651
+  },
+  {
+   "text": "sa",
+   "start": 38.651,
+   "end": 38.751
+  },
+  {
+   "text": "profondeur :",
+   "start": 38.751,
+   "end": 39.401
+  },
+  {
+   "text": "l'escarre",
+   "start": 39.851,
+   "end": 40.276
+  },
+  {
+   "text": "est",
+   "start": 40.276,
+   "end": 40.313
+  },
+  {
+   "text": "dite",
+   "start": 40.313,
+   "end": 40.514
+  },
+  {
+   "text": "inclassable.",
+   "start": 40.514,
+   "end": 41.251
+  },
+  {
+   "text": "Mais",
+   "start": 42.218,
+   "end": 42.356
+  },
+  {
+   "text": "au",
+   "start": 42.356,
+   "end": 42.419
+  },
+  {
+   "text": "fait,",
+   "start": 42.419,
+   "end": 42.806
+  },
+  {
+   "text": "ce",
+   "start": 42.993,
+   "end": 43.143
+  },
+  {
+   "text": "noir,",
+   "start": 43.143,
+   "end": 43.544
+  },
+  {
+   "text": "ce",
+   "start": 43.781,
+   "end": 43.919
+  },
+  {
+   "text": "jaune,",
+   "start": 43.919,
+   "end": 44.294
+  },
+  {
+   "text": "ce",
+   "start": 44.593,
+   "end": 44.756
+  },
+  {
+   "text": "rouge…",
+   "start": 44.756,
+   "end": 45.118
+  },
+  {
+   "text": "que",
+   "start": 45.368,
+   "end": 45.468
+  },
+  {
+   "text": "veulent",
+   "start": 45.468,
+   "end": 45.618
+  },
+  {
+   "text": "dire",
+   "start": 45.618,
+   "end": 45.794
+  },
+  {
+   "text": "ces",
+   "start": 45.794,
+   "end": 45.893
+  },
+  {
+   "text": "couleurs ?",
+   "start": 45.893,
+   "end": 46.381
+  },
+  {
+   "text": "Réponse",
+   "start": 46.731,
+   "end": 47.268
+  },
+  {
+   "text": "dans",
+   "start": 47.268,
+   "end": 47.356
+  },
+  {
+   "text": "la",
+   "start": 47.356,
+   "end": 47.444
+  },
+  {
+   "text": "prochaine",
+   "start": 47.444,
+   "end": 47.843
+  },
+  {
+   "text": "vidéo !",
+   "start": 47.843,
+   "end": 48.356
+  }
+ ]
+}

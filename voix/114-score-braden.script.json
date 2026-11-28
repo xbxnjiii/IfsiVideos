@@ -1,0 +1,32 @@
+[
+ {
+  "id": "intro",
+  "rate": "+4%",
+  "text": "Score de Braden : douze. Ton patient est-il à risque d'escarre ? Six questions suffisent pour le savoir."
+ },
+ {
+  "id": "principe",
+  "rate": "+0%",
+  "text": "Le score de Braden évalue le risque d'escarre avec six critères. Chacun vaut de un à quatre points, et plus le score est bas, plus le risque est grand."
+ },
+ {
+  "id": "criteres1",
+  "rate": "+0%",
+  "text": "Un : la perception, est-ce qu'il sent la douleur ? Deux : l'humidité de sa peau. Trois : son activité, est-ce qu'il marche ?"
+ },
+ {
+  "id": "criteres2",
+  "rate": "+0%",
+  "text": "Quatre : sa mobilité, peut-il bouger seul dans son lit ? Cinq : sa nutrition. Six : les frottements, quand il glisse dans le lit."
+ },
+ {
+  "id": "seuil",
+  "rate": "+0%",
+  "text": "Le total va de six à vingt-trois. À dix-huit ou moins, le patient est à risque. Et à douze, comme lui, le risque est élevé."
+ },
+ {
+  "id": "fin",
+  "rate": "+0%",
+  "text": "Alors on agit : changements de position, matelas adapté, et on surveille la peau. Série terminée : les plaies n'ont plus de secret pour toi !"
+ }
+]

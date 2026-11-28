@@ -900,6 +900,23 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   `docs/lpi/storyboard-escarre-massage.md`. PyAV 19 casse faster-whisper (`metadata_errors`) : `pip install
   --break-system-packages --only-binary=:all: "av>=12,<16"`.
 
+- **Les 8 dernières vidéos de la série pixel** (n° 107 à 114, demandées : « lance le reste, je te fais confiance, il faut
+  simplement que l'accroche soit bonne » ; voix gratuite d'abord, Laura après validation) : `Escarre-Stades` (107),
+  `Plaie-Couleurs` (108), `Pied-Diabetique-Pixel` (109), `Ulcere-Jambe` (110), `Tetanos` (111), `Cicatrisation` (112),
+  `Plaie-Chronique-Pixel` (113), `Score-Braden` (114, fin de série « SÉRIE TERMINÉE »). Accroches, déroulé et sources :
+  `docs/lpi/storyboard-plaies-pixel.md` et l'en-tête de chaque `Scenes.tsx`. Kit commun **`src/brand/pixelshow.tsx`**
+  (`ramp`, `during`, `label`, `banner` (au-delà de 10 caractères, police 8), `sectionLayer`, `PixelNext` (`kicker`),
+  `PixelEpisode` (fondus silencieux, fond clair), `pixelMascot`) ; nouvelles briques dans `pixelplaies.tsx` : coupe
+  `crater` (cratère en bol depuis la peau), `bed` (fond tapissé du code couleur), `blister`, `scab` (croûte noire),
+  `fill` (bourgeon qui comble), `epi` (peau rose depuis les bords), `nerve` (nerf qui s'éteint, influx roses), `callus`,
+  `pebble`, `insole` (semelle), `nail` (clou rouillé) ; `pxWoundTop` (plaie vue de dessus en zones noir → jaune → rouge,
+  liseré rose), `pxSkinPatch`, `pxLegs` (deux jambes : œdème et dermite ocre, pâleur, vaisseaux en transparence, bande
+  qui s'enroule), `pxShoeFoot` (basket avec fenêtre en transparence sur le caillou), `pxBareFootNail` (pied nu, planche en
+  vrai bois, clou). Code couleur des plaies en vraies couleurs dans `PX` (`necro`, `fibrin`, `granu`, `epith`). Voix :
+  « Veineux : on comprime. » partait en anglais → « Pour l'ulcère veineux, on comprime. ». `at()` : un sigle prononcé
+  lettre par lettre garde son mot affiché (« l'IPS » → `at('ips', "l'ips")`). Ne pas supprimer
+  `/tmp/remotion-webpack-bundle-*` pendant qu'un `npm run qa` tourne (les images en cours échouent).
+
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 
 - Connecteur ElevenLabs : voix `Laura` (`MmafIMKg28Wr0yMh8CEB`), modèle `eleven_v4` ; l'ancien flow `6O4tHaBowSG52722wkdC` n'est plus accessible

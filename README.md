@@ -117,6 +117,14 @@ pas de logiciel de montage, pas de banque d'images.
 | 104 | L'anatomie : la cellule, **schéma annoté** (15 structures légendées au mot) ; voix gratuite, directives Instagram | `La-Cellule-Schema` | [voix/104-la-cellule-schema.script.json](voix/104-la-cellule-schema.script.json) | — |
 | 105 | Les plaies 1/10 (**fenêtre pixel 8-bit**, pilote) : escarre, tu masses ? (ça part de l'os, masser écrase, on soulage l'appui ; boucle) ; voix Laura | `Escarre-Massage` | [voix/105-escarre-massage.script.json](voix/105-escarre-massage.script.json) | — |
 | 106 | Les plaies 2/10 (pixel 8-bit) : le test du doigt (blanchit / reste rouge = stade 1, peau foncée ; boucle) ; voix gratuite | `Escarre-Test-Doigt` | [voix/106-escarre-test-doigt.script.json](voix/106-escarre-test-doigt.script.json) | — |
+| 107 | Les plaies 3/10 (pixel 8-bit) : les 4 stades de l'escarre ; voix gratuite | `Escarre-Stades` | [voix/107-escarre-stades.script.json](voix/107-escarre-stades.script.json) | — |
+| 108 | Les plaies 4/10 (pixel 8-bit) : noir, jaune, rouge, rose : le code couleur ; voix gratuite | `Plaie-Couleurs` | [voix/108-plaie-couleurs.script.json](voix/108-plaie-couleurs.script.json) | — |
+| 109 | Les plaies 5/10 (pixel 8-bit) : pied diabétique ; voix gratuite | `Pied-Diabetique-Pixel` | [voix/109-pied-diabetique-pixel.script.json](voix/109-pied-diabetique-pixel.script.json) | — |
+| 110 | Les plaies 6/10 (pixel 8-bit) : ulcère veineux ou artériel ; voix gratuite | `Ulcere-Jambe` | [voix/110-ulcere-jambe.script.json](voix/110-ulcere-jambe.script.json) | — |
+| 111 | Les plaies 7/10 (pixel 8-bit) : le tétanos et le clou rouillé ; voix gratuite | `Tetanos` | [voix/111-tetanos.script.json](voix/111-tetanos.script.json) | — |
+| 112 | Les plaies 8/10 (pixel 8-bit) : la cicatrisation en 4 étapes ; voix gratuite | `Cicatrisation` | [voix/112-cicatrisation.script.json](voix/112-cicatrisation.script.json) | — |
+| 113 | Les plaies 9/10 (pixel 8-bit) : la plaie chronique ; voix gratuite | `Plaie-Chronique-Pixel` | [voix/113-plaie-chronique-pixel.script.json](voix/113-plaie-chronique-pixel.script.json) | — |
+| 114 | Les plaies 10/10 (pixel 8-bit) : le score de Braden (fin de série) ; voix gratuite | `Score-Braden` | [voix/114-score-braden.script.json](voix/114-score-braden.script.json) | — |
 
 ## Utilisation
 

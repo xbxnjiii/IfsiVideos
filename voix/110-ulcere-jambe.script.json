@@ -1,0 +1,32 @@
+[
+ {
+  "id": "intro",
+  "rate": "+4%",
+  "text": "Ulcère de jambe : une même bande peut soigner l'un… et aggraver l'autre. Veineux ou artériel, tu sais les reconnaître ?"
+ },
+ {
+  "id": "veineux",
+  "rate": "+0%",
+  "text": "L'ulcère veineux : le sang remonte mal vers le cœur. Il stagne dans la jambe, qui gonfle. La plaie est grande, peu profonde, souvent près de la cheville, côté intérieur."
+ },
+ {
+  "id": "arteriel",
+  "rate": "+0%",
+  "text": "L'ulcère artériel, c'est l'inverse : le sang arrive mal. Le pied est froid et pâle. La plaie est petite et creusée, souvent sur le pied ou les orteils. Elle fait très mal, surtout jambe levée."
+ },
+ {
+  "id": "bande",
+  "rate": "+0%",
+  "text": "Pour l'ulcère veineux, le traitement de base, c'est la compression : la bande aide le sang à remonter. Mais sur des artères bouchées, elle couperait le peu de sang qui arrive."
+ },
+ {
+  "id": "ips",
+  "rate": "+0%",
+  "text": "Alors avant toute compression, on vérifie les artères : c'est l'{IPS|I P S}, la pression à la cheville comparée à celle du bras."
+ },
+ {
+  "id": "fin",
+  "rate": "+0%",
+  "text": "Pour l'ulcère veineux, on comprime. Pour l'artériel, jamais sans avis médical. Prochaine vidéo : le tétanos… et le clou rouillé."
+ }
+]

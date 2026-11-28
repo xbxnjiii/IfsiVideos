@@ -1,0 +1,32 @@
+[
+ {
+  "id": "intro",
+  "rate": "+4%",
+  "text": "Un clou rouillé dans le pied : le danger, ce n'est pas la rouille. C'est le tétanos… un microbe qui adore les plaies profondes."
+ },
+ {
+  "id": "microbe",
+  "rate": "+0%",
+  "text": "Ce microbe vit dans la terre, sous forme de spores : des petites capsules très résistantes. Le clou les fait entrer tout au fond de la plaie."
+ },
+ {
+  "id": "profond",
+  "rate": "+0%",
+  "text": "Au fond, il n'y a presque pas d'oxygène : c'est là qu'elles se réveillent. Elles fabriquent une toxine, un poison qui attaque les nerfs."
+ },
+ {
+  "id": "muscles",
+  "rate": "+0%",
+  "text": "Résultat : des contractures, les muscles se raidissent, d'abord à la mâchoire. Le tétanos peut tuer."
+ },
+ {
+  "id": "vaccin",
+  "rate": "+0%",
+  "text": "La seule vraie protection, c'est le vaccin. En France, chez l'adulte : un rappel à vingt-cinq, quarante-cinq et soixante-cinq ans, puis tous les dix ans."
+ },
+ {
+  "id": "fin",
+  "rate": "+0%",
+  "text": "Une plaie souillée ? On lave, on désinfecte… et on vérifie le carnet de vaccination. Prochaine vidéo : comment une plaie cicatrise."
+ }
+]

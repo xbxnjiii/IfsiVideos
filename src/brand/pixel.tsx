@@ -46,6 +46,15 @@ export const PX = {
 	red: '#E0525C',
 	/** tissu qui souffre en profondeur (lésion des tissus profonds : violacé) */
 	lesion: '#6E2B3D',
+	// code couleur des plaies (fixe pour toute la série, vraies couleurs)
+	/** nécrose : noir */
+	necro: '#2B2118',
+	/** fibrine : jaune */
+	fibrin: '#E8C547',
+	/** bourgeon : rouge */
+	granu: '#E0525C',
+	/** épidermisation : rose */
+	epith: '#F7A8B8',
 } as const;
 
 const RGB: Record<string, [number, number, number]> = {};

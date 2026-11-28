@@ -1,0 +1,703 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 49.022,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.049,
+   "end": 5.819
+  },
+  {
+   "id": "principe",
+   "start": 6.744,
+   "end": 14.019
+  },
+  {
+   "id": "criteres1",
+   "start": 14.986,
+   "end": 22.799
+  },
+  {
+   "id": "criteres2",
+   "start": 23.756,
+   "end": 32.031
+  },
+  {
+   "id": "seuil",
+   "start": 32.97,
+   "end": 40.12
+  },
+  {
+   "id": "fin",
+   "start": 41.093,
+   "end": 48.669
+  }
+ ],
+ "words": [
+  {
+   "text": "Score",
+   "start": 0.049,
+   "end": 0.386
+  },
+  {
+   "text": "de",
+   "start": 0.386,
+   "end": 0.482
+  },
+  {
+   "text": "Braden :",
+   "start": 0.482,
+   "end": 0.951
+  },
+  {
+   "text": "douze.",
+   "start": 1.359,
+   "end": 1.804
+  },
+  {
+   "text": "Ton",
+   "start": 2.128,
+   "end": 2.285
+  },
+  {
+   "text": "patient",
+   "start": 2.285,
+   "end": 2.645
+  },
+  {
+   "text": "est-il",
+   "start": 2.645,
+   "end": 2.874
+  },
+  {
+   "text": "à",
+   "start": 2.874,
+   "end": 2.91
+  },
+  {
+   "text": "risque",
+   "start": 2.91,
+   "end": 3.198
+  },
+  {
+   "text": "d'escarre ?",
+   "start": 3.198,
+   "end": 3.787
+  },
+  {
+   "text": "Six",
+   "start": 4.112,
+   "end": 4.34
+  },
+  {
+   "text": "questions",
+   "start": 4.34,
+   "end": 4.677
+  },
+  {
+   "text": "suffisent",
+   "start": 4.677,
+   "end": 5.074
+  },
+  {
+   "text": "pour",
+   "start": 5.074,
+   "end": 5.206
+  },
+  {
+   "text": "le",
+   "start": 5.206,
+   "end": 5.278
+  },
+  {
+   "text": "savoir.",
+   "start": 5.278,
+   "end": 5.819
+  },
+  {
+   "text": "Le",
+   "start": 6.744,
+   "end": 6.931
+  },
+  {
+   "text": "score",
+   "start": 6.931,
+   "end": 7.181
+  },
+  {
+   "text": "de",
+   "start": 7.181,
+   "end": 7.269
+  },
+  {
+   "text": "Braden",
+   "start": 7.269,
+   "end": 7.681
+  },
+  {
+   "text": "évalue",
+   "start": 7.681,
+   "end": 8.006
+  },
+  {
+   "text": "le",
+   "start": 8.006,
+   "end": 8.107
+  },
+  {
+   "text": "risque",
+   "start": 8.107,
+   "end": 8.381
+  },
+  {
+   "text": "d'escarre",
+   "start": 8.381,
+   "end": 8.832
+  },
+  {
+   "text": "avec",
+   "start": 8.832,
+   "end": 9.019
+  },
+  {
+   "text": "six",
+   "start": 9.019,
+   "end": 9.144
+  },
+  {
+   "text": "critères.",
+   "start": 9.144,
+   "end": 9.744
+  },
+  {
+   "text": "Chacun",
+   "start": 10.082,
+   "end": 10.519
+  },
+  {
+   "text": "vaut",
+   "start": 10.519,
+   "end": 10.644
+  },
+  {
+   "text": "de",
+   "start": 10.644,
+   "end": 10.794
+  },
+  {
+   "text": "un",
+   "start": 10.794,
+   "end": 10.931
+  },
+  {
+   "text": "à",
+   "start": 10.931,
+   "end": 10.994
+  },
+  {
+   "text": "quatre",
+   "start": 10.994,
+   "end": 11.344
+  },
+  {
+   "text": "points,",
+   "start": 11.344,
+   "end": 11.657
+  },
+  {
+   "text": "et",
+   "start": 11.994,
+   "end": 12.019
+  },
+  {
+   "text": "plus",
+   "start": 12.019,
+   "end": 12.219
+  },
+  {
+   "text": "le",
+   "start": 12.219,
+   "end": 12.319
+  },
+  {
+   "text": "score",
+   "start": 12.319,
+   "end": 12.582
+  },
+  {
+   "text": "est",
+   "start": 12.582,
+   "end": 12.631
+  },
+  {
+   "text": "bas,",
+   "start": 12.631,
+   "end": 12.881
+  },
+  {
+   "text": "plus",
+   "start": 13.107,
+   "end": 13.319
+  },
+  {
+   "text": "le",
+   "start": 13.319,
+   "end": 13.419
+  },
+  {
+   "text": "risque",
+   "start": 13.419,
+   "end": 13.657
+  },
+  {
+   "text": "est",
+   "start": 13.657,
+   "end": 13.694
+  },
+  {
+   "text": "grand.",
+   "start": 13.694,
+   "end": 14.019
+  },
+  {
+   "text": "Un :",
+   "start": 14.986,
+   "end": 15.236
+  },
+  {
+   "text": "la",
+   "start": 15.574,
+   "end": 15.636
+  },
+  {
+   "text": "perception,",
+   "start": 15.636,
+   "end": 16.361
+  },
+  {
+   "text": "est-ce",
+   "start": 16.686,
+   "end": 16.811
+  },
+  {
+   "text": "qu'il",
+   "start": 16.811,
+   "end": 16.974
+  },
+  {
+   "text": "sent",
+   "start": 16.974,
+   "end": 17.111
+  },
+  {
+   "text": "la",
+   "start": 17.111,
+   "end": 17.199
+  },
+  {
+   "text": "douleur ?",
+   "start": 17.199,
+   "end": 17.686
+  },
+  {
+   "text": "Deux :",
+   "start": 18.024,
+   "end": 18.436
+  },
+  {
+   "text": "l'humidité",
+   "start": 18.849,
+   "end": 19.299
+  },
+  {
+   "text": "de",
+   "start": 19.299,
+   "end": 19.412
+  },
+  {
+   "text": "sa",
+   "start": 19.412,
+   "end": 19.537
+  },
+  {
+   "text": "peau.",
+   "start": 19.537,
+   "end": 19.886
+  },
+  {
+   "text": "Trois :",
+   "start": 20.236,
+   "end": 20.574
+  },
+  {
+   "text": "son",
+   "start": 20.874,
+   "end": 20.986
+  },
+  {
+   "text": "activité,",
+   "start": 20.986,
+   "end": 21.699
+  },
+  {
+   "text": "est-ce",
+   "start": 21.986,
+   "end": 22.149
+  },
+  {
+   "text": "qu'il",
+   "start": 22.149,
+   "end": 22.324
+  },
+  {
+   "text": "marche ?",
+   "start": 22.324,
+   "end": 22.799
+  },
+  {
+   "text": "Quatre :",
+   "start": 23.756,
+   "end": 24.194
+  },
+  {
+   "text": "sa",
+   "start": 24.619,
+   "end": 24.731
+  },
+  {
+   "text": "mobilité,",
+   "start": 24.731,
+   "end": 25.406
+  },
+  {
+   "text": "peut-il",
+   "start": 25.731,
+   "end": 26.043
+  },
+  {
+   "text": "bouger",
+   "start": 26.043,
+   "end": 26.293
+  },
+  {
+   "text": "seul",
+   "start": 26.293,
+   "end": 26.556
+  },
+  {
+   "text": "dans",
+   "start": 26.556,
+   "end": 26.668
+  },
+  {
+   "text": "son",
+   "start": 26.668,
+   "end": 26.843
+  },
+  {
+   "text": "lit ?",
+   "start": 26.843,
+   "end": 27.106
+  },
+  {
+   "text": "Cinq :",
+   "start": 27.444,
+   "end": 27.981
+  },
+  {
+   "text": "sa",
+   "start": 28.256,
+   "end": 28.393
+  },
+  {
+   "text": "nutrition.",
+   "start": 28.393,
+   "end": 29.069
+  },
+  {
+   "text": "Six :",
+   "start": 29.419,
+   "end": 29.806
+  },
+  {
+   "text": "les",
+   "start": 30.169,
+   "end": 30.243
+  },
+  {
+   "text": "frottements,",
+   "start": 30.243,
+   "end": 30.781
+  },
+  {
+   "text": "quand",
+   "start": 30.993,
+   "end": 31.093
+  },
+  {
+   "text": "il",
+   "start": 31.093,
+   "end": 31.281
+  },
+  {
+   "text": "glisse",
+   "start": 31.281,
+   "end": 31.544
+  },
+  {
+   "text": "dans",
+   "start": 31.544,
+   "end": 31.669
+  },
+  {
+   "text": "le",
+   "start": 31.669,
+   "end": 31.743
+  },
+  {
+   "text": "lit.",
+   "start": 31.743,
+   "end": 32.031
+  },
+  {
+   "text": "Le",
+   "start": 32.97,
+   "end": 33.17
+  },
+  {
+   "text": "total",
+   "start": 33.17,
+   "end": 33.583
+  },
+  {
+   "text": "va",
+   "start": 33.583,
+   "end": 33.683
+  },
+  {
+   "text": "de",
+   "start": 33.683,
+   "end": 33.808
+  },
+  {
+   "text": "six",
+   "start": 33.808,
+   "end": 34.07
+  },
+  {
+   "text": "à",
+   "start": 34.07,
+   "end": 34.12
+  },
+  {
+   "text": "vingt-trois.",
+   "start": 34.12,
+   "end": 34.657
+  },
+  {
+   "text": "À",
+   "start": 34.995,
+   "end": 35.157
+  },
+  {
+   "text": "dix-huit",
+   "start": 35.157,
+   "end": 35.532
+  },
+  {
+   "text": "ou",
+   "start": 35.532,
+   "end": 35.583
+  },
+  {
+   "text": "moins,",
+   "start": 35.583,
+   "end": 35.858
+  },
+  {
+   "text": "le",
+   "start": 36.145,
+   "end": 36.208
+  },
+  {
+   "text": "patient",
+   "start": 36.208,
+   "end": 36.545
+  },
+  {
+   "text": "est",
+   "start": 36.545,
+   "end": 36.595
+  },
+  {
+   "text": "à",
+   "start": 36.595,
+   "end": 36.72
+  },
+  {
+   "text": "risque.",
+   "start": 36.72,
+   "end": 37.208
+  },
+  {
+   "text": "Et",
+   "start": 37.545,
+   "end": 37.733
+  },
+  {
+   "text": "à",
+   "start": 37.733,
+   "end": 37.795
+  },
+  {
+   "text": "douze,",
+   "start": 37.795,
+   "end": 38.245
+  },
+  {
+   "text": "comme",
+   "start": 38.47,
+   "end": 38.657
+  },
+  {
+   "text": "lui,",
+   "start": 38.657,
+   "end": 38.933
+  },
+  {
+   "text": "le",
+   "start": 39.258,
+   "end": 39.333
+  },
+  {
+   "text": "risque",
+   "start": 39.333,
+   "end": 39.583
+  },
+  {
+   "text": "est",
+   "start": 39.583,
+   "end": 39.62
+  },
+  {
+   "text": "élevé.",
+   "start": 39.62,
+   "end": 40.12
+  },
+  {
+   "text": "Alors",
+   "start": 41.093,
+   "end": 41.343
+  },
+  {
+   "text": "on",
+   "start": 41.343,
+   "end": 41.406
+  },
+  {
+   "text": "agit :",
+   "start": 41.406,
+   "end": 41.794
+  },
+  {
+   "text": "changements",
+   "start": 42.093,
+   "end": 42.431
+  },
+  {
+   "text": "de",
+   "start": 42.431,
+   "end": 42.519
+  },
+  {
+   "text": "position,",
+   "start": 42.519,
+   "end": 43.156
+  },
+  {
+   "text": "matelas",
+   "start": 43.519,
+   "end": 43.756
+  },
+  {
+   "text": "adapté,",
+   "start": 43.756,
+   "end": 44.356
+  },
+  {
+   "text": "et",
+   "start": 44.694,
+   "end": 44.769
+  },
+  {
+   "text": "on",
+   "start": 44.769,
+   "end": 44.819
+  },
+  {
+   "text": "surveille",
+   "start": 44.819,
+   "end": 45.156
+  },
+  {
+   "text": "la",
+   "start": 45.156,
+   "end": 45.243
+  },
+  {
+   "text": "peau.",
+   "start": 45.243,
+   "end": 45.581
+  },
+  {
+   "text": "Série",
+   "start": 45.931,
+   "end": 46.306
+  },
+  {
+   "text": "terminée :",
+   "start": 46.306,
+   "end": 46.856
+  },
+  {
+   "text": "les",
+   "start": 47.218,
+   "end": 47.294
+  },
+  {
+   "text": "plaies",
+   "start": 47.294,
+   "end": 47.468
+  },
+  {
+   "text": "n'ont",
+   "start": 47.468,
+   "end": 47.606
+  },
+  {
+   "text": "plus",
+   "start": 47.606,
+   "end": 47.769
+  },
+  {
+   "text": "de",
+   "start": 47.769,
+   "end": 47.881
+  },
+  {
+   "text": "secret",
+   "start": 47.881,
+   "end": 48.181
+  },
+  {
+   "text": "pour",
+   "start": 48.181,
+   "end": 48.343
+  },
+  {
+   "text": "toi !",
+   "start": 48.343,
+   "end": 48.669
+  }
+ ]
+}

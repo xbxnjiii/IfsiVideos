@@ -1,0 +1,32 @@
+[
+ {
+  "id": "intro",
+  "rate": "+4%",
+  "text": "Pied diabétique : un caillou dans la chaussure depuis trois jours… et il ne sent rien. Une petite plaie, ici, peut mener à l'amputation."
+ },
+ {
+  "id": "nerfs",
+  "rate": "+0%",
+  "text": "Pourquoi ? Le sucre en trop abîme les petits nerfs des pieds. Le pied ne sent plus la douleur : ni le caillou, ni la brûlure, ni la plaie."
+ },
+ {
+  "id": "plaie",
+  "rate": "+0%",
+  "text": "Alors ça appuie, toujours au même endroit. Sous la corne, la peau s'abîme… et une plaie se creuse, sans faire mal."
+ },
+ {
+  "id": "sang",
+  "rate": "+0%",
+  "text": "Et les artères abîmées apportent moins de sang : la plaie guérit mal, et s'infecte vite."
+ },
+ {
+  "id": "geste",
+  "rate": "+0%",
+  "text": "Le bon réflexe : regarder ses pieds tous les jours, même dessous, avec un miroir. Vérifier ses chaussures avant de les mettre, et ne jamais marcher pieds nus."
+ },
+ {
+  "id": "fin",
+  "rate": "+0%",
+  "text": "Et la moindre plaie ? On consulte vite. Prochaine vidéo : ulcère veineux ou artériel… et la bande qui peut tout aggraver."
+ }
+]

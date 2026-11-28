@@ -1,0 +1,32 @@
+[
+ {
+  "id": "intro",
+  "rate": "+4%",
+  "text": "Cicatrisation : ta plaie se referme toute seule, en quatre étapes. Et chacune a sa couleur. Tu les connais, dans l'ordre ?"
+ },
+ {
+  "id": "detersion",
+  "rate": "+0%",
+  "text": "Un : la détersion. Les globules blancs nettoient la plaie : ils mangent les microbes et les tissus morts. C'est là qu'on voit du noir ou du jaune."
+ },
+ {
+  "id": "bourgeon",
+  "rate": "+0%",
+  "text": "Deux : le bourgeonnement. Un tissu neuf, rouge, plein de petits vaisseaux, remplit le creux de la plaie, comme du ciment."
+ },
+ {
+  "id": "epiderm",
+  "rate": "+0%",
+  "text": "Trois : l'épidermisation. La peau rose avance depuis les bords, et recouvre la plaie."
+ },
+ {
+  "id": "maturation",
+  "rate": "+0%",
+  "text": "Quatre : la maturation. La cicatrice se solidifie et pâlit, lentement. Ça peut prendre plus d'un an."
+ },
+ {
+  "id": "fin",
+  "rate": "+0%",
+  "text": "Et si une plaie se bloque à une étape ? Elle devient chronique. On en parle dans la prochaine vidéo."
+ }
+]

@@ -212,6 +212,22 @@ import * as escarremassage from '../../src/videos/escarre-massage/mascot';
 import * as escarremassageTL from '../../src/videos/escarre-massage/timeline';
 import * as escarretestdoigt from '../../src/videos/escarre-test-doigt/mascot';
 import * as escarretestdoigtTL from '../../src/videos/escarre-test-doigt/timeline';
+import * as escarrestades from '../../src/videos/escarre-stades/mascot';
+import * as escarrestadesTL from '../../src/videos/escarre-stades/timeline';
+import * as plaiecouleurs from '../../src/videos/plaie-couleurs/mascot';
+import * as plaiecouleursTL from '../../src/videos/plaie-couleurs/timeline';
+import * as pieddiabetiquepixel from '../../src/videos/pied-diabetique-pixel/mascot';
+import * as pieddiabetiquepixelTL from '../../src/videos/pied-diabetique-pixel/timeline';
+import * as ulcerejambe from '../../src/videos/ulcere-jambe/mascot';
+import * as ulcerejambeTL from '../../src/videos/ulcere-jambe/timeline';
+import * as tetanos from '../../src/videos/tetanos/mascot';
+import * as tetanosTL from '../../src/videos/tetanos/timeline';
+import * as cicatrisation from '../../src/videos/cicatrisation/mascot';
+import * as cicatrisationTL from '../../src/videos/cicatrisation/timeline';
+import * as plaiechroniquepixel from '../../src/videos/plaie-chronique-pixel/mascot';
+import * as plaiechroniquepixelTL from '../../src/videos/plaie-chronique-pixel/timeline';
+import * as scorebraden from '../../src/videos/score-braden/mascot';
+import * as scorebradenTL from '../../src/videos/score-braden/timeline';
 
 const VIDEOS: Record<string, [typeof constantes.MASCOT, typeof constantesTL.TL]> = {
 	constantes: [constantes.MASCOT, constantesTL.TL],
@@ -319,6 +335,14 @@ const VIDEOS: Record<string, [typeof constantes.MASCOT, typeof constantesTL.TL]>
 	'la-cellule-schema': [lacelluleschema.MASCOT, lacelluleschemaTL.TL],
 	'escarre-massage': [escarremassage.MASCOT, escarremassageTL.TL],
 	'escarre-test-doigt': [escarretestdoigt.MASCOT, escarretestdoigtTL.TL],
+	'escarre-stades': [escarrestades.MASCOT, escarrestadesTL.TL],
+	'plaie-couleurs': [plaiecouleurs.MASCOT, plaiecouleursTL.TL],
+	'pied-diabetique-pixel': [pieddiabetiquepixel.MASCOT, pieddiabetiquepixelTL.TL],
+	'ulcere-jambe': [ulcerejambe.MASCOT, ulcerejambeTL.TL],
+	'tetanos': [tetanos.MASCOT, tetanosTL.TL],
+	'cicatrisation': [cicatrisation.MASCOT, cicatrisationTL.TL],
+	'plaie-chronique-pixel': [plaiechroniquepixel.MASCOT, plaiechroniquepixelTL.TL],
+	'score-braden': [scorebraden.MASCOT, scorebradenTL.TL],
 };
 const name = process.argv[2] ?? 'constantes';
 const [MASCOT, TL] = VIDEOS[name];

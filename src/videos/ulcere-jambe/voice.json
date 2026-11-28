@@ -1,0 +1,793 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 55.358,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.05,
+   "end": 6.358
+  },
+  {
+   "id": "veineux",
+   "start": 7.346,
+   "end": 17.221
+  },
+  {
+   "id": "arteriel",
+   "start": 18.178,
+   "end": 29.116
+  },
+  {
+   "id": "bande",
+   "start": 30.105,
+   "end": 38.543
+  },
+  {
+   "id": "ips",
+   "start": 39.498,
+   "end": 45.648
+  },
+  {
+   "id": "fin",
+   "start": 46.6,
+   "end": 55.0
+  }
+ ],
+ "words": [
+  {
+   "text": "Ulcère",
+   "start": 0.05,
+   "end": 0.446
+  },
+  {
+   "text": "de",
+   "start": 0.446,
+   "end": 0.554
+  },
+  {
+   "text": "jambe :",
+   "start": 0.554,
+   "end": 0.879
+  },
+  {
+   "text": "une",
+   "start": 1.336,
+   "end": 1.408
+  },
+  {
+   "text": "même",
+   "start": 1.408,
+   "end": 1.6
+  },
+  {
+   "text": "bande",
+   "start": 1.6,
+   "end": 1.888
+  },
+  {
+   "text": "peut",
+   "start": 1.888,
+   "end": 1.997
+  },
+  {
+   "text": "soigner",
+   "start": 1.997,
+   "end": 2.309
+  },
+  {
+   "text": "l'un…",
+   "start": 2.309,
+   "end": 2.562
+  },
+  {
+   "text": "et",
+   "start": 2.754,
+   "end": 2.814
+  },
+  {
+   "text": "aggraver",
+   "start": 2.814,
+   "end": 3.15
+  },
+  {
+   "text": "l'autre.",
+   "start": 3.151,
+   "end": 3.595
+  },
+  {
+   "text": "Veineux",
+   "start": 3.966,
+   "end": 4.363
+  },
+  {
+   "text": "ou",
+   "start": 4.363,
+   "end": 4.459
+  },
+  {
+   "text": "artériel,",
+   "start": 4.459,
+   "end": 5.096
+  },
+  {
+   "text": "tu",
+   "start": 5.397,
+   "end": 5.517
+  },
+  {
+   "text": "sais",
+   "start": 5.517,
+   "end": 5.637
+  },
+  {
+   "text": "les",
+   "start": 5.637,
+   "end": 5.721
+  },
+  {
+   "text": "reconnaître ?",
+   "start": 5.721,
+   "end": 6.358
+  },
+  {
+   "text": "L'ulcère",
+   "start": 7.346,
+   "end": 7.796
+  },
+  {
+   "text": "veineux :",
+   "start": 7.796,
+   "end": 8.196
+  },
+  {
+   "text": "le",
+   "start": 8.596,
+   "end": 8.684
+  },
+  {
+   "text": "sang",
+   "start": 8.684,
+   "end": 8.846
+  },
+  {
+   "text": "remonte",
+   "start": 8.846,
+   "end": 9.209
+  },
+  {
+   "text": "mal",
+   "start": 9.209,
+   "end": 9.434
+  },
+  {
+   "text": "vers",
+   "start": 9.434,
+   "end": 9.571
+  },
+  {
+   "text": "le",
+   "start": 9.571,
+   "end": 9.659
+  },
+  {
+   "text": "cœur.",
+   "start": 9.659,
+   "end": 10.134
+  },
+  {
+   "text": "Il",
+   "start": 10.471,
+   "end": 10.671
+  },
+  {
+   "text": "stagne",
+   "start": 10.671,
+   "end": 11.084
+  },
+  {
+   "text": "dans",
+   "start": 11.084,
+   "end": 11.184
+  },
+  {
+   "text": "la",
+   "start": 11.184,
+   "end": 11.284
+  },
+  {
+   "text": "jambe,",
+   "start": 11.284,
+   "end": 11.684
+  },
+  {
+   "text": "qui",
+   "start": 11.921,
+   "end": 12.059
+  },
+  {
+   "text": "gonfle.",
+   "start": 12.059,
+   "end": 12.596
+  },
+  {
+   "text": "La",
+   "start": 12.983,
+   "end": 13.108
+  },
+  {
+   "text": "plaie",
+   "start": 13.108,
+   "end": 13.296
+  },
+  {
+   "text": "est",
+   "start": 13.296,
+   "end": 13.346
+  },
+  {
+   "text": "grande,",
+   "start": 13.346,
+   "end": 13.809
+  },
+  {
+   "text": "peu",
+   "start": 14.021,
+   "end": 14.121
+  },
+  {
+   "text": "profonde,",
+   "start": 14.121,
+   "end": 14.721
+  },
+  {
+   "text": "souvent",
+   "start": 14.983,
+   "end": 15.271
+  },
+  {
+   "text": "près",
+   "start": 15.271,
+   "end": 15.434
+  },
+  {
+   "text": "de",
+   "start": 15.434,
+   "end": 15.508
+  },
+  {
+   "text": "la",
+   "start": 15.508,
+   "end": 15.596
+  },
+  {
+   "text": "cheville,",
+   "start": 15.596,
+   "end": 16.108
+  },
+  {
+   "text": "côté",
+   "start": 16.321,
+   "end": 16.584
+  },
+  {
+   "text": "intérieur.",
+   "start": 16.584,
+   "end": 17.221
+  },
+  {
+   "text": "L'ulcère",
+   "start": 18.178,
+   "end": 18.616
+  },
+  {
+   "text": "artériel,",
+   "start": 18.616,
+   "end": 19.191
+  },
+  {
+   "text": "c'est",
+   "start": 19.479,
+   "end": 19.604
+  },
+  {
+   "text": "l'inverse :",
+   "start": 19.604,
+   "end": 20.216
+  },
+  {
+   "text": "le",
+   "start": 20.441,
+   "end": 20.541
+  },
+  {
+   "text": "sang",
+   "start": 20.541,
+   "end": 20.741
+  },
+  {
+   "text": "arrive",
+   "start": 20.741,
+   "end": 21.016
+  },
+  {
+   "text": "mal.",
+   "start": 21.016,
+   "end": 21.441
+  },
+  {
+   "text": "Le",
+   "start": 21.791,
+   "end": 21.979
+  },
+  {
+   "text": "pied",
+   "start": 21.979,
+   "end": 22.241
+  },
+  {
+   "text": "est",
+   "start": 22.241,
+   "end": 22.316
+  },
+  {
+   "text": "froid",
+   "start": 22.316,
+   "end": 22.591
+  },
+  {
+   "text": "et",
+   "start": 22.591,
+   "end": 22.654
+  },
+  {
+   "text": "pâle.",
+   "start": 22.654,
+   "end": 23.104
+  },
+  {
+   "text": "La",
+   "start": 23.491,
+   "end": 23.628
+  },
+  {
+   "text": "plaie",
+   "start": 23.628,
+   "end": 23.854
+  },
+  {
+   "text": "est",
+   "start": 23.854,
+   "end": 23.904
+  },
+  {
+   "text": "petite",
+   "start": 23.904,
+   "end": 24.266
+  },
+  {
+   "text": "et",
+   "start": 24.266,
+   "end": 24.303
+  },
+  {
+   "text": "creusée,",
+   "start": 24.303,
+   "end": 24.803
+  },
+  {
+   "text": "souvent",
+   "start": 25.104,
+   "end": 25.391
+  },
+  {
+   "text": "sur",
+   "start": 25.391,
+   "end": 25.541
+  },
+  {
+   "text": "le",
+   "start": 25.541,
+   "end": 25.641
+  },
+  {
+   "text": "pied",
+   "start": 25.641,
+   "end": 25.941
+  },
+  {
+   "text": "ou",
+   "start": 25.941,
+   "end": 25.991
+  },
+  {
+   "text": "les",
+   "start": 25.991,
+   "end": 26.091
+  },
+  {
+   "text": "orteils.",
+   "start": 26.091,
+   "end": 26.716
+  },
+  {
+   "text": "Elle",
+   "start": 27.053,
+   "end": 27.241
+  },
+  {
+   "text": "fait",
+   "start": 27.241,
+   "end": 27.341
+  },
+  {
+   "text": "très",
+   "start": 27.341,
+   "end": 27.541
+  },
+  {
+   "text": "mal,",
+   "start": 27.541,
+   "end": 27.878
+  },
+  {
+   "text": "surtout",
+   "start": 28.154,
+   "end": 28.466
+  },
+  {
+   "text": "jambe",
+   "start": 28.466,
+   "end": 28.729
+  },
+  {
+   "text": "levée.",
+   "start": 28.729,
+   "end": 29.116
+  },
+  {
+   "text": "Pour",
+   "start": 30.105,
+   "end": 30.23
+  },
+  {
+   "text": "l'ulcère",
+   "start": 30.23,
+   "end": 30.605
+  },
+  {
+   "text": "veineux,",
+   "start": 30.605,
+   "end": 31.006
+  },
+  {
+   "text": "le",
+   "start": 31.306,
+   "end": 31.355
+  },
+  {
+   "text": "traitement",
+   "start": 31.355,
+   "end": 31.668
+  },
+  {
+   "text": "de",
+   "start": 31.668,
+   "end": 31.768
+  },
+  {
+   "text": "base,",
+   "start": 31.768,
+   "end": 32.168
+  },
+  {
+   "text": "c'est",
+   "start": 32.38,
+   "end": 32.493
+  },
+  {
+   "text": "la",
+   "start": 32.493,
+   "end": 32.568
+  },
+  {
+   "text": "compression :",
+   "start": 32.568,
+   "end": 33.206
+  },
+  {
+   "text": "la",
+   "start": 33.618,
+   "end": 33.693
+  },
+  {
+   "text": "bande",
+   "start": 33.693,
+   "end": 33.956
+  },
+  {
+   "text": "aide",
+   "start": 33.956,
+   "end": 34.056
+  },
+  {
+   "text": "le",
+   "start": 34.056,
+   "end": 34.181
+  },
+  {
+   "text": "sang",
+   "start": 34.181,
+   "end": 34.393
+  },
+  {
+   "text": "à",
+   "start": 34.393,
+   "end": 34.443
+  },
+  {
+   "text": "remonter.",
+   "start": 34.443,
+   "end": 35.031
+  },
+  {
+   "text": "Mais",
+   "start": 35.368,
+   "end": 35.543
+  },
+  {
+   "text": "sur",
+   "start": 35.543,
+   "end": 35.706
+  },
+  {
+   "text": "des",
+   "start": 35.706,
+   "end": 35.793
+  },
+  {
+   "text": "artères",
+   "start": 35.793,
+   "end": 36.156
+  },
+  {
+   "text": "bouchées,",
+   "start": 36.156,
+   "end": 36.63
+  },
+  {
+   "text": "elle",
+   "start": 36.943,
+   "end": 37.068
+  },
+  {
+   "text": "couperait",
+   "start": 37.068,
+   "end": 37.368
+  },
+  {
+   "text": "le",
+   "start": 37.368,
+   "end": 37.468
+  },
+  {
+   "text": "peu",
+   "start": 37.468,
+   "end": 37.605
+  },
+  {
+   "text": "de",
+   "start": 37.605,
+   "end": 37.73
+  },
+  {
+   "text": "sang",
+   "start": 37.73,
+   "end": 37.893
+  },
+  {
+   "text": "qui",
+   "start": 37.893,
+   "end": 38.056
+  },
+  {
+   "text": "arrive.",
+   "start": 38.056,
+   "end": 38.543
+  },
+  {
+   "text": "Alors",
+   "start": 39.498,
+   "end": 39.836
+  },
+  {
+   "text": "avant",
+   "start": 39.836,
+   "end": 40.035
+  },
+  {
+   "text": "toute",
+   "start": 40.035,
+   "end": 40.198
+  },
+  {
+   "text": "compression,",
+   "start": 40.198,
+   "end": 40.81
+  },
+  {
+   "text": "on",
+   "start": 41.136,
+   "end": 41.16
+  },
+  {
+   "text": "vérifie",
+   "start": 41.16,
+   "end": 41.511
+  },
+  {
+   "text": "les",
+   "start": 41.511,
+   "end": 41.586
+  },
+  {
+   "text": "artères :",
+   "start": 41.586,
+   "end": 42.098
+  },
+  {
+   "text": "c'est",
+   "start": 42.498,
+   "end": 42.611
+  },
+  {
+   "text": "l'IPS,",
+   "start": 42.611,
+   "end": 43.373
+  },
+  {
+   "text": "la",
+   "start": 43.623,
+   "end": 43.723
+  },
+  {
+   "text": "pression",
+   "start": 43.723,
+   "end": 44.06
+  },
+  {
+   "text": "à",
+   "start": 44.06,
+   "end": 44.098
+  },
+  {
+   "text": "la",
+   "start": 44.098,
+   "end": 44.198
+  },
+  {
+   "text": "cheville",
+   "start": 44.198,
+   "end": 44.548
+  },
+  {
+   "text": "comparée",
+   "start": 44.548,
+   "end": 44.948
+  },
+  {
+   "text": "à",
+   "start": 44.948,
+   "end": 45.011
+  },
+  {
+   "text": "celle",
+   "start": 45.011,
+   "end": 45.223
+  },
+  {
+   "text": "du",
+   "start": 45.223,
+   "end": 45.336
+  },
+  {
+   "text": "bras.",
+   "start": 45.336,
+   "end": 45.648
+  },
+  {
+   "text": "Pour",
+   "start": 46.6,
+   "end": 46.8
+  },
+  {
+   "text": "l'ulcère",
+   "start": 46.8,
+   "end": 47.175
+  },
+  {
+   "text": "veineux,",
+   "start": 47.175,
+   "end": 47.587
+  },
+  {
+   "text": "on",
+   "start": 47.925,
+   "end": 47.962
+  },
+  {
+   "text": "comprime.",
+   "start": 47.962,
+   "end": 48.662
+  },
+  {
+   "text": "Pour",
+   "start": 49.012,
+   "end": 49.162
+  },
+  {
+   "text": "l'artériel,",
+   "start": 49.162,
+   "end": 49.787
+  },
+  {
+   "text": "jamais",
+   "start": 50.188,
+   "end": 50.487
+  },
+  {
+   "text": "sans",
+   "start": 50.487,
+   "end": 50.65
+  },
+  {
+   "text": "avis",
+   "start": 50.65,
+   "end": 50.912
+  },
+  {
+   "text": "médical.",
+   "start": 50.912,
+   "end": 51.587
+  },
+  {
+   "text": "Prochaine",
+   "start": 51.975,
+   "end": 52.35
+  },
+  {
+   "text": "vidéo :",
+   "start": 52.35,
+   "end": 52.837
+  },
+  {
+   "text": "le",
+   "start": 53.188,
+   "end": 53.25
+  },
+  {
+   "text": "tétanos…",
+   "start": 53.25,
+   "end": 53.938
+  },
+  {
+   "text": "et",
+   "start": 54.212,
+   "end": 54.237
+  },
+  {
+   "text": "le",
+   "start": 54.237,
+   "end": 54.325
+  },
+  {
+   "text": "clou",
+   "start": 54.325,
+   "end": 54.525
+  },
+  {
+   "text": "rouillé.",
+   "start": 54.525,
+   "end": 55.0
+  }
+ ]
+}

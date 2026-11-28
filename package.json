@@ -120,7 +120,15 @@
     "render:la-cellule": "remotion render La-Cellule out/103-la-cellule.mp4",
     "render:la-cellule-schema": "remotion render La-Cellule-Schema out/104-la-cellule-schema.mp4",
     "render:escarre-massage": "remotion render Escarre-Massage out/105-escarre-massage.mp4",
-    "render:escarre-test-doigt": "remotion render Escarre-Test-Doigt out/106-escarre-test-doigt.mp4"
+    "render:escarre-test-doigt": "remotion render Escarre-Test-Doigt out/106-escarre-test-doigt.mp4",
+    "render:escarre-stades": "remotion render Escarre-Stades out/107-escarre-stades.mp4",
+    "render:plaie-couleurs": "remotion render Plaie-Couleurs out/108-plaie-couleurs.mp4",
+    "render:pied-diabetique-pixel": "remotion render Pied-Diabetique-Pixel out/109-pied-diabetique-pixel.mp4",
+    "render:ulcere-jambe": "remotion render Ulcere-Jambe out/110-ulcere-jambe.mp4",
+    "render:tetanos": "remotion render Tetanos out/111-tetanos.mp4",
+    "render:cicatrisation": "remotion render Cicatrisation out/112-cicatrisation.mp4",
+    "render:plaie-chronique-pixel": "remotion render Plaie-Chronique-Pixel out/113-plaie-chronique-pixel.mp4",
+    "render:score-braden": "remotion render Score-Braden out/114-score-braden.mp4"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.532",

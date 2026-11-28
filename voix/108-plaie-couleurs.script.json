@@ -1,0 +1,32 @@
+[
+ {
+  "id": "intro",
+  "rate": "+4%",
+  "text": "Noir, jaune, rouge, rose : la couleur d'une plaie te dit quel soin faire. Tu la connais, cette règle ?"
+ },
+ {
+  "id": "noir",
+  "rate": "+0%",
+  "text": "Noir : c'est la nécrose, un tissu mort, sec et dur. Il empêche la plaie de guérir : il faut l'enlever, c'est la détersion."
+ },
+ {
+  "id": "jaune",
+  "rate": "+0%",
+  "text": "Jaune : c'est la fibrine, une couche molle et collante. Elle aussi freine la cicatrisation : on continue la détersion."
+ },
+ {
+  "id": "rouge",
+  "rate": "+0%",
+  "text": "Rouge : c'est le bourgeonnement. Un tissu neuf, plein de petits vaisseaux, qui comble la plaie. On le protège, dans un milieu humide."
+ },
+ {
+  "id": "rose",
+  "rate": "+0%",
+  "text": "Rose : c'est l'épidermisation. La nouvelle peau avance depuis les bords. Elle est fragile : on la protège encore."
+ },
+ {
+  "id": "fin",
+  "rate": "+0%",
+  "text": "Retiens l'ordre : noir, jaune, rouge, rose. Plus la plaie s'éclaircit, plus elle guérit. Prochaine vidéo : le pied diabétique."
+ }
+]

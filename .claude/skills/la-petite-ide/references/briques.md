@@ -361,7 +361,7 @@ Kit « une vidéo par constante » : mise en page, titres, pastilles, chronomèt
 - `RecapLine`
 - `RecapScene` — Scène récap complète : titre, lignes (≤ 6) au mot près, confettis (+ tampon facultatif) sur `done`.
 - `EndCard` — Carte de fin : logo principal qui rebondit + éclats.
-- `EpisodeTransition`
+- `EpisodeTransition` — `sfx` absent = transition silencieuse.
 - `SAFE_SCALE` — Marge de sécurité (demandé : « une fois postée, des textes passent sous les boutons de l'appli ») : toute l'image est réduite à 86 % et centrée, sur le fond `bg` ; les titres, la mascotte et les chiffres restent hors des zones de l'appli.
 - `Episode`
 - `SPOT`
@@ -773,6 +773,7 @@ Fenêtre « console 8-bit » (série « Les plaies » en pixel art, kit de l'age
 - `pxLabel` — Étiquette avec trait de rappel (comme dans un schéma) : point sur la structure (ax, ay), trait pointillé, texte sur fond bleu nuit en (tx, ty).
 - `pxTag` — Pastille de mode en haut à gauche (triangle « lecture » ou double triangle « accéléré ») + texte.
 - `pxCounter` — Compteur « n/N » en haut à droite (police 16), qui rebondit d'un pixel quand il change.
+- `pxTimer` — Chrono rétro « 3 · 2 · 1 » : grand chiffre dans une case, barre qui se vide (`p` 0 → 1 sur la seconde en cours).
 
 ## `pixelplaies.tsx`
 Scènes pixel plein cadre de la série « Les plaies » (toile 180 × 320 de pixel.tsx, × 6 = 1080 × 1920), dans l'esprit des comptes « 8bit » demandé par le propriétaire : on oublie tout autour et on plonge en très gros plan sur ce qui se passe. Deux plans : - `pxBedScene` : la situation (patient allongé dans sa chambre, réticule sur le sacrum) ; - `pxSacrumSection` : la coupe au sacrum, RETOURNÉE (patient sur le dos : l'os en haut, la peau en bas contre le matelas), dessinée pixel par pixel : os spongieux, muscle en fibres, graisse en lobules, derme, épiderme, vaisseaux où les globules rouges avancent, oxygène qui diffuse, lésion profonde en cône contre l'os, rougeur, cisaillement sous la main qui frotte, sang qui fuit des petits vaisseaux abîmés, décharge (le matelas s'éloigne), matelas à air. Exactitude : l'escarre commence en profondeur à l'interface os / muscle (NPIAP, lésion des tissus profonds) et la peau ne montre qu'ensuite une rougeur. Jamais de photo de plaie : aplats tramés stylisés.
@@ -790,6 +791,32 @@ Scènes pixel plein cadre de la série « Les plaies » (toile 180 × 320 de pix
 - `secY`
 - `SEC_D` — Profondeurs des couches et des vaisseaux.
 - `pxSacrumSection`
+- `SKIN_TONES` — Teintes de peau (vraies couleurs) : claire et foncée, chacune en 3 tons + la marque de la zone abîmée.
+- `TOP_SPOT` — Centre de la tache sur la peau vue de dessus.
+- `SkinTopState`
+- `pxSkinTop` — Peau du bas du dos vue de dessus (patient tourné sur le côté), aux couleurs claires du dehors : drap, bord de la blouse, pli fessier, grain de la peau, rougeur au sacrum ; doigt ganté qui appuie ; tache blanche après l'appui.
+- `WoundTopState` — Peau du bas du dos vue de dessus (patient tourné sur le côté), aux couleurs claires du dehors : drap, bord de la blouse, pli fessier, grain de la peau, rougeur au sacrum ; doigt ganté qui appuie ; tache blanche après l'appui. / export…
+- `pxWoundTop` — Plaie vue de dessus sur une peau claire déjà dessinée : fond tramé en code couleur, bords, liseré rose.
+- `pxSkinPatch` — Peau claire vue de près (fond de scène « dehors ») avec son grain.
+- `LegsState` — Peau claire vue de près (fond de scène « dehors ») avec son grain. */ export const pxSkinPatch = (g: Px, tone: keyof typeof SKIN_TONES = 'light') => { const T = SKIN_TONES[tone]; for (let y = 0; y < g.h; y++) for (let x = 0; x < g.w;…
+- `pxLegs` — Deux jambes de face (vraies couleurs, fond clair) : à gauche l'ulcère veineux, à droite l'ulcère artériel.
+- `FOOT_PT` — Point d'appui sous la tête du métatarse (là où se trouve le caillou).
+- `pxShoeFoot` — Basket de profil (fond clair) : semelle blanche, tige bleue, lacets roses, la jambe sort de la chaussure ; une fenêtre ronde « en transparence » sur l'avant du pied montre la peau et le caillou sous la tête du métatarse.
+- `NAIL_PT` — Pointe du clou dans le plan large.
+- `pxBareFootNail` — Pied nu de profil qui descend sur une vieille planche (vrai bois brun) d'où sort un clou rouillé (fond clair).
+
+## `pixelshow.tsx`
+Outils communs des vidéos « Les plaies » en pixel plein cadre (n° 105 et suivantes) : temps au mot, étiquettes, bandeau, coupe à part pour le scanner, carte « prochaine vidéo », composition qui boucle (fondus silencieux, pas de bruits d'arcade, fond clair de la marque autour de la carte à 86 %).
+
+- `NOTE_Y` — Hauteur de la phrase clé (pastille de la marque) en bas de l'image.
+- `ramp` — 0 → 1 entre a et b (images quantifiées à 12 i/s).
+- `during` — vrai de a (compris) à b (exclu)
+- `label` — Étiquette à trait de rappel qui s'écrit au mot `t0` et disparaît à `t1`.
+- `banner` — Grand bandeau pixel centré (police 16).
+- `sectionLayer` — Coupe dessinée à part (pour le cercle du scanner).
+- `PixelNext` — Carte « prochaine vidéo » qui monte au mot `t0` et s'efface à `t1`.
+- `PixelEpisode` — Composition d'une vidéo pixel : fondus silencieux, pas de barre de progression, fond clair.
+- `pixelMascot` — Mascotte type des vidéos pixel : en haut à gauche, jamais pixelisée ; un petit saut à chaque scène (clé `keys[i]`), une réaction au mot (`cuts`), puis elle sort en courant avant la dernière image (boucle).
 
 ## `precautions.tsx`
 Précautions standard : équipements à « enfiler » sur le `Patient` (masque, lunettes, tablier ; même repère 400 × 560), gouttelettes de toux, objets du soin (seringue + capuchon, bassin, douchette, spray, sac de linge, mouchoir + poubelle, montre, bague), icônes des 6 réflexes et leur suivi. Couleurs de la marque uniquement.

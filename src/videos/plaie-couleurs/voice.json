@@ -1,0 +1,613 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 48.734,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.072,
+   "end": 6.263
+  },
+  {
+   "id": "noir",
+   "start": 7.213,
+   "end": 14.488
+  },
+  {
+   "id": "jaune",
+   "start": 15.443,
+   "end": 22.08
+  },
+  {
+   "id": "rouge",
+   "start": 23.061,
+   "end": 30.861
+  },
+  {
+   "id": "rose",
+   "start": 31.843,
+   "end": 38.468
+  },
+  {
+   "id": "fin",
+   "start": 39.424,
+   "end": 48.386
+  }
+ ],
+ "words": [
+  {
+   "text": "Noir,",
+   "start": 0.072,
+   "end": 0.505
+  },
+  {
+   "text": "jaune,",
+   "start": 0.733,
+   "end": 1.106
+  },
+  {
+   "text": "rouge,",
+   "start": 1.37,
+   "end": 1.743
+  },
+  {
+   "text": "rose :",
+   "start": 2.019,
+   "end": 2.392
+  },
+  {
+   "text": "la",
+   "start": 2.692,
+   "end": 2.752
+  },
+  {
+   "text": "couleur",
+   "start": 2.752,
+   "end": 3.017
+  },
+  {
+   "text": "d'une",
+   "start": 3.017,
+   "end": 3.197
+  },
+  {
+   "text": "plaie",
+   "start": 3.197,
+   "end": 3.377
+  },
+  {
+   "text": "te",
+   "start": 3.377,
+   "end": 3.498
+  },
+  {
+   "text": "dit",
+   "start": 3.498,
+   "end": 3.618
+  },
+  {
+   "text": "quel",
+   "start": 3.618,
+   "end": 3.774
+  },
+  {
+   "text": "soin",
+   "start": 3.774,
+   "end": 3.954
+  },
+  {
+   "text": "faire.",
+   "start": 3.954,
+   "end": 4.375
+  },
+  {
+   "text": "Tu",
+   "start": 4.713,
+   "end": 4.857
+  },
+  {
+   "text": "la",
+   "start": 4.857,
+   "end": 4.941
+  },
+  {
+   "text": "connais,",
+   "start": 4.941,
+   "end": 5.325
+  },
+  {
+   "text": "cette",
+   "start": 5.626,
+   "end": 5.83
+  },
+  {
+   "text": "règle ?",
+   "start": 5.83,
+   "end": 6.263
+  },
+  {
+   "text": "Noir :",
+   "start": 7.213,
+   "end": 7.65
+  },
+  {
+   "text": "c'est",
+   "start": 8.013,
+   "end": 8.125
+  },
+  {
+   "text": "la",
+   "start": 8.125,
+   "end": 8.2
+  },
+  {
+   "text": "nécrose,",
+   "start": 8.2,
+   "end": 8.763
+  },
+  {
+   "text": "un",
+   "start": 9.0,
+   "end": 9.037
+  },
+  {
+   "text": "tissu",
+   "start": 9.037,
+   "end": 9.363
+  },
+  {
+   "text": "mort,",
+   "start": 9.363,
+   "end": 9.688
+  },
+  {
+   "text": "sec",
+   "start": 9.9,
+   "end": 10.137
+  },
+  {
+   "text": "et",
+   "start": 10.137,
+   "end": 10.188
+  },
+  {
+   "text": "dur.",
+   "start": 10.188,
+   "end": 10.6
+  },
+  {
+   "text": "Il",
+   "start": 10.963,
+   "end": 11.175
+  },
+  {
+   "text": "empêche",
+   "start": 11.175,
+   "end": 11.488
+  },
+  {
+   "text": "la",
+   "start": 11.488,
+   "end": 11.588
+  },
+  {
+   "text": "plaie",
+   "start": 11.588,
+   "end": 11.75
+  },
+  {
+   "text": "de",
+   "start": 11.75,
+   "end": 11.85
+  },
+  {
+   "text": "guérir :",
+   "start": 11.85,
+   "end": 12.288
+  },
+  {
+   "text": "il",
+   "start": 12.637,
+   "end": 12.713
+  },
+  {
+   "text": "faut",
+   "start": 12.713,
+   "end": 12.838
+  },
+  {
+   "text": "l'enlever,",
+   "start": 12.838,
+   "end": 13.338
+  },
+  {
+   "text": "c'est",
+   "start": 13.625,
+   "end": 13.725
+  },
+  {
+   "text": "la",
+   "start": 13.725,
+   "end": 13.812
+  },
+  {
+   "text": "détersion.",
+   "start": 13.812,
+   "end": 14.488
+  },
+  {
+   "text": "Jaune :",
+   "start": 15.443,
+   "end": 15.905
+  },
+  {
+   "text": "c'est",
+   "start": 16.218,
+   "end": 16.343
+  },
+  {
+   "text": "la",
+   "start": 16.343,
+   "end": 16.443
+  },
+  {
+   "text": "fibrine,",
+   "start": 16.443,
+   "end": 16.968
+  },
+  {
+   "text": "une",
+   "start": 17.268,
+   "end": 17.343
+  },
+  {
+   "text": "couche",
+   "start": 17.343,
+   "end": 17.605
+  },
+  {
+   "text": "molle",
+   "start": 17.605,
+   "end": 17.843
+  },
+  {
+   "text": "et",
+   "start": 17.843,
+   "end": 17.893
+  },
+  {
+   "text": "collante.",
+   "start": 17.893,
+   "end": 18.48
+  },
+  {
+   "text": "Elle",
+   "start": 18.818,
+   "end": 19.018
+  },
+  {
+   "text": "aussi",
+   "start": 19.018,
+   "end": 19.242
+  },
+  {
+   "text": "freine",
+   "start": 19.242,
+   "end": 19.505
+  },
+  {
+   "text": "la",
+   "start": 19.505,
+   "end": 19.593
+  },
+  {
+   "text": "cicatrisation :",
+   "start": 19.593,
+   "end": 20.505
+  },
+  {
+   "text": "on",
+   "start": 20.867,
+   "end": 20.905
+  },
+  {
+   "text": "continue",
+   "start": 20.905,
+   "end": 21.33
+  },
+  {
+   "text": "la",
+   "start": 21.33,
+   "end": 21.418
+  },
+  {
+   "text": "détersion.",
+   "start": 21.418,
+   "end": 22.08
+  },
+  {
+   "text": "Rouge :",
+   "start": 23.061,
+   "end": 23.549
+  },
+  {
+   "text": "c'est",
+   "start": 23.849,
+   "end": 23.986
+  },
+  {
+   "text": "le",
+   "start": 23.986,
+   "end": 24.073
+  },
+  {
+   "text": "bourgeonnement.",
+   "start": 24.073,
+   "end": 24.711
+  },
+  {
+   "text": "Un",
+   "start": 25.049,
+   "end": 25.198
+  },
+  {
+   "text": "tissu",
+   "start": 25.198,
+   "end": 25.524
+  },
+  {
+   "text": "neuf,",
+   "start": 25.524,
+   "end": 25.974
+  },
+  {
+   "text": "plein",
+   "start": 26.236,
+   "end": 26.424
+  },
+  {
+   "text": "de",
+   "start": 26.424,
+   "end": 26.511
+  },
+  {
+   "text": "petits",
+   "start": 26.511,
+   "end": 26.761
+  },
+  {
+   "text": "vaisseaux,",
+   "start": 26.761,
+   "end": 27.211
+  },
+  {
+   "text": "qui",
+   "start": 27.449,
+   "end": 27.561
+  },
+  {
+   "text": "comble",
+   "start": 27.561,
+   "end": 27.861
+  },
+  {
+   "text": "la",
+   "start": 27.861,
+   "end": 27.961
+  },
+  {
+   "text": "plaie.",
+   "start": 27.961,
+   "end": 28.336
+  },
+  {
+   "text": "On",
+   "start": 28.686,
+   "end": 28.773
+  },
+  {
+   "text": "le",
+   "start": 28.773,
+   "end": 28.861
+  },
+  {
+   "text": "protège,",
+   "start": 28.861,
+   "end": 29.486
+  },
+  {
+   "text": "dans",
+   "start": 29.799,
+   "end": 29.886
+  },
+  {
+   "text": "un",
+   "start": 29.886,
+   "end": 30.036
+  },
+  {
+   "text": "milieu",
+   "start": 30.036,
+   "end": 30.324
+  },
+  {
+   "text": "humide.",
+   "start": 30.324,
+   "end": 30.861
+  },
+  {
+   "text": "Rose :",
+   "start": 31.843,
+   "end": 32.355
+  },
+  {
+   "text": "c'est",
+   "start": 32.643,
+   "end": 32.781
+  },
+  {
+   "text": "l'épidermisation.",
+   "start": 32.781,
+   "end": 33.818
+  },
+  {
+   "text": "La",
+   "start": 34.206,
+   "end": 34.318
+  },
+  {
+   "text": "nouvelle",
+   "start": 34.318,
+   "end": 34.618
+  },
+  {
+   "text": "peau",
+   "start": 34.618,
+   "end": 34.781
+  },
+  {
+   "text": "avance",
+   "start": 34.781,
+   "end": 35.23
+  },
+  {
+   "text": "depuis",
+   "start": 35.23,
+   "end": 35.48
+  },
+  {
+   "text": "les",
+   "start": 35.48,
+   "end": 35.568
+  },
+  {
+   "text": "bords.",
+   "start": 35.568,
+   "end": 36.005
+  },
+  {
+   "text": "Elle",
+   "start": 36.343,
+   "end": 36.531
+  },
+  {
+   "text": "est",
+   "start": 36.531,
+   "end": 36.568
+  },
+  {
+   "text": "fragile :",
+   "start": 36.568,
+   "end": 37.143
+  },
+  {
+   "text": "on",
+   "start": 37.468,
+   "end": 37.493
+  },
+  {
+   "text": "la",
+   "start": 37.493,
+   "end": 37.581
+  },
+  {
+   "text": "protège",
+   "start": 37.581,
+   "end": 37.968
+  },
+  {
+   "text": "encore.",
+   "start": 37.968,
+   "end": 38.468
+  },
+  {
+   "text": "Retiens",
+   "start": 39.424,
+   "end": 39.799
+  },
+  {
+   "text": "l'ordre :",
+   "start": 39.799,
+   "end": 40.187
+  },
+  {
+   "text": "noir,",
+   "start": 40.512,
+   "end": 40.887
+  },
+  {
+   "text": "jaune,",
+   "start": 41.249,
+   "end": 41.649
+  },
+  {
+   "text": "rouge,",
+   "start": 42.024,
+   "end": 42.437
+  },
+  {
+   "text": "rose.",
+   "start": 42.687,
+   "end": 43.149
+  },
+  {
+   "text": "Plus",
+   "start": 43.499,
+   "end": 43.736
+  },
+  {
+   "text": "la",
+   "start": 43.736,
+   "end": 43.849
+  },
+  {
+   "text": "plaie",
+   "start": 43.849,
+   "end": 44.049
+  },
+  {
+   "text": "s'éclaircit,",
+   "start": 44.049,
+   "end": 44.724
+  },
+  {
+   "text": "plus",
+   "start": 45.062,
+   "end": 45.249
+  },
+  {
+   "text": "elle",
+   "start": 45.249,
+   "end": 45.349
+  },
+  {
+   "text": "guérit.",
+   "start": 45.349,
+   "end": 45.799
+  },
+  {
+   "text": "Prochaine",
+   "start": 46.174,
+   "end": 46.537
+  },
+  {
+   "text": "vidéo :",
+   "start": 46.537,
+   "end": 47.012
+  },
+  {
+   "text": "le",
+   "start": 47.386,
+   "end": 47.449
+  },
+  {
+   "text": "pied",
+   "start": 47.449,
+   "end": 47.624
+  },
+  {
+   "text": "diabétique.",
+   "start": 47.624,
+   "end": 48.386
+  }
+ ]
+}

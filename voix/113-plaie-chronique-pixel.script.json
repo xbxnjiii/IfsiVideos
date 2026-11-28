@@ -1,0 +1,32 @@
+[
+ {
+  "id": "intro",
+  "rate": "+4%",
+  "text": "Plaie chronique : deux plaies, la même taille, le même jour. Six semaines plus tard, une seule est fermée. Pourquoi ?"
+ },
+ {
+  "id": "definition",
+  "rate": "+0%",
+  "text": "Une plaie qui n'a pas cicatrisé au bout de quatre à six semaines, selon sa cause, est dite chronique."
+ },
+ {
+  "id": "bloquee",
+  "rate": "+0%",
+  "text": "Elle reste bloquée au début de la cicatrisation : l'inflammation ne s'arrête pas, et le bourgeon n'arrive pas à se former."
+ },
+ {
+  "id": "causes",
+  "rate": "+0%",
+  "text": "Pourquoi ? Souvent une cause sous la plaie : l'appui pour l'escarre, le sang qui circule mal pour l'ulcère, le diabète pour le pied."
+ },
+ {
+  "id": "freins",
+  "rate": "+0%",
+  "text": "Et des freins autour : la dénutrition, l'infection, le tabac. Sans protéines, le corps n'a pas de quoi réparer."
+ },
+ {
+  "id": "fin",
+  "rate": "+0%",
+  "text": "Alors on soigne la cause, pas seulement le pansement. Dernière vidéo de la série : le score de Braden."
+ }
+]

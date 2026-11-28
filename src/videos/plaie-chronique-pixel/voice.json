@@ -1,0 +1,618 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 40.502,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.048,
+   "end": 6.575
+  },
+  {
+   "id": "definition",
+   "start": 7.512,
+   "end": 12.162
+  },
+  {
+   "id": "bloquee",
+   "start": 13.102,
+   "end": 18.715
+  },
+  {
+   "id": "causes",
+   "start": 19.652,
+   "end": 26.152
+  },
+  {
+   "id": "freins",
+   "start": 27.09,
+   "end": 33.727
+  },
+  {
+   "id": "fin",
+   "start": 34.672,
+   "end": 40.147
+  }
+ ],
+ "words": [
+  {
+   "text": "Plaie",
+   "start": 0.048,
+   "end": 0.204
+  },
+  {
+   "text": "chronique :",
+   "start": 0.204,
+   "end": 0.745
+  },
+  {
+   "text": "deux",
+   "start": 1.142,
+   "end": 1.262
+  },
+  {
+   "text": "plaies,",
+   "start": 1.262,
+   "end": 1.587
+  },
+  {
+   "text": "la",
+   "start": 1.887,
+   "end": 1.959
+  },
+  {
+   "text": "même",
+   "start": 1.959,
+   "end": 2.163
+  },
+  {
+   "text": "taille,",
+   "start": 2.163,
+   "end": 2.512
+  },
+  {
+   "text": "le",
+   "start": 2.704,
+   "end": 2.776
+  },
+  {
+   "text": "même",
+   "start": 2.776,
+   "end": 2.945
+  },
+  {
+   "text": "jour.",
+   "start": 2.945,
+   "end": 3.365
+  },
+  {
+   "text": "Six",
+   "start": 3.691,
+   "end": 3.919
+  },
+  {
+   "text": "semaines",
+   "start": 3.919,
+   "end": 4.148
+  },
+  {
+   "text": "plus",
+   "start": 4.148,
+   "end": 4.28
+  },
+  {
+   "text": "tard,",
+   "start": 4.28,
+   "end": 4.592
+  },
+  {
+   "text": "une",
+   "start": 4.905,
+   "end": 5.001
+  },
+  {
+   "text": "seule",
+   "start": 5.001,
+   "end": 5.217
+  },
+  {
+   "text": "est",
+   "start": 5.217,
+   "end": 5.253
+  },
+  {
+   "text": "fermée.",
+   "start": 5.253,
+   "end": 5.734
+  },
+  {
+   "text": "Pourquoi ?",
+   "start": 6.082,
+   "end": 6.575
+  },
+  {
+   "text": "Une",
+   "start": 7.512,
+   "end": 7.712
+  },
+  {
+   "text": "plaie",
+   "start": 7.712,
+   "end": 7.887
+  },
+  {
+   "text": "qui",
+   "start": 7.887,
+   "end": 7.999
+  },
+  {
+   "text": "n'a",
+   "start": 7.999,
+   "end": 8.099
+  },
+  {
+   "text": "pas",
+   "start": 8.099,
+   "end": 8.224
+  },
+  {
+   "text": "cicatrisé",
+   "start": 8.224,
+   "end": 8.862
+  },
+  {
+   "text": "au",
+   "start": 8.862,
+   "end": 8.912
+  },
+  {
+   "text": "bout",
+   "start": 8.912,
+   "end": 9.024
+  },
+  {
+   "text": "de",
+   "start": 9.024,
+   "end": 9.124
+  },
+  {
+   "text": "quatre",
+   "start": 9.124,
+   "end": 9.349
+  },
+  {
+   "text": "à",
+   "start": 9.349,
+   "end": 9.387
+  },
+  {
+   "text": "six",
+   "start": 9.387,
+   "end": 9.55
+  },
+  {
+   "text": "semaines,",
+   "start": 9.55,
+   "end": 10.024
+  },
+  {
+   "text": "selon",
+   "start": 10.349,
+   "end": 10.587
+  },
+  {
+   "text": "sa",
+   "start": 10.587,
+   "end": 10.724
+  },
+  {
+   "text": "cause,",
+   "start": 10.724,
+   "end": 11.124
+  },
+  {
+   "text": "est",
+   "start": 11.312,
+   "end": 11.349
+  },
+  {
+   "text": "dite",
+   "start": 11.349,
+   "end": 11.55
+  },
+  {
+   "text": "chronique.",
+   "start": 11.55,
+   "end": 12.162
+  },
+  {
+   "text": "Elle",
+   "start": 13.102,
+   "end": 13.277
+  },
+  {
+   "text": "reste",
+   "start": 13.277,
+   "end": 13.589
+  },
+  {
+   "text": "bloquée",
+   "start": 13.589,
+   "end": 13.927
+  },
+  {
+   "text": "au",
+   "start": 13.927,
+   "end": 13.977
+  },
+  {
+   "text": "début",
+   "start": 13.977,
+   "end": 14.239
+  },
+  {
+   "text": "de",
+   "start": 14.239,
+   "end": 14.327
+  },
+  {
+   "text": "la",
+   "start": 14.327,
+   "end": 14.415
+  },
+  {
+   "text": "cicatrisation :",
+   "start": 14.415,
+   "end": 15.252
+  },
+  {
+   "text": "l'inflammation",
+   "start": 15.627,
+   "end": 16.177
+  },
+  {
+   "text": "ne",
+   "start": 16.177,
+   "end": 16.277
+  },
+  {
+   "text": "s'arrête",
+   "start": 16.277,
+   "end": 16.614
+  },
+  {
+   "text": "pas,",
+   "start": 16.614,
+   "end": 16.852
+  },
+  {
+   "text": "et",
+   "start": 17.215,
+   "end": 17.239
+  },
+  {
+   "text": "le",
+   "start": 17.239,
+   "end": 17.327
+  },
+  {
+   "text": "bourgeon",
+   "start": 17.327,
+   "end": 17.652
+  },
+  {
+   "text": "n'arrive",
+   "start": 17.652,
+   "end": 17.939
+  },
+  {
+   "text": "pas",
+   "start": 17.939,
+   "end": 18.04
+  },
+  {
+   "text": "à",
+   "start": 18.04,
+   "end": 18.102
+  },
+  {
+   "text": "se",
+   "start": 18.102,
+   "end": 18.252
+  },
+  {
+   "text": "former.",
+   "start": 18.252,
+   "end": 18.715
+  },
+  {
+   "text": "Pourquoi ?",
+   "start": 19.652,
+   "end": 20.202
+  },
+  {
+   "text": "Souvent",
+   "start": 20.54,
+   "end": 20.902
+  },
+  {
+   "text": "une",
+   "start": 20.902,
+   "end": 21.015
+  },
+  {
+   "text": "cause",
+   "start": 21.015,
+   "end": 21.277
+  },
+  {
+   "text": "sous",
+   "start": 21.277,
+   "end": 21.402
+  },
+  {
+   "text": "la",
+   "start": 21.402,
+   "end": 21.515
+  },
+  {
+   "text": "plaie :",
+   "start": 21.515,
+   "end": 21.79
+  },
+  {
+   "text": "l'appui",
+   "start": 22.189,
+   "end": 22.439
+  },
+  {
+   "text": "pour",
+   "start": 22.439,
+   "end": 22.577
+  },
+  {
+   "text": "l'escarre,",
+   "start": 22.577,
+   "end": 23.102
+  },
+  {
+   "text": "le",
+   "start": 23.327,
+   "end": 23.402
+  },
+  {
+   "text": "sang",
+   "start": 23.402,
+   "end": 23.54
+  },
+  {
+   "text": "qui",
+   "start": 23.54,
+   "end": 23.652
+  },
+  {
+   "text": "circule",
+   "start": 23.652,
+   "end": 23.989
+  },
+  {
+   "text": "mal",
+   "start": 23.989,
+   "end": 24.165
+  },
+  {
+   "text": "pour",
+   "start": 24.165,
+   "end": 24.302
+  },
+  {
+   "text": "l'ulcère,",
+   "start": 24.302,
+   "end": 24.827
+  },
+  {
+   "text": "le",
+   "start": 25.09,
+   "end": 25.152
+  },
+  {
+   "text": "diabète",
+   "start": 25.152,
+   "end": 25.552
+  },
+  {
+   "text": "pour",
+   "start": 25.552,
+   "end": 25.69
+  },
+  {
+   "text": "le",
+   "start": 25.69,
+   "end": 25.752
+  },
+  {
+   "text": "pied.",
+   "start": 25.752,
+   "end": 26.152
+  },
+  {
+   "text": "Et",
+   "start": 27.09,
+   "end": 27.215
+  },
+  {
+   "text": "des",
+   "start": 27.215,
+   "end": 27.328
+  },
+  {
+   "text": "freins",
+   "start": 27.328,
+   "end": 27.552
+  },
+  {
+   "text": "autour :",
+   "start": 27.552,
+   "end": 28.052
+  },
+  {
+   "text": "la",
+   "start": 28.44,
+   "end": 28.502
+  },
+  {
+   "text": "dénutrition,",
+   "start": 28.502,
+   "end": 29.277
+  },
+  {
+   "text": "l'infection,",
+   "start": 29.602,
+   "end": 30.252
+  },
+  {
+   "text": "le",
+   "start": 30.502,
+   "end": 30.578
+  },
+  {
+   "text": "tabac.",
+   "start": 30.578,
+   "end": 31.002
+  },
+  {
+   "text": "Sans",
+   "start": 31.352,
+   "end": 31.552
+  },
+  {
+   "text": "protéines,",
+   "start": 31.552,
+   "end": 32.152
+  },
+  {
+   "text": "le",
+   "start": 32.465,
+   "end": 32.527
+  },
+  {
+   "text": "corps",
+   "start": 32.527,
+   "end": 32.715
+  },
+  {
+   "text": "n'a",
+   "start": 32.715,
+   "end": 32.815
+  },
+  {
+   "text": "pas",
+   "start": 32.815,
+   "end": 32.94
+  },
+  {
+   "text": "de",
+   "start": 32.94,
+   "end": 33.053
+  },
+  {
+   "text": "quoi",
+   "start": 33.053,
+   "end": 33.203
+  },
+  {
+   "text": "réparer.",
+   "start": 33.203,
+   "end": 33.727
+  },
+  {
+   "text": "Alors",
+   "start": 34.672,
+   "end": 34.959
+  },
+  {
+   "text": "on",
+   "start": 34.959,
+   "end": 35.022
+  },
+  {
+   "text": "soigne",
+   "start": 35.022,
+   "end": 35.322
+  },
+  {
+   "text": "la",
+   "start": 35.322,
+   "end": 35.422
+  },
+  {
+   "text": "cause,",
+   "start": 35.422,
+   "end": 35.859
+  },
+  {
+   "text": "pas",
+   "start": 36.109,
+   "end": 36.209
+  },
+  {
+   "text": "seulement",
+   "start": 36.209,
+   "end": 36.535
+  },
+  {
+   "text": "le",
+   "start": 36.535,
+   "end": 36.622
+  },
+  {
+   "text": "pansement.",
+   "start": 36.622,
+   "end": 37.16
+  },
+  {
+   "text": "Dernière",
+   "start": 37.51,
+   "end": 37.897
+  },
+  {
+   "text": "vidéo",
+   "start": 37.897,
+   "end": 38.197
+  },
+  {
+   "text": "de",
+   "start": 38.197,
+   "end": 38.285
+  },
+  {
+   "text": "la",
+   "start": 38.285,
+   "end": 38.385
+  },
+  {
+   "text": "série :",
+   "start": 38.385,
+   "end": 38.834
+  },
+  {
+   "text": "le",
+   "start": 39.197,
+   "end": 39.285
+  },
+  {
+   "text": "score",
+   "start": 39.285,
+   "end": 39.584
+  },
+  {
+   "text": "de",
+   "start": 39.584,
+   "end": 39.672
+  },
+  {
+   "text": "Braden.",
+   "start": 39.672,
+   "end": 40.147
+  }
+ ]
+}

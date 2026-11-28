@@ -214,6 +214,22 @@ import {EscarreMassage, EscarreMassageProps} from './videos/escarre-massage/Esca
 import {TL as ESCARRE_MASSAGE_TL} from './videos/escarre-massage/timeline';
 import {EscarreTestDoigt, EscarreTestDoigtProps} from './videos/escarre-test-doigt/EscarreTestDoigt';
 import {TL as ESCARRE_TEST_DOIGT_TL} from './videos/escarre-test-doigt/timeline';
+import {EscarreStades, EscarreStadesProps} from './videos/escarre-stades/EscarreStades';
+import {TL as ESCARRE_STADES_TL} from './videos/escarre-stades/timeline';
+import {PlaieCouleurs, PlaieCouleursProps} from './videos/plaie-couleurs/PlaieCouleurs';
+import {TL as PLAIE_COULEURS_TL} from './videos/plaie-couleurs/timeline';
+import {PiedDiabetiquePixel, PiedDiabetiquePixelProps} from './videos/pied-diabetique-pixel/PiedDiabetiquePixel';
+import {TL as PIED_DIABETIQUE_PIXEL_TL} from './videos/pied-diabetique-pixel/timeline';
+import {UlcereJambe, UlcereJambeProps} from './videos/ulcere-jambe/UlcereJambe';
+import {TL as ULCERE_JAMBE_TL} from './videos/ulcere-jambe/timeline';
+import {Tetanos, TetanosProps} from './videos/tetanos/Tetanos';
+import {TL as TETANOS_TL} from './videos/tetanos/timeline';
+import {Cicatrisation, CicatrisationProps} from './videos/cicatrisation/Cicatrisation';
+import {TL as CICATRISATION_TL} from './videos/cicatrisation/timeline';
+import {PlaieChroniquePixel, PlaieChroniquePixelProps} from './videos/plaie-chronique-pixel/PlaieChroniquePixel';
+import {TL as PLAIE_CHRONIQUE_PIXEL_TL} from './videos/plaie-chronique-pixel/timeline';
+import {ScoreBraden, ScoreBradenProps} from './videos/score-braden/ScoreBraden';
+import {TL as SCORE_BRADEN_TL} from './videos/score-braden/timeline';
 
 // Format vertical 9:16 pour TikTok / Reels / Shorts.
 const W = 1080;
@@ -1270,6 +1286,86 @@ export const RemotionRoot: React.FC = () => (
 			width={W}
 			height={H}
 			defaultProps={{voice: true, sfx: true} satisfies EscarreTestDoigtProps}
+		/>
+		{/* 107 · Escarre-Stades */}
+		<Composition
+			id="Escarre-Stades"
+			component={EscarreStades}
+			durationInFrames={ESCARRE_STADES_TL.total}
+			fps={ESCARRE_STADES_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies EscarreStadesProps}
+		/>
+		{/* 108 · Plaie-Couleurs */}
+		<Composition
+			id="Plaie-Couleurs"
+			component={PlaieCouleurs}
+			durationInFrames={PLAIE_COULEURS_TL.total}
+			fps={PLAIE_COULEURS_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies PlaieCouleursProps}
+		/>
+		{/* 109 · Pied-Diabetique-Pixel */}
+		<Composition
+			id="Pied-Diabetique-Pixel"
+			component={PiedDiabetiquePixel}
+			durationInFrames={PIED_DIABETIQUE_PIXEL_TL.total}
+			fps={PIED_DIABETIQUE_PIXEL_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies PiedDiabetiquePixelProps}
+		/>
+		{/* 110 · Ulcere-Jambe */}
+		<Composition
+			id="Ulcere-Jambe"
+			component={UlcereJambe}
+			durationInFrames={ULCERE_JAMBE_TL.total}
+			fps={ULCERE_JAMBE_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies UlcereJambeProps}
+		/>
+		{/* 111 · Tetanos */}
+		<Composition
+			id="Tetanos"
+			component={Tetanos}
+			durationInFrames={TETANOS_TL.total}
+			fps={TETANOS_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies TetanosProps}
+		/>
+		{/* 112 · Cicatrisation */}
+		<Composition
+			id="Cicatrisation"
+			component={Cicatrisation}
+			durationInFrames={CICATRISATION_TL.total}
+			fps={CICATRISATION_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies CicatrisationProps}
+		/>
+		{/* 113 · Plaie-Chronique-Pixel */}
+		<Composition
+			id="Plaie-Chronique-Pixel"
+			component={PlaieChroniquePixel}
+			durationInFrames={PLAIE_CHRONIQUE_PIXEL_TL.total}
+			fps={PLAIE_CHRONIQUE_PIXEL_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies PlaieChroniquePixelProps}
+		/>
+		{/* 114 · Score-Braden */}
+		<Composition
+			id="Score-Braden"
+			component={ScoreBraden}
+			durationInFrames={SCORE_BRADEN_TL.total}
+			fps={SCORE_BRADEN_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies ScoreBradenProps}
 		/>
 		{/* contrôle : toutes les images d'une catégorie de la mascotte (cat = expressions, symptomes…) */}
 		<Composition

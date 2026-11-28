@@ -1,0 +1,37 @@
+[
+ {
+  "id": "intro",
+  "rate": "+4%",
+  "text": "Escarre de stade quatre : on voit l'os. Et pourtant, tout a commencé… par une simple rougeur. Voici les quatre stades."
+ },
+ {
+  "id": "stade1",
+  "rate": "+0%",
+  "text": "Stade un : la peau est intacte, mais la rougeur ne blanchit pas sous le doigt. En dessous, les tissus souffrent déjà."
+ },
+ {
+  "id": "stade2",
+  "rate": "+0%",
+  "text": "Stade deux : la peau s'ouvre en surface. Une cloque, ou une plaie peu profonde et rose : le derme est touché."
+ },
+ {
+  "id": "stade3",
+  "rate": "+0%",
+  "text": "Stade trois : toute l'épaisseur de la peau est détruite. On voit la graisse, mais pas encore le muscle ni l'os."
+ },
+ {
+  "id": "stade4",
+  "rate": "+0%",
+  "text": "Stade quatre : la plaie descend jusqu'au muscle, au tendon… ou à l'os. Le risque d'infection grave est majeur."
+ },
+ {
+  "id": "inclassable",
+  "rate": "+0%",
+  "text": "Et si une croûte noire recouvre le fond ? On ne peut pas voir sa profondeur : l'escarre est dite inclassable."
+ },
+ {
+  "id": "fin",
+  "rate": "+0%",
+  "text": "Mais au fait, ce noir, ce jaune, ce rouge… que veulent dire ces couleurs ? Réponse dans la prochaine vidéo !"
+ }
+]
