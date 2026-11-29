@@ -1,680 +1,467 @@
-// « L'organisation du corps humain : le schéma annoté » (n° 102, thème « l'anatomie », 2e version de la n° 101 demandée
-// « avec un schéma et les annotations » ; directives Instagram). Chaque niveau est un schéma de manuel dessiné par nous
-// (carte blanche, traits de rappel, légendes qui s'écrivent au mot) : 1 · la cellule (membrane, cytoplasme, mitochondries,
-// noyau, ADN) ; 2 · les 4 tissus (épithélial, conjonctif, musculaire, nerveux) ; 3 · l'organe = la paroi du cœur (péricarde :
-// conjonctif, myocarde : musculaire, endocarde : épithélial, nerfs : nerveux) ; 4 · l'appareil cardiovasculaire (cœur,
-// artères, veines) ; 5 · l'organisme (appareils nerveux, respiratoire, cardiovasculaire, digestif, urinaire) ; fin = le
-// schéma complet en 5 vignettes.
+// « L'organisation du corps humain » (n° 102, v2 au format pixel plein cadre, demandée : « refais la 102 avec ce format
+// là », comme la n° 104 : dessin vivant, au mot la caméra va sur la structure, elle seule reste en couleur (masque),
+// une légende bien visible à la fois). Accroche : image 0 = des cellules qui se multiplient + « 37 000 MILLIARDS » qui
+// roule + bulle « 5 NIVEAUX / TU LES CONNAIS ? », puis l'entonnoir des 5 niveaux encore « ? ». 1 · la cellule
+// (membrane, cytoplasme, mitochondries, noyau, ADN : la cellule pixel de la n° 104) ; 2 · le tissu (4 vignettes
+// vivantes : épithélial qui recouvre (cils), conjonctif qui soutient (fibres), musculaire qui se contracte, nerveux qui
+// transmet (influx)) ; 3 · l'organe = le cœur qui bat + sa paroi en coupe (péricarde, myocarde, endocarde, nerfs) ;
+// 4 · l'appareil cardiovasculaire (silhouette, cœur, artères, veines où le sang circule) ; 5 · l'organisme (cerveau +
+// moelle, poumons qui respirent, cœur, estomac + intestins, reins + vessie ; « c'est toi ! ») ; fin = l'entonnoir rempli
+// au mot, puis la dernière image rejoint la première (boucle).
 // Sources : Bianconi E. et al., Ann Hum Biol 2013 (≈ 3,7 × 10¹³ cellules) ; Marieb & Hoehn, Anatomie et physiologie
 // humaines (niveaux d'organisation, 4 tissus fondamentaux, paroi du cœur : péricarde, myocarde, endocarde).
-// Couleurs de manuel pour les schémas (exception validée pour l'anatomie : muscle rouge, artères rouges, veines bleues…).
 import React from 'react';
-import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
-import {Big, Live, Note} from '../../brand/bold';
-import {Camera, Confetti} from '../../brand/motion3';
-import {Counter, PINK_BG, Pop, SeriesPill, ShortBg} from '../../brand/short';
-import {Sfx} from '../../brand/Sfx';
-import {alpha, FONT, LPI, SHADOW} from '../../brand/theme';
-import {clamp} from '../../brand/ui';
-import {ANAT_C, Ann, Defs, LevelScene} from '../../brand/schema';
+import {AbsoluteFill, Freeze} from 'remotion';
+import {Note} from '../../brand/bold';
+import {PixelFull, Px, PX, pxBubble, pxCounter, pxTag} from '../../brand/pixel';
+import {AnatLab, AnatStep, dimHex} from '../../brand/pixelanat';
+import {CELL_P, CellPart, drawCell} from '../../brand/pixelcell';
+import {banner, NOTE_Y, PixelNext, ramp} from '../../brand/pixelshow';
+import {LPI} from '../../brand/theme';
 import {at} from './timeline';
 
-const N = LPI.navy;
-const SERIES = {cap: LPI.pink, label: "L'ANATOMIE · LE SCHÉMA"};
 const TOTAL = 5;
-const C = ANAT_C;
-const S = {...SERIES, total: TOTAL};
-const beatOf = (f: number) => Math.max(0, Math.sin(f / 4.5)) ** 3;
-const on = (f: number, t: number, d = 8) => interpolate(f, [t - 4, t - 4 + d], [0, 1], clamp);
+const SKIN = '#F2C6A0';
+const SKIN_D = '#B9805C';
+const RED = '#D7263D';
+const BLUE = '#3E6FD8';
 
-/** Une mitochondrie (crêtes en zigzag). */
-const Mito: React.FC<{x: number; y: number; r?: number; w?: number}> = ({x, y, r = 0, w = 1}) => (
-	<g transform={`translate(${x} ${y}) rotate(${r}) scale(${w})`}>
-		<ellipse rx={54} ry={26} fill={C.mito} stroke={C.mitoDark} strokeWidth={4} />
-		<path d="M-40 0 L-32 -15 L-24 12 L-16 -15 L-8 12 L0 -15 L8 12 L16 -15 L24 12 L32 -15 L40 0" fill="none" stroke={C.mitoDark} strokeWidth={3.5} strokeLinejoin="round" />
-	</g>
-);
+/* ═══════════════════════════════ L'ENTONNOIR DES 5 NIVEAUX ═══════════════════════════════ */
 
-/** La cellule (centre 480, 570). */
-const CellArt: React.FC<{f: number}> = ({f}) => {
-	const w = 1 + 0.012 * Math.sin(f / 12);
-	const cx = 480;
-	const cy = 570;
-	return (
-		<g>
-			<ellipse cx={cx + 8} cy={cy + 22} rx={235} ry={255} fill={alpha(N, 0.12)} filter="url(#ocsSoft)" />
-			{/* membrane : bicouche rose */}
-			<ellipse cx={cx} cy={cy} rx={232 * w} ry={252 / w} fill={LPI.pink} stroke={N} strokeWidth={5} />
-			<ellipse cx={cx} cy={cy} rx={218 * w} ry={238 / w} fill="url(#ocsCyto)" stroke={alpha(N, 0.6)} strokeWidth={3} />
-			{/* réticulum autour du noyau */}
-			{[0, 1, 2].map((k) => (
-				<path key={k} d={`M${cx - 150 - k * 14} ${cy - 40 + k * 10} C${cx - 170 - k * 14} ${cy + 60} ${cx - 120} ${cy + 150 + k * 14} ${cx - 30} ${cy + 140 + k * 16}`} fill="none" stroke={LPI.blue} strokeWidth={7} strokeLinecap="round" opacity={0.75} />
-			))}
-			{/* appareil de Golgi */}
-			{[0, 1, 2, 3].map((k) => (
-				<path key={k} d={`M${cx + 70 - k * 4} ${cy + 140 + k * 16} Q${cx + 130} ${cy + 110 + k * 16} ${cx + 175 + k * 4} ${cy + 150 + k * 16}`} fill="none" stroke={LPI.pink} strokeWidth={9} strokeLinecap="round" />
-			))}
-			{/* ribosomes et vésicules */}
-			{Array.from({length: 22}).map((_, i) => {
-				const a = i * 2.39;
-				const r = 120 + ((i * 37) % 80);
-				return <circle key={i} cx={cx + Math.cos(a) * r * 0.95} cy={cy + Math.sin(a) * r} r={i % 4 ? 5 : 11} fill={i % 4 ? N : alpha(LPI.blue, 0.4)} stroke={i % 4 ? 'none' : N} strokeWidth={2} opacity={i % 4 ? 0.55 : 1} />;
-			})}
-			<Mito x={cx + 105} y={cy - 150} r={-25} />
-			<Mito x={cx - 120} y={cy - 160} r={30} w={0.85} />
-			<Mito x={cx + 150} y={cy + 30} r={80} w={0.8} />
-			<Mito x={cx - 60} y={cy + 205} r={-8} w={0.8} />
-			{/* noyau : enveloppe à pores, chromatine (ADN), nucléole */}
-			<circle cx={cx - 20} cy={cy + 10} r={102} fill="url(#ocsNuc)" stroke={C.nucleusDark} strokeWidth={6} strokeDasharray="44 8" />
-			<path
-				d={Array.from({length: 26}, (_, i) => {
-					const a = i * 0.9 + f / 40;
-					const r = 30 + ((i * 23) % 50);
-					return `${i ? 'L' : 'M'}${cx - 20 + Math.cos(a) * r} ${cy + 10 + Math.sin(a) * r}`;
-				}).join(' ')}
-				fill="none"
-				stroke={C.nucleusDark}
-				strokeWidth={4}
-				strokeLinejoin="round"
-				opacity={0.8}
-			/>
-			<circle cx={cx - 45} cy={cy - 15} r={26} fill={C.nucleusDark} />
-		</g>
-	);
+const LEVELS = ['CELLULE', 'TISSU', 'ORGANE', 'APPAREIL', 'ORGANISME'];
+/** Entonnoir : du plus petit (cellule) au plus grand (organisme). `shown` = lignes visibles, `named` = noms écrits. */
+const funnel = (g: Px, f: number, shown: number, named: number, y0 = 112) => {
+	LEVELS.forEach((name, i) => {
+		if (i >= shown) return;
+		const w = 74 + i * 22;
+		const x = Math.round(90 - w / 2);
+		const y = y0 + i * 30;
+		const lit = i < named;
+		const hot = i === named - 1;
+		g.rect(x, y, w, 24, lit ? (hot ? PX.pink : PX.blue) : PX.panel);
+		g.box(x, y, w, 24, hot && Math.floor(f / 4) % 2 ? PX.text : PX.line);
+		g.textS(String(i + 1), x + 5, y + 8, PX.text);
+		g.textS(lit ? name : '?', x + 18, y + 8, lit && hot ? PX.bg : PX.text);
+	});
 };
 
-/** Les 4 tissus, chacun dans un cadre 440 × 500 ; `show[k]` 0 → 1. */
-const TISSUE_POS = [
-	[30, 40],
-	[490, 40],
-	[30, 580],
-	[490, 580],
-];
-const TissuePanel: React.FC<{k: number; f: number; show: number; name?: string}> = ({k, f, show, name}) => {
-	const [x, y] = TISSUE_POS[k];
-	const body = () => {
-		if (k === 0)
-			return (
-				<g>
-					<rect x={40} y={330} width={360} height={20} fill={alpha(C.fat, 0.9)} stroke={N} strokeWidth={3} />
-					{Array.from({length: 6}).map((_, i) => (
-						<g key={i}>
-							<rect x={40 + i * 60} y={170} width={60} height={160} rx={8} fill={alpha(LPI.pink, 0.55)} stroke={N} strokeWidth={4} />
-							<ellipse cx={70 + i * 60} cy={275} rx={15} ry={22} fill={C.nucleus} stroke={C.nucleusDark} strokeWidth={3} />
-						</g>
-					))}
-				</g>
-			);
-		if (k === 1)
-			return (
-				<g>
-					<rect x={40} y={140} width={360} height={240} rx={18} fill={alpha(C.fat, 0.35)} />
-					{[170, 215, 260, 305, 350].map((yy, i) => (
-						<path key={yy} d={`M45 ${yy} C140 ${yy - 30} 260 ${yy + 30} 395 ${yy - 8}`} fill="none" stroke={i % 2 ? C.muscle : alpha(C.muscle, 0.55)} strokeWidth={i % 2 ? 9 : 5} strokeLinecap="round" />
-					))}
-					{[195, 290, 240].map((yy, i) => (
-						<path key={i} d={`M60 ${yy + 10} Q200 ${yy - 30} 380 ${yy + 25}`} fill="none" stroke={N} strokeWidth={2.5} opacity={0.6} />
-					))}
-					{[
-						[120, 200],
-						[290, 250],
-						[180, 330],
-					].map(([cx, cy], i) => (
-						<g key={i} transform={`rotate(-15 ${cx} ${cy})`}>
-							<ellipse cx={cx} cy={cy} rx={32} ry={13} fill={LPI.paper} stroke={N} strokeWidth={3.5} />
-							<ellipse cx={cx} cy={cy} rx={11} ry={6} fill={C.nucleus} />
-						</g>
-					))}
-				</g>
-			);
-		if (k === 2) {
-			const sq = 1 - 0.06 * beatOf(f);
-			return (
-				<g transform={`translate(220 260) scale(${sq} 1) translate(-220 -260)`}>
-					{[170, 245, 320].map((yy, j) => (
-						<g key={yy}>
-							<rect x={40} y={yy - 30} width={360} height={60} rx={26} fill="url(#ocsMuscle)" stroke={N} strokeWidth={4} />
-							{Array.from({length: 22}).map((_, i) => (
-								<line key={i} x1={55 + i * 15} y1={yy - 24} x2={55 + i * 15} y2={yy + 24} stroke={alpha('#5E1820', 0.45)} strokeWidth={3} />
-							))}
-							<line x1={130 + j * 70} y1={yy - 30} x2={130 + j * 70} y2={yy + 30} stroke={N} strokeWidth={6} />
-							<ellipse cx={250 - j * 50} cy={yy} rx={18} ry={11} fill={C.nucleus} stroke={N} strokeWidth={2.5} />
-						</g>
-					))}
-				</g>
-			);
-		}
-		const p = (f / 22) % 1;
-		return (
-			<g>
-				<path d="M120 255 L50 170 M120 255 L40 260 M120 255 L60 340 M95 225 L70 150 M100 290 L95 365" stroke={N} strokeWidth={7} strokeLinecap="round" fill="none" />
-				<path d="M150 255 L390 255" stroke={N} strokeWidth={8} strokeLinecap="round" />
-				{[0, 1, 2, 3].map((i) => (
-					<rect key={i} x={175 + i * 52} y={241} width={42} height={28} rx={13} fill={C.fat} stroke={N} strokeWidth={3} />
-				))}
-				<path d="M390 255 L415 225 M390 255 L418 255 M390 255 L415 285" stroke={N} strokeWidth={6} strokeLinecap="round" />
-				<circle cx={120} cy={255} r={40} fill={LPI.blue} stroke={N} strokeWidth={5} />
-				<circle cx={120} cy={255} r={14} fill={C.nucleusDark} />
-				<circle cx={165 + p * 225} cy={255} r={11} fill={LPI.pink} stroke={N} strokeWidth={3} />
-			</g>
-		);
-	};
-	const s = 0.9 + 0.1 * show;
-	return (
-		<g transform={`translate(${x + 220} ${y + 250}) scale(${s}) translate(${-220} ${-250})`} opacity={0.12 + 0.88 * show}>
-			<rect x={0} y={0} width={440} height={500} rx={30} fill={alpha(LPI.sky, 0.35)} stroke={alpha(N, 0.25)} strokeWidth={3} />
-			{body()}
-			{name ? (
-				<text x={30} y={70} fontFamily={FONT.title} fontWeight={900} fontSize={44} fill={N} opacity={show}>
-					{name}
-				</text>
-			) : null}
-		</g>
-	);
+/* ═══════════════════════════════ ACCROCHE ═══════════════════════════════ */
+
+/** Petites cellules qui se multiplient dans le fond (`n` visibles). */
+const swarm = (g: Px, f: number, n: number) => {
+	for (let i = 0; i < n; i++) {
+		const x = 10 + ((i * 47) % 160) + Math.round(Math.sin(f / 9 + i) * 1);
+		const y = 70 + ((i * 29) % 240) + Math.round(Math.cos(f / 11 + i) * 1);
+		g.disk(x, y, 4, '#E7C48A');
+		g.ring(x, y, 4, '#9C6A2E');
+		g.disk(x - 1, y, 1.5, '#8E6BB8');
+	}
 };
-
-/** Cœur vu de face (repère libre, ≈ 400 × 480 autour de (0, 0)) : ventricules, oreillette droite, aorte, tronc pulmonaire,
- *  veine cave, coronaires ; `nerves` (0 → 1) : nerfs jaunes à la surface. */
-const HeartFront: React.FC<{beat?: number; nerves?: number}> = ({beat = 0, nerves = 0}) => {
-	const s = 1 + 0.035 * beat;
-	return (
-		<g transform={`scale(${s})`}>
-			<path d="M-150 -150 L-150 -300 Q-150 -318 -128 -318 L-108 -318 Q-90 -318 -90 -300 L-90 -150 Z" fill={C.vein} stroke={N} strokeWidth={5} />
-			<path d="M-20 -110 L-20 -260 Q-20 -330 60 -330 Q130 -330 140 -260 L140 -230 L100 -230 L100 -255 Q95 -290 60 -290 Q20 -290 20 -255 L20 -110 Z" fill={C.artery} stroke={N} strokeWidth={5} />
-			{[-40, 10, 55].map((x, i) => (
-				<path key={i} d={`M${x + 30} -310 L${x + 22 + i * 6} -360`} stroke={C.artery} strokeWidth={22} strokeLinecap="round" />
-			))}
-			{[-40, 10, 55].map((x, i) => (
-				<path key={`o${i}`} d={`M${x + 30} -310 L${x + 22 + i * 6} -360`} stroke={N} strokeWidth={3} strokeLinecap="round" fill="none" opacity={0.5} />
-			))}
-			<path d="M-160 -90 C-215 -120 -225 -30 -185 20 C-170 40 -140 30 -130 10 Z" fill="#B94552" stroke={N} strokeWidth={5} />
-			<path d="M-150 -110 C-190 -20 -140 120 -30 230 C0 260 30 260 50 230 C150 110 190 -10 150 -100 C120 -160 40 -170 0 -130 C-40 -165 -120 -165 -150 -110 Z" fill="url(#ocsMuscle)" stroke={N} strokeWidth={6} />
-			<path d="M40 -160 Q60 -200 100 -200 L130 -200 Q150 -200 150 -180 L150 -160 Q140 -140 90 -135 Q60 -132 40 -160 Z" fill={C.vein} stroke={N} strokeWidth={5} />
-			<path d="M10 -120 Q-10 -40 20 60 Q40 140 15 225" fill="none" stroke={C.artery} strokeWidth={9} strokeLinecap="round" />
-			<path d="M10 -120 Q-10 -40 20 60 Q40 140 15 225" fill="none" stroke={N} strokeWidth={2.5} opacity={0.6} />
-			<path d="M-120 -80 Q-150 20 -80 150" fill="none" stroke={C.artery} strokeWidth={7} strokeLinecap="round" />
-			<path d="M30 -20 Q90 0 130 -40" fill="none" stroke={C.artery} strokeWidth={6} strokeLinecap="round" />
-			<path d="M-40 -150 Q-60 -120 -50 -80" fill="none" stroke={C.fat} strokeWidth={14} strokeLinecap="round" opacity={0.9} />
-			<ellipse cx={-60} cy={-20} rx={46} ry={60} fill="#FFFFFF" opacity={0.12} />
-			<g opacity={nerves}>
-				{[
-					'M-60 -250 Q-70 -180 -40 -120 Q-10 -60 -30 20',
-					'M80 -260 Q70 -180 90 -120 Q110 -40 80 40',
-					'M-40 -120 Q-90 -60 -110 20',
-				].map((d) => (
-					<g key={d}>
-						<path d={d} fill="none" stroke={N} strokeWidth={9} strokeLinecap="round" />
-						<path d={d} fill="none" stroke={C.nerve} strokeWidth={5} strokeLinecap="round" />
-					</g>
-				))}
-			</g>
-		</g>
-	);
-};
-
-/** Paroi du cœur en coupe (rectangle x 60 → 640, y 690 → 1080) : péricarde, myocarde, endocarde, sang. */
-const WallSection: React.FC<{f: number}> = ({f}) => (
-	<g>
-		<rect x={60} y={690} width={580} height={70} fill={C.fat} stroke={N} strokeWidth={4} />
-		{Array.from({length: 9}).map((_, i) => (
-			<path key={i} d={`M${70 + i * 64} ${705 + (i % 2) * 20} q20 -10 40 0 t40 0`} fill="none" stroke={alpha('#B89032', 0.7)} strokeWidth={3} />
-		))}
-		<rect x={60} y={760} width={580} height={230} fill="url(#ocsWall)" stroke={N} strokeWidth={4} />
-		{Array.from({length: 7}).map((_, j) => (
-			<g key={j}>
-				<path d={`M60 ${785 + j * 30} H640`} stroke={alpha('#5E1820', 0.35)} strokeWidth={3} />
-				{Array.from({length: 20}).map((_, i) => (
-					<line key={i} x1={75 + i * 29 + (j % 2) * 14} y1={772 + j * 30} x2={75 + i * 29 + (j % 2) * 14} y2={796 + j * 30} stroke={alpha('#5E1820', 0.3)} strokeWidth={2.5} />
-				))}
-			</g>
-		))}
-		{[
-			[150, 830],
-			[380, 880],
-			[520, 810],
-			[260, 940],
-		].map(([x, y], i) => (
-			<ellipse key={i} cx={x} cy={y} rx={20} ry={10} fill={C.nucleus} stroke={N} strokeWidth={2.5} />
-		))}
-		<rect x={60} y={990} width={580} height={30} fill="#F6C9CF" stroke={N} strokeWidth={4} />
-		{Array.from({length: 10}).map((_, i) => (
-			<ellipse key={i} cx={90 + i * 58} cy={1005} rx={20} ry={6} fill={alpha(C.nucleus, 0.8)} />
-		))}
-		<rect x={60} y={1020} width={580} height={60} fill={C.blood} stroke={N} strokeWidth={4} />
-		{Array.from({length: 8}).map((_, i) => {
-			const x = 60 + ((i * 83 + f * 2.2) % 580);
-			return <ellipse key={i} cx={x} cy={1040 + (i % 3) * 13} rx={18} ry={9} fill="#E0525E" stroke="#6E1018" strokeWidth={2} />;
-		})}
-	</g>
-);
-
-/** Silhouette de face (centre x 480) dessinée par l'astuce du contour : traits épais bleu nuit puis peau par-dessus. */
-const LIMBS: [string, number][] = [
-	['M372 292 Q330 420 318 560 Q312 610 306 650', 64],
-	['M588 292 Q630 420 642 560 Q648 610 654 650', 64],
-	['M432 640 Q420 820 418 1010', 96],
-	['M528 640 Q540 820 542 1010', 96],
-	['M480 200 L480 250', 70],
-];
-const TORSO = 'M372 262 Q480 238 588 262 Q622 274 616 330 L592 520 Q586 600 600 660 Q480 700 360 660 Q374 600 368 520 L344 330 Q338 274 372 262 Z';
-const Body: React.FC<{children?: React.ReactNode; dim?: number}> = ({children, dim = 1}) => (
-	<g>
-		<g opacity={dim}>
-			{LIMBS.map(([d, w], i) => (
-				<path key={i} d={d} stroke={N} strokeWidth={w + 10} strokeLinecap="round" fill="none" />
-			))}
-			<path d={TORSO} fill={N} stroke={N} strokeWidth={10} strokeLinejoin="round" />
-			<circle cx={480} cy={140} r={75} fill={N} />
-			{LIMBS.map(([d, w], i) => (
-				<path key={`s${i}`} d={d} stroke={C.skin} strokeWidth={w} strokeLinecap="round" fill="none" />
-			))}
-			<path d={TORSO} fill="url(#ocsSkin)" />
-			<circle cx={480} cy={140} r={70} fill={C.skin} />
-		</g>
-		{children}
-	</g>
-);
-
-/** Artères (rouge) et veines (bleu) dans la silhouette ; le sang circule (`f`). */
-const ARTERIES = [
-	'M492 360 Q470 300 466 250 L466 110',
-	'M492 330 Q420 300 380 300 Q345 420 328 560 L318 640',
-	'M500 330 Q560 300 586 300 Q620 420 632 560 L642 640',
-	'M500 390 L496 600 Q470 640 436 660 Q426 820 424 1000',
-	'M496 600 Q520 640 532 660 Q540 820 544 1000',
-];
-const VEINS = [
-	'M454 110 L454 250 Q456 300 470 352',
-	'M302 640 L312 560 Q330 420 364 312 Q420 318 470 352',
-	'M658 640 L648 560 Q636 420 602 312 Q560 318 488 360',
-	'M408 1000 Q410 820 420 670 Q450 640 470 610 L472 400',
-	'M560 1000 Q556 820 548 670 Q500 640 484 610',
-];
-const Vessels: React.FC<{f: number; art?: number; vein?: number}> = ({f, art = 1, vein = 1}) => (
-	<g>
-		{VEINS.map((d, i) => (
-			<g key={`v${i}`} opacity={vein}>
-				<path d={d} stroke={C.vein} strokeWidth={10} strokeLinecap="round" fill="none" />
-				<path d={d} stroke={LPI.paper} strokeWidth={3} strokeLinecap="round" fill="none" strokeDasharray="6 34" strokeDashoffset={-f * 2.5} />
-			</g>
-		))}
-		{ARTERIES.map((d, i) => (
-			<g key={`a${i}`} opacity={art}>
-				<path d={d} stroke={C.artery} strokeWidth={12} strokeLinecap="round" fill="none" />
-				<path d={d} stroke={LPI.paper} strokeWidth={3} strokeLinecap="round" fill="none" strokeDasharray="6 34" strokeDashoffset={f * 3} />
-			</g>
-		))}
-	</g>
-);
-
-/** Organes dans la silhouette ; `o` = {cerveau, poumons, cœur, digestif, urinaire} 0 → 1. */
-const Organs: React.FC<{f: number; o: number[]}> = ({f, o}) => {
-	const br = 1 + 0.03 * Math.sin(f / 18);
-	return (
-		<g>
-			<g opacity={o[0]}>
-				<path d="M418 140 Q410 82 462 72 Q500 58 532 82 Q560 104 548 148 Q540 172 504 174 L458 174 Q424 170 418 140 Z" fill="#F2A7B5" stroke={N} strokeWidth={4} />
-				<path d="M440 110 q14 -12 28 0 t28 0 t28 0 M436 140 q14 -10 28 0 t28 0 t28 0" fill="none" stroke="#C26A7C" strokeWidth={3} />
-				<path d="M480 176 L480 640" stroke={N} strokeWidth={10} strokeLinecap="round" />
-				<path d="M480 176 L480 640" stroke={C.nerve} strokeWidth={6} strokeLinecap="round" />
-				<path d="M480 300 L372 330 L330 560 M480 300 L588 330 L630 560 M480 620 L436 680 L424 980 M480 620 L528 680 L540 980" fill="none" stroke={C.nerve} strokeWidth={3} opacity={0.9} />
-			</g>
-			<g opacity={o[1]} transform={`translate(480 370) scale(${br}) translate(-480 -370)`}>
-				<path d="M478 250 L478 300" stroke={N} strokeWidth={16} strokeLinecap="round" />
-				<path d="M478 250 L478 300" stroke="#F4C4C4" strokeWidth={9} strokeLinecap="round" />
-				<path d="M466 300 C420 290 392 330 388 400 C386 450 400 470 440 462 Q466 456 466 420 Z" fill="#F4A3A3" stroke={N} strokeWidth={4} />
-				<path d="M490 300 C540 290 570 330 574 400 C576 450 560 470 520 462 Q494 456 494 420 Z" fill="#F4A3A3" stroke={N} strokeWidth={4} />
-			</g>
-			<g opacity={o[2]} transform="translate(498 410) scale(0.16)">
-				<HeartFront beat={beatOf(f)} />
-			</g>
-			<g opacity={o[3]}>
-				<path d="M470 470 Q520 452 548 470 Q566 500 540 520 Q510 530 492 512 Q470 500 470 470 Z" fill="#F7B27A" stroke={N} strokeWidth={4} />
-				<path d="M420 470 Q470 450 470 480 L462 515 Q430 520 418 500 Z" fill="#A65A44" stroke={N} strokeWidth={4} />
-				<rect x={410} y={530} width={140} height={100} rx={40} fill="#F5C49B" stroke={N} strokeWidth={4} />
-				<path d="M430 555 q20 -14 40 0 t40 0 t30 0 M430 585 q20 14 40 0 t40 0 t30 0 M430 610 q20 -10 40 0 t40 0 t30 0" fill="none" stroke="#C98450" strokeWidth={4} />
-			</g>
-			<g opacity={o[4]}>
-				<path d="M400 600 Q440 630 466 650 M560 600 Q520 630 494 650" fill="none" stroke={C.nerve} strokeWidth={6} strokeLinecap="round" />
-				<path d="M390 560 q-30 0 -30 30 q0 34 32 36 q14 0 14 -14 q-8 -10 0 -22 q8 -12 0 -22 q-4 -8 -16 -8 Z" fill="#B5545D" stroke={N} strokeWidth={4} />
-				<path d="M570 560 q30 0 30 30 q0 34 -32 36 q-14 0 -14 -14 q8 -10 0 -22 q-8 -12 0 -22 q4 -8 16 -8 Z" fill="#B5545D" stroke={N} strokeWidth={4} />
-				<ellipse cx={480} cy={655} rx={30} ry={22} fill="#F8D35A" stroke={N} strokeWidth={4} />
-			</g>
-		</g>
-	);
-};
-
-/* ═══════════════════════════════ SCÈNES ═══════════════════════════════ */
-
-/** Vignettes du schéma complet (accroche et fin). */
-const Thumb: React.FC<{k: number; size?: number}> = ({k, size = 150}) => (
-	<Live
-		render={(f) => {
-			const views = ['240 300 480 540', '30 580 440 500', '-260 -380 520 640', '250 40 460 1000', '250 40 460 1000'];
-			return (
-				<svg width={size} height={size} viewBox={views[k]} preserveAspectRatio="xMidYMid meet">
-					<Defs />
-					{k === 0 ? <CellArt f={f} /> : null}
-					{k === 1 ? <TissuePanel k={2} f={f} show={1} /> : null}
-					{k === 2 ? <HeartFront beat={beatOf(f)} nerves={1} /> : null}
-					{k === 3 ? (
-						<Body dim={0.7}>
-							<Vessels f={f} />
-							<g transform="translate(496 380) scale(0.16)">
-								<HeartFront beat={beatOf(f)} />
-							</g>
-						</Body>
-					) : null}
-					{k === 4 ? (
-						<Body>
-							<Organs f={f} o={[1, 1, 1, 1, 1]} />
-						</Body>
-					) : null}
-				</svg>
-			);
-		}}
-	/>
-);
-
-const LEVELS = ['cellule', 'tissu', 'organe', 'appareil', 'organisme'];
 
 export const Hook: React.FC = () => {
-	const frame = useCurrentFrame();
 	const MIL = at('intro', 'milliards');
-	const RANG = at('intro', 'rangées');
 	const CINQ = at('intro', 'cinq');
 	const SCHEMA = at('intro', 'schéma');
-	const ENS = at('intro', 'ensemble ?');
-	const count = Math.round(interpolate(frame, [0, MIL + 8], [0, 37000], clamp));
 	return (
 		<AbsoluteFill>
-			<ShortBg />
-			<SeriesPill cap={SERIES.cap} label={SERIES.label} />
-			<Counter steps={[[0, 0]]} total={TOTAL} />
-			<Camera punches={[MIL + 1, RANG + 1, CINQ + 1, SCHEMA + 1]} shakes={[MIL + 9]} strength={0.03}>
-				<Big from={-2} text={"L'organisation\ndu *corps* *humain*"} size={88} y={300} />
-				<Live
-					render={(f) => (
-						<div style={{position: 'absolute', left: 0, right: 0, top: 560, textAlign: 'center', fontFamily: FONT.title, fontWeight: 900, color: N, opacity: interpolate(f, [CINQ - 8, CINQ], [1, 0], clamp)}}>
-							<div style={{fontSize: 150, lineHeight: 1, fontVariantNumeric: 'tabular-nums'}}>{count.toLocaleString('fr-FR')}</div>
-							<div style={{fontSize: 50, opacity: f >= MIL - 4 ? 1 : 0.15}}>milliards de cellules</div>
-						</div>
-					)}
-				/>
-				{LEVELS.map((l, i) => {
-					const row = i < 3 ? 0 : 1;
-					const col = i < 3 ? i : i - 3;
-					const x = row === 0 ? 220 + col * 320 : 380 + col * 320;
-					const y = row === 0 ? 720 : 1080;
-					return (
-						<Pop key={l} at={CINQ - 4 + i * 5} x={x} y={y}>
-							<div style={{width: 280, height: 320, borderRadius: 36, background: '#FFFFFF', boxShadow: SHADOW, border: `5px solid ${N}`, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 4}}>
-								<Thumb k={i} size={220} />
-								<div style={{fontFamily: FONT.title, fontWeight: 900, fontSize: 36, color: N}}>
-									<span style={{color: LPI.pink}}>{i + 1}</span> · {l}
-								</div>
-							</div>
-						</Pop>
-					);
-				})}
-				<Note at={SCHEMA - 6} y={1330} size={44}>
-					le schéma à connaître
-				</Note>
-				<Note at={ENS - 6} y={1460} size={40} tone={LPI.pink}>
-					on le lit ensemble ?
-				</Note>
-			</Camera>
-			{LEVELS.map((l, i) => (
-				<Sfx key={l} name="pop" at={CINQ - 4 + i * 5} volume={0.14} />
-			))}
-			<Sfx name="ding" at={ENS} volume={0.18} />
+			<PixelFull
+				draw={(g, f) => {
+					// les cellules se multiplient pendant que le compteur roule, puis s'effacent derrière l'entonnoir
+					const n = Math.round(8 + 60 * ramp(f, 0, MIL + 10));
+					swarm(g, f, f < CINQ - 4 ? n : Math.round(n * (1 - ramp(f, CINQ - 4, CINQ + 8))));
+				}}
+				hud={(g, f) => {
+					pxBubble(g, '5 NIVEAUX', 'TU LES CONNAIS ?', Infinity, 30, 13);
+					pxCounter(g, 0, TOTAL);
+					if (f < CINQ - 2) {
+						const v = Math.round(37000 * ramp(f, 0, MIL + 6));
+						const t = v.toLocaleString('fr-FR').replace(/\s/g, ' ');
+						g.rect(16, 150, 148, 50, PX.panel);
+						g.box(16, 150, 148, 50, PX.pink);
+						g.textS(t, Math.round(90 - (t.length * 16) / 2), 158, PX.text, 16);
+						g.textS('MILLIARDS', 54, 180, PX.pink);
+						g.textS('DE CELLULES', 46, 190, PX.text);
+					} else funnel(g, f, Math.min(5, 1 + Math.floor((f - CINQ + 2) / 4)), 0);
+				}}
+			/>
+			<Note at={SCHEMA - 4} y={NOTE_Y} size={46}>
+				le schéma à connaître
+			</Note>
 		</AbsoluteFill>
 	);
 };
 
+/** Dernière image = image 0 de l'accroche (la vidéo boucle). */
+export const Loop: React.FC = () => (
+	<Freeze frame={0}>
+		<Hook />
+	</Freeze>
+);
+
+/* ═══════════════════════════════ 1 · LA CELLULE ═══════════════════════════════ */
+
+type CLab = AnatLab<CellPart>;
 export const Cellule: React.FC = () => {
-	const UN = at('cellule', 'un');
-	const anns: Ann[] = [
-		{at: at('cellule', 'membrane'), text: 'membrane', sub: "l'enveloppe", ax: 264, ay: 470, tx: 225, ty: 330, end: true},
-		{at: at('cellule', 'cytoplasme'), text: 'cytoplasme', sub: "le « liquide » de la cellule", ax: 340, ay: 720, tx: 60, ty: 940},
-		{at: at('cellule', 'mitochondries,'), text: 'mitochondrie', sub: "fait l'énergie", ax: 585, ay: 420, tx: 560, ty: 180},
-		{at: at('cellule', 'noyau'), text: 'noyau', sub: 'le centre', ax: 540, ay: 600, tx: 720, ty: 650, size: 34},
-		{at: at('cellule', "l'adn."), text: 'ADN', sub: 'le programme', ax: 470, ay: 610, tx: 560, ty: 960},
+	const PETITE = at('cellule', 'petite');
+	const labels: CLab[] = [
+		{t: at('cellule', 'membrane'), text: 'MEMBRANE', parts: ['membrane'], s: 2},
+		{t: at('cellule', 'cytoplasme'), text: 'CYTOPLASME', parts: ['cyto'], s: 1.3},
+		{t: at('cellule', 'mitochondries'), text: 'MITOCHONDRIE\nFAIT L’ÉNERGIE', parts: ['mito'], s: 2.6},
+		{t: at('cellule', 'noyau'), text: 'NOYAU', parts: ['noyau', 'chromatine', 'nucleole', 'pore'], s: 2.2},
+		{t: at('cellule', "l'adn"), text: 'ADN', parts: ['chromatine'], s: 3},
 	];
 	return (
-		<LevelScene
-			series={S}
-			n={1}
-			numAt={UN}
-			title={'1 · La *cellule*'}
-			cardAt={at('cellule', 'petite') - 6}
-			caption="LA CELLULE · PLUS PETITE UNITÉ VIVANTE"
-			draw={(f) => (
-				<>
-					<Defs />
-					<CellArt f={f} />
-				</>
-			)}
-			anns={anns}
-		/>
+		<AnatStep n={1} total={TOTAL} tag="1 CELLULE" anchors={CELL_P} draw={drawCell} group={null} wide={{s: 1.05, x: 90, y: 172}} labels={labels}>
+			<Note at={PETITE - 4} y={NOTE_Y} size={46}>
+				la plus petite unité vivante
+			</Note>
+		</AnatStep>
 	);
+};
+
+/* ═══════════════════════════════ 2 · LE TISSU ═══════════════════════════════ */
+
+type TPart = 'epi' | 'conj' | 'musc' | 'nerv';
+const TILE: Record<TPart, [number, number]> = {epi: [6, 92], conj: [94, 92], musc: [6, 178], nerv: [94, 178]};
+const TW = 80;
+const TH = 80;
+const T_P: Record<TPart, [number, number]> = {epi: [46, 132], conj: [134, 132], musc: [46, 218], nerv: [134, 218]};
+
+const drawTissues = (g: Px, f: number, lit: TPart[] | null) => {
+	const on = (k: TPart) => !lit || lit.includes(k);
+	const c = (k: TPart, col: string) => (on(k) ? col : dimHex(col));
+	(Object.keys(TILE) as TPart[]).forEach((k) => {
+		const [x, y] = TILE[k];
+		g.rect(x, y, TW, TH, c(k, '#2E3B5E'));
+		g.box(x, y, TW, TH, c(k, on(k) && lit ? PX.pink : PX.line));
+	});
+	// épithélial : cellules serrées en couche sur la membrane basale, cils qui ondulent dessus
+	{
+		const [x, y] = TILE.epi;
+		g.rect(x + 6, y + 62, 68, 3, c('epi', '#F5DE8A'));
+		for (let i = 0; i < 6; i++) {
+			const cx = x + 6 + i * 11;
+			g.rect(cx, y + 26, 10, 36, c('epi', '#F4B9C6'));
+			g.box(cx, y + 26, 10, 36, c('epi', '#B8486E'));
+			g.disk(cx + 5, y + 50, 3, c('epi', '#8E6BB8'));
+			for (let k = 0; k < 3; k++) g.line(cx + 2 + k * 3, y + 25, cx + 2 + k * 3 + Math.round(Math.sin(f / 3 + i + k) * 2), y + 19, c('epi', '#F4B9C6'));
+		}
+	}
+	// conjonctif : matrice jaune, fibres roses ondulées qui bougent, cellules en fuseau
+	{
+		const [x, y] = TILE.conj;
+		g.rect(x + 3, y + 14, 74, 62, c('conj', '#F6E3B4'));
+		for (let k = 0; k < 5; k++)
+			for (let i = 0; i < 72; i++) g.set(x + 4 + i, y + 22 + k * 11 + Math.round(Math.sin(i / 7 + k + f / 10) * 3), c('conj', k % 2 ? '#D9534F' : '#E89AA6'));
+		for (const [dx, dy] of [
+			[18, 30],
+			[50, 46],
+			[30, 62],
+		]) {
+			g.rect(x + dx - 6, y + dy, 13, 3, c('conj', '#FFFFFF'));
+			g.rect(x + dx - 1, y + dy, 3, 3, c('conj', '#8E6BB8'));
+		}
+	}
+	// musculaire : fibres striées qui se contractent
+	{
+		const [x, y] = TILE.musc;
+		const sq = Math.round(Math.max(0, Math.sin(f / 4)) * 5);
+		for (let r = 0; r < 3; r++) {
+			const fy = y + 20 + r * 18;
+			g.rect(x + 6 + sq, fy, 68 - 2 * sq, 13, c('musc', '#C9545F'));
+			for (let i = x + 9 + sq; i < x + 72 - sq; i += 4) g.rect(i, fy + 1, 1, 11, c('musc', '#8E2A35'));
+			g.rect(x + 30 + r * 8, fy + 4, 6, 4, c('musc', '#8E6BB8'));
+		}
+	}
+	// nerveux : neurone (corps, dendrites, axone gainé) ; l'influx rose court le long de l'axone
+	{
+		const [x, y] = TILE.nerv;
+		const cx = x + 18;
+		const cy = y + 42;
+		for (const [ex, ey] of [
+			[x + 4, y + 22],
+			[x + 4, y + 60],
+			[x + 10, y + 16],
+			[x + 14, y + 70],
+		])
+			g.line(cx, cy, ex, ey, c('nerv', '#C5D8F4'));
+		g.line(cx, cy, x + 76, cy, c('nerv', '#C5D8F4'));
+		for (let i = 0; i < 4; i++) g.rect(x + 30 + i * 12, cy - 2, 9, 5, c('nerv', '#F5DE8A'));
+		g.disk(cx, cy, 8, c('nerv', LPI.blue));
+		g.disk(cx, cy, 3, c('nerv', '#2D3A5A'));
+		const p = (f / 25) % 1;
+		g.disk(x + 26 + p * 48, cy, 2, c('nerv', PX.pink));
+	}
 };
 
 export const Tissu: React.FC = () => {
-	const frame = useCurrentFrame();
-	const DEUX = at('tissu', 'deux');
-	const ts = [at('tissu', "l'épithélial,"), at('tissu', 'conjonctif,'), at('tissu', 'musculaire,'), at('tissu', 'nerveux,')];
-	const vs = [at('tissu', 'recouvre,'), at('tissu', 'soutient,'), at('tissu', 'contracte,'), at('tissu', 'transmet.')];
-	const names = ['épithélial', 'conjonctif', 'musculaire', 'nerveux'];
-	const subs = ['il recouvre', 'il soutient', 'il se contracte', 'il transmet'];
-	const details: [string, number, number][] = [
-		['cellules serrées', 130, 230],
-		['fibres', 330, 300],
-		['fibres striées', 200, 170],
-		['un neurone', 120, 255],
+	const SEMB = at('tissu', 'semblables');
+	const labels: AnatLab<TPart>[] = [
+		{t: at('tissu', "l'epithelial"), text: 'ÉPITHÉLIAL\nIL RECOUVRE', parts: ['epi'], s: 1.8},
+		{t: at('tissu', 'conjonctif'), text: 'CONJONCTIF\nIL SOUTIENT', parts: ['conj'], s: 1.8},
+		{t: at('tissu', 'musculaire'), text: 'MUSCULAIRE\nIL SE CONTRACTE', parts: ['musc'], s: 1.8},
+		{t: at('tissu', 'nerveux'), text: 'NERVEUX\nIL TRANSMET', parts: ['nerv'], s: 1.8},
 	];
-	const anns: Ann[] = names.map((_, k) => {
-		const [x, y] = TISSUE_POS[k];
-		const [d, ax, ay] = details[k];
-		return {at: vs[k], text: d, sub: subs[k], ax: x + ax, ay: y + ay, tx: x + 40, ty: y + 440, size: 32};
-	});
 	return (
-		<LevelScene
-			series={S}
-			n={2}
-			numAt={DEUX}
-			title={'2 · Le *tissu*'}
-			pink
-			cardAt={at('tissu', 'semblables.') - 6}
-			caption=""
-			draw={(f) => (
-				<>
-					<Defs />
-					{[0, 1, 2, 3].map((k) => (
-						<TissuePanel key={k} k={k} f={f} name={names[k]} show={interpolate(frame, [ts[k] - 8, ts[k] + 4], [0, 1], clamp)} />
-					))}
-				</>
-			)}
-			anns={anns}
-		/>
+		<AnatStep n={2} total={TOTAL} tag="2 TISSU" anchors={T_P} draw={drawTissues} group={null} wide={{s: 1, x: 90, y: 170}} labels={labels}>
+			<Note at={SEMB - 4} y={NOTE_Y} size={46}>
+				des cellules semblables, ensemble
+			</Note>
+		</AnatStep>
 	);
+};
+
+/* ═══════════════════════════════ 3 · L'ORGANE : LE CŒUR ═══════════════════════════════ */
+
+type HPart = 'coeur' | 'peri' | 'myo' | 'endo' | 'nerf';
+const H_P: Record<HPart, [number, number]> = {coeur: [90, 112], peri: [90, 186], myo: [90, 206], endo: [90, 228], nerf: [104, 104]};
+const beatOf = (f: number) => Math.max(0, Math.sin(f / 4.5)) ** 3;
+/** Cœur de face : 2 lobes + pointe, aorte et artère pulmonaire ; il bat. */
+const inHeart = (x: number, y: number, k: number) => {
+	const dx = (x - 90) / k;
+	const dy = (y - 116) / k;
+	const lobe = (dx + 11) ** 2 + (dy + 6) ** 2 <= 16 ** 2 || (dx - 11) ** 2 + (dy + 6) ** 2 <= 16 ** 2;
+	const tip = dy >= -6 && dy <= 34 && Math.abs(dx) <= 27 * (1 - (dy + 6) / 40);
+	return lobe || tip;
+};
+const drawHeart = (g: Px, f: number, lit: HPart[] | null) => {
+	const on = (k: HPart) => !lit || lit.includes(k);
+	const c = (k: HPart, col: string) => (on(k) ? col : dimHex(col));
+	const k = 1 + 0.06 * beatOf(f);
+	// gros vaisseaux
+	g.rect(84, 72, 8, 22, c('coeur', RED));
+	g.rect(84, 70, 22, 6, c('coeur', RED));
+	g.rect(70, 74, 7, 18, c('coeur', BLUE));
+	for (let y = 70; y < 160; y++)
+		for (let x = 50; x < 130; x++) {
+			if (!inHeart(x, y, k)) continue;
+			const edge = !inHeart(x + 1, y, k) || !inHeart(x - 1, y, k) || !inHeart(x, y + 1, k) || !inHeart(x, y - 1, k);
+			const shade = x < 84 && y < 112 ? '#D9636D' : '#B5444B';
+			g.set(x, y, c('coeur', edge ? '#6E1F28' : shade));
+		}
+	// coronaires
+	g.line(92, 100, 96, 140, c('coeur', '#E8505E'));
+	// nerfs à la surface (jaunes) : l'influx les parcourt
+	const nerves: [number, number, number, number][] = [
+		[100, 92, 108, 128],
+		[78, 96, 74, 126],
+	];
+	for (const [x0, y0, x1, y1] of nerves) {
+		g.line(x0, y0, x1, y1, c('nerf', '#F2D04B'));
+		g.line(x0 + 1, y0, x1 + 1, y1, c('nerf', '#F2D04B'));
+		const p = (f / 20) % 1;
+		g.rect(x0 + (x1 - x0) * p, y0 + (y1 - y0) * p, 2, 2, c('nerf', PX.pink));
+	}
+	// loupe sur la paroi + paroi en coupe
+	g.ring(108, 140, 7, c('coeur', PX.text));
+	g.line(102, 146, 20, 178, c('coeur', PX.line), true);
+	g.line(114, 146, 160, 178, c('coeur', PX.line), true);
+	g.rect(20, 180, 140, 12, c('peri', '#F5DE8A'));
+	for (let x = 22; x < 158; x += 6) g.set(x, 185 + ((x / 6) % 2), c('peri', '#C9A43A'));
+	g.rect(20, 192, 140, 30, c('myo', '#C9545F'));
+	for (let x = 22; x < 160; x += 3) g.rect(x, 193 + ((x / 3) % 2), 1, 28, c('myo', '#8E2A35'));
+	g.rect(20, 222, 140, 8, c('endo', '#F6C9CF'));
+	for (let x = 24; x < 158; x += 10) g.rect(x, 224, 6, 2, c('endo', '#B79BD8'));
+	g.rect(20, 230, 140, 16, c('endo', '#8E1D2A'));
+	for (let i = 0; i < 6; i++) {
+		const x = 20 + ((i * 29 + f * 2) % 136);
+		g.rect(x, 234 + (i % 3) * 3, 5, 3, c('endo', '#E0525E'));
+	}
+	g.box(20, 180, 140, 66, c('coeur', PX.line));
 };
 
 export const Organe: React.FC = () => {
-	const frame = useCurrentFrame();
-	const TROIS = at('organe', 'trois');
-	const PERI = at('organe', 'péricarde');
-	const MYO = at('organe', 'myocarde');
-	const ENDO = at('organe', "l'endocarde");
-	const NERFS = at('organe', 'nerfs');
-	const anns: Ann[] = [
-		{at: PERI, text: 'péricarde', sub: 'tissu conjonctif', ax: 600, ay: 725, tx: 670, ty: 735},
-		{at: MYO, text: 'myocarde', sub: 'tissu musculaire', ax: 600, ay: 870, tx: 670, ty: 880},
-		{at: ENDO, text: 'endocarde', sub: 'tissu épithélial', ax: 600, ay: 1005, tx: 670, ty: 1010},
-		{at: NERFS, text: 'nerfs', sub: 'tissu nerveux', ax: 395, ay: 345, tx: 650, ty: 260},
+	const PLUS = at('organe', 'plusieurs');
+	const labels: AnatLab<HPart>[] = [
+		{t: at('organe', 'pericarde'), text: 'PÉRICARDE\nCONJONCTIF', parts: ['peri'], s: 1.8},
+		{t: at('organe', 'myocarde'), text: 'MYOCARDE\nMUSCULAIRE', parts: ['myo'], s: 1.8},
+		{t: at('organe', "l'endocarde"), text: 'ENDOCARDE\nÉPITHÉLIAL', parts: ['endo'], s: 1.8},
+		{t: at('organe', 'nerfs'), text: 'NERFS\nNERVEUX', parts: ['nerf'], s: 2.2},
 	];
 	return (
-		<LevelScene
-			series={S}
-			n={3}
-			numAt={TROIS}
-			title={"3 · *L'organe*"}
-			cardAt={at('organe', 'plusieurs') - 6}
-			caption="LE CŒUR · SA PAROI EN COUPE"
-			draw={(f) => (
-				<>
-					<Defs />
-					<g transform="translate(330 400) scale(0.82)">
-						<HeartFront beat={beatOf(f)} nerves={interpolate(frame, [NERFS - 6, NERFS + 4], [0, 1], clamp)} />
-					</g>
-					<g opacity={interpolate(f, [PERI - 14, PERI - 4], [0, 1], clamp)}>
-						<circle cx={430} cy={470} r={42} fill="none" stroke={N} strokeWidth={5} />
-						<path d="M400 500 L60 690 M460 500 L640 690" stroke={N} strokeWidth={3} strokeDasharray="10 8" />
-						<WallSection f={f} />
-					</g>
-				</>
-			)}
-			anns={anns}
-			sfx={[{name: 'heartbeat', at: at('organe', 'cœur,'), volume: 0.22}]}
-		/>
+		<AnatStep n={3} total={TOTAL} tag="3 ORGANE" anchors={H_P} draw={drawHeart} group={null} wide={{s: 1, x: 90, y: 170}} labels={labels}>
+			<Note at={PLUS - 4} y={NOTE_Y} size={46}>
+				plusieurs tissus réunis : le cœur
+			</Note>
+		</AnatStep>
 	);
 };
 
+/* ═══════════════════════════════ 4 · 5 : LA SILHOUETTE ═══════════════════════════════ */
+
+type BPart = 'coeur' | 'art' | 'vein' | 'cerveau' | 'poumons' | 'digestif' | 'urinaire' | 'corps';
+const B_P: Record<BPart, [number, number]> = {coeur: [94, 128], art: [64, 180], vein: [114, 250], cerveau: [90, 66], poumons: [74, 126], digestif: [96, 170], urinaire: [104, 194], corps: [90, 160]};
+
+/** Capsule : distance d'un point à un segment ≤ r. */
+const capsule = (x: number, y: number, ax: number, ay: number, bx: number, by: number, r: number) => {
+	const vx = bx - ax;
+	const vy = by - ay;
+	const t = Math.max(0, Math.min(1, ((x - ax) * vx + (y - ay) * vy) / (vx * vx + vy * vy)));
+	return (x - ax - vx * t) ** 2 + (y - ay - vy * t) ** 2 <= r * r;
+};
+const inBody = (x: number, y: number) =>
+	(x - 90) ** 2 + (y - 66) ** 2 <= 17 ** 2 ||
+	capsule(x, y, 90, 80, 90, 92, 7) ||
+	capsule(x, y, 76, 104, 104, 104, 16) ||
+	capsule(x, y, 80, 110, 80, 186, 14) ||
+	capsule(x, y, 100, 110, 100, 186, 14) ||
+	capsule(x, y, 62, 100, 50, 186, 7) ||
+	capsule(x, y, 118, 100, 130, 186, 7) ||
+	capsule(x, y, 80, 186, 76, 296, 10) ||
+	capsule(x, y, 100, 186, 104, 296, 10);
+
+const ARTS: [number, number][][] = [
+	[
+		[94, 126],
+		[92, 100],
+		[90, 76],
+	],
+	[
+		[92, 102],
+		[66, 104],
+		[56, 150],
+		[50, 182],
+	],
+	[
+		[94, 102],
+		[114, 104],
+		[124, 150],
+		[130, 182],
+	],
+	[
+		[94, 130],
+		[92, 186],
+		[80, 196],
+		[78, 290],
+	],
+	[
+		[92, 186],
+		[100, 196],
+		[102, 290],
+	],
+];
+const VEINS: [number, number][][] = ARTS.map((p) => p.map(([x, y]) => [x + (x < 90 ? 4 : x > 90 ? -4 : 4), y]));
+/** Un trajet de vaisseau, avec des globules qui avancent (sens = `dir`). */
+const vessel = (g: Px, pts: [number, number][], col: string, f: number, dir: 1 | -1) => {
+	for (let i = 0; i < pts.length - 1; i++) {
+		g.line(pts[i][0], pts[i][1], pts[i + 1][0], pts[i + 1][1], col);
+		g.line(pts[i][0] + 1, pts[i][1], pts[i + 1][0] + 1, pts[i + 1][1], col);
+	}
+	const segs = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1]));
+	const len = segs.reduce((a, b) => a + b, 0);
+	for (let k = 0; k < len; k += 14) {
+		let d = (((k + (dir * f * 1.6)) % len) + len) % len;
+		for (let i = 0; i < segs.length; i++) {
+			if (d <= segs[i]) {
+				const t = d / segs[i];
+				g.rect(pts[i][0] + (pts[i + 1][0] - pts[i][0]) * t, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * t, 2, 2, PX.text);
+				break;
+			}
+			d -= segs[i];
+		}
+	}
+};
+
+const drawBody = (mode: 'cardio' | 'organs') => (g: Px, f: number, lit: BPart[] | null) => {
+	const on = (k: BPart) => !lit || lit.includes(k);
+	const c = (k: BPart, col: string) => (on(k) ? col : dimHex(col));
+	// silhouette (peau) avec contour
+	for (let y = 46; y < 300; y++)
+		for (let x = 30; x < 150; x++) {
+			if (!inBody(x, y)) continue;
+			const edge = !inBody(x + 1, y) || !inBody(x - 1, y) || !inBody(x, y + 1) || !inBody(x, y - 1);
+			g.set(x, y, c('corps', edge ? SKIN_D : SKIN));
+		}
+	const b = beatOf(f);
+	const heart = (col: string) => {
+		const r = 7 + Math.round(b);
+		g.disk(91, 126, r, col);
+		g.disk(97, 126, r, col);
+		for (let i = 0; i < 9; i++) g.rect(86 + i * 0.5, 128 + i, 16 - i, 1, col);
+	};
+	if (mode === 'cardio') {
+		for (const p of VEINS) vessel(g, p, c('vein', BLUE), f, -1);
+		for (const p of ARTS) vessel(g, p, c('art', RED), f, 1);
+		heart(c('coeur', '#B5444B'));
+		return;
+	}
+	// organisme : cerveau + moelle (nerveux), poumons qui respirent, cœur, estomac + intestins, reins + vessie
+	g.disk(90, 64, 13, c('cerveau', '#F2A7B5'));
+	for (let i = 0; i < 4; i++) g.line(80, 58 + i * 4, 100, 58 + i * 4 + Math.round(Math.sin(i + f / 8)), c('cerveau', '#C26A7C'));
+	g.rect(89, 78, 3, 110, c('cerveau', '#F2D04B'));
+	const br = Math.round(Math.max(0, Math.sin(f / 10)) * 2);
+	g.disk(78, 126, 12 + br, c('poumons', '#F4A3A3'));
+	g.disk(104, 126, 12 + br, c('poumons', '#F4A3A3'));
+	g.rect(89, 98, 4, 18, c('poumons', '#F4C4C4'));
+	heart(c('coeur', '#B5444B'));
+	g.disk(100, 160, 8, c('digestif', '#F7B27A'));
+	for (let j = 0; j < 3; j++)
+		for (let i = 0; i < 26; i++) g.rect(78 + i, 172 + j * 6 + Math.round(Math.sin(i / 3 + j + f / 6) * 2), 1, 3, c('digestif', '#E79A63'));
+	g.disk(72, 176, 5, c('urinaire', '#B5544D'));
+	g.disk(110, 176, 5, c('urinaire', '#B5544D'));
+	g.line(72, 180, 88, 198, c('urinaire', '#F2D04B'));
+	g.line(110, 180, 94, 198, c('urinaire', '#F2D04B'));
+	g.disk(91, 200, 5, c('urinaire', '#F2D04B'));
+};
+
 export const Appareil: React.FC = () => {
-	const frame = useCurrentFrame();
-	const QUATRE = at('appareil', 'quatre');
-	const COEUR = at('appareil', 'cœur,');
-	const ART = at('appareil', 'artères');
-	const VEI = at('appareil', 'veines');
-	const CARDIO = at('appareil', 'cardiovasculaire.');
-	const anns: Ann[] = [
-		{at: COEUR, text: 'cœur', sub: 'la pompe', ax: 500, ay: 385, tx: 690, ty: 250},
-		{at: ART, text: 'artères', sub: 'le sang part', ax: 636, ay: 520, tx: 700, ty: 560},
-		{at: VEI, text: 'veines', sub: 'le sang revient', ax: 410, ay: 880, tx: 250, ty: 820, end: true},
+	const SYST = at('appareil', 'systeme');
+	const CARDIO = at('appareil', 'cardiovasculaire');
+	const labels: AnatLab<BPart>[] = [
+		{t: at('appareil', 'cœur'), text: 'CŒUR\nLA POMPE', parts: ['coeur'], s: 2.4},
+		{t: at('appareil', 'arteres'), text: 'ARTÈRES\nLE SANG PART', parts: ['art'], s: 1.8},
+		{t: at('appareil', 'veines'), text: 'VEINES\nIL REVIENT', parts: ['vein'], s: 1.8},
+		{t: CARDIO, text: 'CARDIOVASCULAIRE', parts: ['coeur', 'art', 'vein'], at: 'corps', s: 1},
 	];
 	return (
-		<LevelScene
-			series={S}
-			n={4}
-			numAt={QUATRE}
-			title={"4 · *L'appareil*"}
-			pink
-			cardAt={at('appareil', 'système.') - 10}
-			caption="L'APPAREIL (OU SYSTÈME) CARDIOVASCULAIRE"
-			draw={(f) => (
-				<>
-					<Defs />
-					<g transform="translate(0 50)">
-						<Body dim={0.75}>
-							<Vessels f={f} art={interpolate(frame, [ART - 8, ART + 4], [0.15, 1], clamp)} vein={interpolate(frame, [VEI - 8, VEI + 4], [0.15, 1], clamp)} />
-							<g transform="translate(496 380) scale(0.17)">
-								<HeartFront beat={beatOf(f)} />
-							</g>
-						</Body>
-					</g>
-				</>
-			)}
-			anns={anns.map((a) => ({...a, ay: a.ay + 50}))}
-			extra={
-				<Pop at={CARDIO - 6} x={540} y={1470}>
-					<div style={{fontFamily: FONT.title, fontWeight: 900, fontSize: 38, color: LPI.paper, background: N, borderRadius: 999, padding: '14px 34px', whiteSpace: 'nowrap'}}>
-						cœur + vaisseaux = <span style={{color: LPI.pink}}>cardiovasculaire</span>
-					</div>
-				</Pop>
-			}
-			sfx={[{name: 'heartbeat', at: COEUR, volume: 0.22}]}
-		/>
+		<AnatStep n={4} total={TOTAL} tag="4 APPAREIL" anchors={B_P} draw={drawBody('cardio')} group={null} wide={{s: 1, x: 90, y: 170}} labels={labels}>
+			<Note at={SYST - 4} y={NOTE_Y} size={46}>
+				appareil = système
+			</Note>
+		</AnatStep>
 	);
 };
 
 export const Organisme: React.FC = () => {
-	const frame = useCurrentFrame();
-	const CINQ = at('organisme', 'cinq');
 	const TOUS = at('organisme', 'tous');
-	const NERV = at('organisme', 'nerveux,');
-	const RESP = at('organisme', 'respiratoire,');
-	const DIG = at('organisme', 'digestif,');
-	const URI = at('organisme', 'urinaire…');
-	const TOI = at('organisme', 'toi !');
-	const o = [NERV, RESP, TOUS, DIG, URI].map((t) => interpolate(frame, [t - 8, t + 4], [0.12, 1], clamp));
-	const Y = 40;
-	const anns: Ann[] = [
-		{at: TOUS + 4, text: 'cardiovasculaire', sub: 'cœur, vaisseaux', ax: 505, ay: 410 + Y, tx: 600, ty: 1010, size: 32},
-		{at: NERV, text: 'nerveux', sub: 'cerveau, nerfs', ax: 430, ay: 115 + Y, tx: 300, ty: 140, end: true, size: 32},
-		{at: RESP, text: 'respiratoire', sub: 'poumons', ax: 560, ay: 380 + Y, tx: 690, ty: 300, size: 32},
-		{at: DIG, text: 'digestif', sub: 'estomac, intestins', ax: 420, ay: 580 + Y, tx: 290, ty: 560, end: true, size: 32},
-		{at: URI, text: 'urinaire', sub: 'reins, vessie', ax: 585, ay: 592 + Y, tx: 690, ty: 640, size: 32},
+	const TOI = at('organisme', 'toi');
+	const labels: AnatLab<BPart>[] = [
+		{t: at('organisme', 'nerveux'), text: 'NERVEUX', parts: ['cerveau'], s: 2.2},
+		{t: at('organisme', 'respiratoire'), text: 'RESPIRATOIRE', parts: ['poumons'], s: 2.2},
+		{t: at('organisme', 'digestif'), text: 'DIGESTIF', parts: ['digestif'], s: 2.2},
+		{t: at('organisme', 'urinaire'), text: 'URINAIRE', parts: ['urinaire'], s: 2.2},
+		{t: TOI - 4, text: 'C’EST TOI !', parts: ['corps', 'cerveau', 'poumons', 'coeur', 'digestif', 'urinaire'], at: 'cerveau', s: 1},
 	];
 	return (
-		<LevelScene
-			series={S}
-			n={5}
-			numAt={CINQ}
-			title={"5 · *L'organisme*"}
-			cardAt={TOUS - 8}
-			caption="L'ORGANISME · TOUS LES APPAREILS"
-			draw={(f) => (
-				<>
-					<Defs />
-					<g transform={`translate(0 ${Y})`}>
-						<Body>
-							<Organs f={f} o={o} />
-						</Body>
-					</g>
-				</>
-			)}
-			anns={anns}
-			extra={
-				<Pop at={TOI - 4} x={300} y={1420}>
-					<div style={{fontFamily: FONT.title, fontWeight: 900, fontSize: 48, color: N, background: LPI.pink, border: `6px solid ${N}`, borderRadius: 999, padding: '14px 36px', transform: 'rotate(-6deg)', whiteSpace: 'nowrap'}}>c'est toi !</div>
-				</Pop>
-			}
-			sfx={[{name: 'ding', at: TOI, volume: 0.2}]}
-		/>
+		<AnatStep n={5} total={TOTAL} tag="5 ORGANISME" anchors={B_P} draw={drawBody('organs')} group={null} wide={{s: 1, x: 90, y: 170}} labels={labels}>
+			<Note at={TOUS - 4} y={NOTE_Y} size={46}>
+				tous les appareils réunis
+			</Note>
+		</AnatStep>
 	);
 };
 
+/* ═══════════════════════════════ FIN ═══════════════════════════════ */
+
 export const Fin: React.FC = () => {
-	const ts = [at('fin', 'cellule,'), at('fin', 'tissu,'), at('fin', 'organe,'), at('fin', 'appareil,'), at('fin', 'organisme :')];
-	const COMPLET = at('fin', 'complet !');
+	const ts = ['cellule', 'tissu', 'organe', 'appareil', 'organisme'].map((w) => at('fin', w));
+	const COMPLET = at('fin', 'complet');
 	const PROCH = at('fin', 'prochaine');
-	const subs = ['membrane · cytoplasme · noyau', '4 tissus', 'plusieurs tissus : le cœur', 'des organes : cardiovasculaire', 'tous les appareils : toi'];
 	return (
 		<AbsoluteFill>
-			<ShortBg tone={PINK_BG} />
-			<SeriesPill cap={SERIES.cap} label={SERIES.label} />
-			<Counter steps={[[0, TOTAL]]} total={TOTAL} done />
-			<Camera punches={[...ts.map((t) => t + 1), COMPLET + 1]} strength={0.02}>
-				<Big from={-2} text={'Le *schéma* complet'} size={84} y={310} />
-				{LEVELS.map((l, i) => (
-					<Pop key={l} at={ts[i] - 4} x={540} y={520 + i * 195}>
-						<div style={{width: 940, height: 180, borderRadius: 34, background: '#FFFFFF', boxShadow: SHADOW, border: `5px solid ${N}`, display: 'flex', alignItems: 'center', gap: 22, padding: '0 26px', boxSizing: 'border-box', position: 'relative'}}>
-							<div style={{width: 56, height: 56, borderRadius: 28, background: i % 2 ? LPI.pink : LPI.sky, border: `4px solid ${N}`, fontFamily: FONT.title, fontWeight: 900, fontSize: 32, color: N, display: 'flex', alignItems: 'center', justifyContent: 'center', flex: 'none'}}>{i + 1}</div>
-							<Thumb k={i} size={150} />
-							<div style={{display: 'flex', flexDirection: 'column', gap: 4, minWidth: 0}}>
-								<div style={{fontFamily: FONT.title, fontWeight: 900, fontSize: 48, color: N}}>{l}</div>
-								<div style={{fontFamily: FONT.body, fontWeight: 800, fontSize: 28, color: LPI.blue}}>{subs[i]}</div>
-							</div>
-							<Live
-								render={(f) => (
-									<div style={{position: 'absolute', right: 26, width: 64, height: 64, borderRadius: 32, background: LPI.blue, color: LPI.paper, fontSize: 40, fontWeight: 900, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${interpolate(f, [COMPLET - 4 + i * 2, COMPLET + 4 + i * 2], [0, 1], clamp)})`}}>✓</div>
-								)}
-							/>
-						</div>
-					</Pop>
-				))}
-				<Confetti at={COMPLET} />
-				<Pop at={PROCH - 2} x={540} y={1500}>
-					<div style={{fontFamily: FONT.title, fontWeight: 900, fontSize: 40, color: LPI.paper, background: N, borderRadius: 40, padding: '22px 40px', whiteSpace: 'nowrap'}}>
-						prochaine vidéo : <span style={{color: LPI.pink}}>la cellule</span>
-					</div>
-				</Pop>
-			</Camera>
-			{ts.map((t, i) => (
-				<Sfx key={i} name="pop" at={t} volume={0.18} />
-			))}
-			<Sfx name="ding" at={COMPLET} volume={0.22} />
-			<Sfx name="whoosh" at={PROCH - 2} volume={0.15} />
+			<PixelFull
+				draw={(g, f) => swarm(g, f, 30)}
+				hud={(g, f) => {
+					pxTag(g, 'COMPLET');
+					pxCounter(g, 5, TOTAL);
+					const named = ts.filter((t) => f >= t - 3).length;
+					g.rect(0, 100, 180, 160, PX.bg);
+					funnel(g, f, 5, named, 104);
+					if (f >= COMPLET && f < PROCH - 2) banner(g, 'BRAVO !', 262);
+				}}
+			/>
+			<PixelNext t0={PROCH}>La cellule</PixelNext>
 		</AbsoluteFill>
 	);
 };
+

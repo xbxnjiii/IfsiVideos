@@ -814,6 +814,15 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   vessie), fin = le schéma complet en 5 vignettes cochées. Couleurs de manuel (exception validée pour l'anatomie). Briques
   locales `Ann` / `Labels` / `SchemaCard` / `LevelScene` (réutilisables pour les prochaines vidéos d'anatomie annotées),
   `CellArt`, `TissuePanel`, `HeartFront`, `WallSection`, `Body` (silhouette par l'astuce du contour), `Vessels`, `Organs`, `Thumb`.
+  **v2 au format pixel plein cadre** (29 novembre 2026, demandée : « refais avec ce format là la 102 », même mécanique
+  que la n° 104 v3) : accroche = cellules qui se multiplient + « 37 000 MILLIARDS DE CELLULES » qui roule + bulle
+  « 5 NIVEAUX / TU LES CONNAIS ? », puis l'entonnoir des 5 niveaux en « ? » (`funnel`) ; cellule (`drawCell` de
+  `pixelcell.tsx`), 4 tissus vivants en vignettes (`drawTissues` : cils, fibres, contraction, influx), cœur qui bat + paroi
+  en coupe (`drawHeart`), silhouette (`drawBody('cardio')` : artères / veines où avancent les globules, puis
+  `drawBody('organs')` : cerveau + moelle, poumons qui respirent, cœur, digestif, reins + vessie, « C'EST TOI ! ») ; fin =
+  l'entonnoir rempli au mot, boucle. Voix gratuite inchangée. **Kit anatomie pixel** : `src/brand/pixelanat.tsx`
+  (`AnatStep` : au mot, caméra sur la structure, masque, une légende `bigLabel` à la fois ; `camAt`, `toScreen`, `mixHex`,
+  `dimHex`) et `src/brand/pixelcell.tsx` (`drawCell`, `CELL_P`, `CELL_C`).
   **Kit des schémas annotés : `src/brand/schema.tsx`** (sorti de la n° 102) : `Ann` (légende : `ax/ay` structure, `tx/ty`
   texte, `end` texte aligné à droite, `size` ; le trait part du côté du texte tourné vers la structure), `Labels`,
   `SchemaCard` (carte 960 × 1120), `LevelScene` (`series` {cap, label, total}, compteur n / N, titre, carte), `Defs`,
