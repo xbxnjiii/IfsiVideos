@@ -918,6 +918,25 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   « Veineux : on comprime. » partait en anglais → « Pour l'ulcère veineux, on comprime. ». `at()` : un sigle prononcé
   lettre par lettre garde son mot affiché (« l'IPS » → `at('ips', "l'ips")`). Ne pas supprimer
   `/tmp/remotion-webpack-bundle-*` pendant qu'un `npm run qa` tourne (les images en cours échouent).
+  **109 et 110 refaites en v2 « vrai zoom »** (29 novembre 2026, voix Laura gardée telle quelle). Retour : « c'est tout le
+  temps le même schéma sous la peau (scanner), il n'y a pas vraiment de zoom comme dans la vidéo de référence » ; 110 :
+  « des jambes de meilleure qualité ; les deux jambes côte à côte on ne comprend pas, même toi tu t'es trompé de côté ».
+  → **`src/brand/pixelcam.tsx`** : la scène est un MONDE (coordonnées libres, ≈ 1 mm) filmé par une caméra {x, y, s} ;
+  chaque pixel de la toile demande sa couleur au monde (`shadeInto`), donc plus on zoome, plus on voit de détails
+  (lobules de graisse, travées de l'os, globules un par un, sucre) au lieu de grossir des pixels. Outils : `camAt` (clés
+  au mot, zoom en log), `toScreen` (étiquettes accrochées au monde), `shadeReveal` (scanner dehors → dedans au même
+  endroit), `tone` (rampes tramées), `voronoi`, `noise`, `Poly` (contour lissé : dedans / distance au bord), `Path`
+  (vaisseau, nerf : distance + abscisse), `bloodAt` (globules qui circulent, sucre). **`pixelfoot.tsx`** : la vraie coupe
+  du pied le long du gros orteil (os, cartilage, tendons, muscles, graisse, peau épaisse, nerf en perles de myéline,
+  artère / veine, terminaisons nerveuses, caillou, semelle ; corne, bleu, plaie, microbes, plaque, influx qui s'éteignent)
+  + la chaussure de sport dehors. **`pixelleg.tsx`** : jambe de côté (côté intérieur) en vraies couleurs, ombrage
+  « coussin », malléole interne ; A veineuse (œdème, dermite ocre, varices, ulcère large) et B artérielle (maigre, pâle,
+  froide, ulcère de l'orteil, pied qui blanchit puis violit, jambe levée sur un coussin) **dans le même monde**, la caméra
+  passe de l'une à l'autre (une seule jambe à l'écran ; l'écran partagé seulement pour la question de l'accroche, titré) ;
+  rayons X : saphène et valvules (qui fuient / se ferment sous la bande), artère et plaque, bande en transparence,
+  brassard (IPS). Planche de réglage : composition `Planche-PixelCam` (props {world: 'in' | 'out' | 'legs', x, y, s, st}).
+  Bandeaux pixel à y 36 (à y 64 ils passaient sous la mascotte). **Pour les prochaines vidéos pixel : un vrai organe en
+  coupe par sujet (pas la même coupe de peau générique) et une caméra qui plonge au mot.**
 
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 

@@ -50,6 +50,7 @@ import {Douleur2, Douleur2Props} from './videos/douleur-2/Douleur2';
 import {TL as DOULEUR_2_TL} from './videos/douleur-2/timeline';
 import {PlancheEnfant} from './videos/planches/PlancheEnfant';
 import {PlanchePoumons} from './videos/planches/PlanchePoumons';
+import {PlanchePixelCam} from './videos/planches/PlanchePixelCam';
 import {QuizConstantes, QuizConstantesProps} from './videos/quiz-constantes/QuizConstantes';
 import {TL as QUIZ_CONSTANTES_TL} from './videos/quiz-constantes/timeline';
 import {Diabete1, Diabete1Props} from './videos/diabete-1/Diabete1';
@@ -1379,6 +1380,7 @@ export const RemotionRoot: React.FC = () => (
 		/>
 		{/* contrôle : planche anatomique des poumons (page 1 : anatomie, sain / BPCO, alvéoles ; page 2 : bronche, radio, loupe) */}
 		<Composition id="Planche-Poumons" component={PlanchePoumons} durationInFrames={60} fps={30} width={W} height={H} defaultProps={{page: 1}} />
+		<Composition id="Planche-PixelCam" component={PlanchePixelCam} durationInFrames={60} fps={30} width={W} height={H} defaultProps={{world: 'in', x: 140, y: 40, s: 0.6}} />
 		<Composition id="Planche-Enfant" component={PlancheEnfant} durationInFrames={60} fps={30} width={W} height={H} defaultProps={{page: 1}} />
 		{/* contrôle : illustrations et gags de la vidéo des 14 besoins */}
 		<Composition id="Besoins-Illustrations" component={IconsSheet} durationInFrames={60} fps={30} width={W} height={H} />
