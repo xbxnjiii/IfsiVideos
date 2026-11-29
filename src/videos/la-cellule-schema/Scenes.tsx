@@ -1,361 +1,473 @@
-// « La cellule : le schéma annoté » (n° 104, thème « l'anatomie », pendant schématique de la n° 103 ; directives Instagram).
-// Une cellule animale dessinée comme dans un manuel, annotée au mot (kit `src/brand/schema.tsx`) : accroche = le schéma
-// « muet » avec 12 numéros (comme à l'examen) ; 1 · l'enveloppe (membrane plasmique, cytoplasme, cytosquelette) ; 2 · le
-// noyau (double enveloppe, pores, chromatine = ADN, nucléole qui fabrique les ribosomes) ; 3 · la chaîne de fabrication
-// (ribosomes → protéines, réticulum endoplasmique rugueux, réticulum lisse → lipides, appareil de Golgi qui trie et
-// emballe dans des vésicules) ; 4 · énergie et ménage (mitochondries, lysosomes, centrosome) ; fin = le schéma complet.
-// Sources : Marieb & Hoehn, Anatomie et physiologie humaines (la cellule, organites) ; Alberts, Biologie moléculaire de la
-// cellule (réticulum, Golgi, lysosomes, centrosome).
+// « La cellule à annoter » (n° 104, v2 au format pixel plein cadre, demandée : « reprends la vidéo du schéma de la
+// cellule avec le nouveau format Pixel et les nouvelles briques pour faire des vidéos virales »). La cellule animale est
+// dessinée au pixel d'après le schéma de manuel fourni par le propriétaire (cytoplasme beige, noyau violet, réticulum
+// rugueux bleu piqué de ribosomes, Golgi rose, mitochondries orange, lysosomes roses, peroxysomes verts, centrosome,
+// microtubules, microfilaments, filaments intermédiaires, vésicule de sécrétion à la membrane) : redessinée, jamais copiée.
+// Accroche : le schéma « muet » numéroté de 1 à 15 (comme à l'examen) + « 15 STRUCTURES · TU LES CONNAIS ? » ; puis
+// 4 temps, chacun avec une poussée de caméra vers sa zone (le reste s'estompe) et des légendes à trait de rappel au mot :
+// 1 l'enveloppe (membrane plasmique, cytoplasme, cytosquelette : microtubules, microfilaments, filaments intermédiaires),
+// 2 le noyau (double enveloppe, pores, chromatine = ADN, nucléole), 3 la fabrication (ribosomes, réticulum rugueux,
+// réticulum lisse, appareil de Golgi, vésicules de sécrétion), 4 l'énergie et le ménage (mitochondries, lysosomes,
+// peroxysomes, centrosome) ; fin = le schéma complet numéroté, puis la dernière image rejoint la première (boucle).
+// Sources : Marieb & Hoehn, Anatomie et physiologie humaines (la cellule et ses organites) ; Alberts, Biologie
+// moléculaire de la cellule (réticulum, Golgi, lysosomes, peroxysomes, cytosquelette, centrosome).
 import React from 'react';
-import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
-import {Big, Note} from '../../brand/bold';
-import {Camera, Confetti} from '../../brand/motion3';
-import {ANAT_C, Ann, Defs, LevelScene, SchemaCard} from '../../brand/schema';
-import {Counter, PINK_BG, Pop, SeriesPill, ShortBg} from '../../brand/short';
-import {Sfx} from '../../brand/Sfx';
-import {alpha, FONT, LPI} from '../../brand/theme';
-import {clamp} from '../../brand/ui';
+import {AbsoluteFill, Freeze, useCurrentFrame} from 'remotion';
+import {Note} from '../../brand/bold';
+import {PixelFull, Px, PX, pxBubble, pxCounter, pxTag} from '../../brand/pixel';
+import {banner, label, NOTE_Y, PixelNext, ramp} from '../../brand/pixelshow';
+import {LPI} from '../../brand/theme';
 import {at} from './timeline';
 
-const N = LPI.navy;
-const C = ANAT_C;
-const S = {cap: LPI.pink, label: "L'ANATOMIE · LA CELLULE ANNOTÉE", total: 4};
+const TOTAL = 4;
 
-type Part = 'membrane' | 'cyto' | 'cytosk' | 'noyau' | 'pore' | 'chromatine' | 'nucleole' | 'ribo' | 'rer' | 'rel' | 'golgi' | 'vesicule' | 'mito' | 'lyso' | 'centro';
+/* ═══════════════════════════════ LA CELLULE AU PIXEL ═══════════════════════════════ */
 
-/** Repères des structures (anchor des légendes), dans le repère de la carte 960 × 1120. */
-const P: Record<Part, [number, number]> = {
-	membrane: [196, 500],
-	cyto: [330, 830],
-	cytosk: [700, 440],
-	noyau: [310, 500],
-	pore: [490, 416],
-	chromatine: [462, 572],
-	nucleole: [400, 500],
-	ribo: [240, 612],
-	rer: [600, 610],
-	rel: [360, 752],
-	golgi: [622, 722],
-	vesicule: [706, 640],
-	mito: [620, 352],
-	lyso: [560, 806],
-	centro: [300, 356],
+type Part = 'membrane' | 'cyto' | 'mt' | 'mf' | 'fi' | 'noyau' | 'pore' | 'chromatine' | 'nucleole' | 'ribo' | 'rer' | 'rel' | 'golgi' | 'vsec' | 'mito' | 'lyso' | 'perox' | 'centro';
+
+/** Couleurs de manuel (vraies couleurs du schéma de référence). */
+const C = {
+	cyto: '#F6E3B4',
+	cytoDark: '#EDD39A',
+	memb: '#D9A85B',
+	membDark: '#9C6A2E',
+	nuc: '#8E6BB8',
+	nucLight: '#A98AD0',
+	nucDark: '#4B2F7A',
+	rer: '#6C6FD0',
+	rerDark: '#2D2A6A',
+	rel: '#5C8FD6',
+	golgi: '#F29BB5',
+	golgiDark: '#B8486E',
+	mito: '#F39C3D',
+	mitoDark: '#A4561A',
+	lyso: '#EE7FA6',
+	lysoDark: '#8E2F57',
+	perox: '#7FB77E',
+	peroxDark: '#3F7A44',
+	centro: '#9A7A4E',
+	mt: '#8F96A3',
+	mf: '#6E8B6E',
+	fi: '#9A84B6',
+	ribo: '#3B2A55',
+	vesicle: '#F7C6D3',
 };
 
-/** La cellule animale (centre 480, 560) ; `focus` : structures nettes, les autres s'estompent ; `pulse` : celle qui pulse. */
-const BigCell: React.FC<{f: number; focus?: Part[] | null; scale?: number}> = ({f, focus = null, scale = 1}) => {
-	const o = (k: Part) => (!focus || focus.includes(k) ? 1 : 0.28);
-	const cx = 480;
-	const cy = 560;
-	const w = 1 + 0.01 * Math.sin(f / 12);
+const hex = (n: number) => Math.round(n).toString(16).padStart(2, '0');
+/** Mélange de deux couleurs (k = 0 → a, 1 → b). */
+const mix = (a: string, b: string, k: number) => {
+	const p = (s: string, i: number) => parseInt(s.slice(1 + i * 2, 3 + i * 2), 16);
+	return `#${[0, 1, 2].map((i) => hex(p(a, i) + (p(b, i) - p(a, i)) * k)).join('')}`;
+};
+
+const CX = 90;
+const CY = 172;
+const RX = 80;
+const RY = 68;
+const NX = 66;
+const NY = 178;
+const NR = 26;
+
+/** Repères des structures (point d'ancrage des légendes et des numéros), en pixels logiques. */
+const P: Record<Part, [number, number]> = {
+	membrane: [21, 138],
+	cyto: [44, 214],
+	mt: [140, 142],
+	mf: [161, 196],
+	fi: [44, 124],
+	noyau: [88, 192],
+	pore: [NX, NY - NR],
+	chromatine: [74, 186],
+	nucleole: [61, 175],
+	ribo: [118, 138],
+	rer: [32, 160],
+	rel: [110, 202],
+	golgi: [58, 214],
+	vsec: [126, 228],
+	mito: [112, 122],
+	lyso: [154, 184],
+	perox: [90, 230],
+	centro: [128, 168],
+};
+
+const inCell = (x: number, y: number, k = 1) => ((x - CX) / (RX * k)) ** 2 + ((y - CY) / (RY * k)) ** 2 <= 1;
+
+/** Ribosomes libres : points sombres semés dans le cytoplasme (positions fixes). */
+const FREE_RIBO: [number, number][] = [];
+for (let i = 0; i < 90; i++) {
+	const x = 18 + ((i * 53) % 146);
+	const y = 110 + ((i * 37) % 128);
+	const dn = Math.hypot(x - NX, y - NY);
+	if (inCell(x, y, 0.9) && dn > NR + 18) FREE_RIBO.push([x, y]);
+}
+
+/**
+ * Dessine la cellule. `focus` : structures nettes (les autres s'estompent vers le cytoplasme) ; `f` anime les vésicules.
+ */
+const drawCell = (g: Px, f: number, focus: Part[] | null = null) => {
+	const dim = (k: Part) => !!focus && !focus.includes(k);
+	const col = (k: Part, c: string) => (dim(k) ? mix(c, C.cyto, 0.7) : c);
+	// fond autour de la cellule : bleu nuit de la marque (thème sombre = on est dans le corps)
+	// cytoplasme + membrane (double trait)
+	for (let y = CY - RY - 3; y <= CY + RY + 3; y++)
+		for (let x = CX - RX - 3; x <= CX + RX + 3; x++) {
+			const d = ((x - CX) / RX) ** 2 + ((y - CY) / RY) ** 2;
+			if (d <= 1) g.set(x, y, (x + y) % 7 === 0 ? C.cytoDark : C.cyto);
+		}
+	for (let a = 0; a < Math.PI * 2; a += 0.004) {
+		g.set(CX + Math.cos(a) * (RX + 1), CY + Math.sin(a) * (RY + 1), col('membrane', C.membDark));
+		g.set(CX + Math.cos(a) * RX, CY + Math.sin(a) * RY, col('membrane', C.memb));
+		g.set(CX + Math.cos(a) * (RX - 1), CY + Math.sin(a) * (RY - 1), col('membrane', C.memb));
+	}
+	if (focus?.includes('cyto'))
+		for (let y = CY - RY; y <= CY + RY; y++)
+			for (let x = CX - RX; x <= CX + RX; x++) if (inCell(x, y, 0.96) && (x * 3 + y * 5 + Math.floor(f / 4)) % 23 === 0) g.set(x, y, C.cytoDark);
+	// filaments intermédiaires (haut gauche, ondulés)
+	for (let i = 0; i <= 40; i++) {
+		const t = i / 40;
+		g.set(30 + 30 * t + Math.sin(t * 14) * 2, 142 - 26 * t, col('fi', C.fi));
+		g.set(26 + 26 * t + Math.sin(t * 12 + 1) * 2, 152 - 20 * t, col('fi', C.fi));
+	}
+	// microfilaments (le long de la membrane à droite)
+	for (let a = -0.7; a < 0.9; a += 0.02) g.set(CX + Math.cos(a) * (RX - 6), CY + Math.sin(a) * (RY - 6), col('mf', C.mf));
+	// microtubules : doubles traits gris qui partent du centrosome
+	for (const [ex, ey] of [
+		[146, 134],
+		[104, 140],
+		[158, 172],
+		[142, 206],
+	]) {
+		g.line(128, 168, ex, ey, col('mt', C.mt));
+		g.line(129, 169, ex + 1, ey + 1, col('mt', C.mt));
+	}
+	// réticulum endoplasmique rugueux : 3 bandes autour du noyau, piquées de ribosomes
+	for (const r of [32, 37, 42]) {
+		for (let a = 2.8; a < 6.6; a += 0.012) {
+			const x = NX + Math.cos(a) * r;
+			const y = NY + Math.sin(a) * r;
+			if (!inCell(x, y, 0.95)) continue;
+			g.set(x, y, col('rer', C.rer));
+			g.set(x, y + 1, col('rer', C.rer));
+			if (Math.round(a * 100) % 9 === 0) g.set(x + Math.cos(a) * 2, y + Math.sin(a) * 2, col('ribo', C.ribo));
+		}
+	}
+	// ribosomes libres
+	for (const [x, y] of FREE_RIBO) g.set(x, y, col('ribo', C.ribo));
+	g.rect(117, 137, 2, 2, col('ribo', C.ribo));
+	// réticulum lisse : tubes bleus sans ribosomes
+	for (let i = 0; i <= 26; i++) {
+		const x = 98 + i;
+		g.set(x, 200 + Math.sin(i / 2) * 2, col('rel', C.rel));
+		g.set(x, 201 + Math.sin(i / 2) * 2, col('rel', C.rel));
+		g.set(x, 206 + Math.sin(i / 2 + 1) * 2, col('rel', C.rel));
+	}
+	// appareil de Golgi : saccules roses empilés en arc
+	for (let k = 0; k < 4; k++)
+		for (let i = 0; i <= 22; i++) {
+			const x = 46 + i;
+			const y = 206 + k * 4 + Math.round(((i - 11) / 11) ** 2 * -3) + 3;
+			g.set(x, y, col('golgi', C.golgiDark));
+			g.set(x, y + 1, col('golgi', C.golgi));
+			g.set(x, y + 2, col('golgi', C.golgi));
+		}
+	// vésicules qui partent du Golgi vers la membrane (animées) + vésicule de sécrétion contre la membrane
+	for (let i = 0; i < 3; i++) {
+		const t = (f / 60 + i / 3) % 1;
+		g.disk(72 + 50 * t, 214 + 12 * t, 2, col('vsec', C.vesicle));
+	}
+	g.ring(126, 228, 4, col('vsec', C.golgiDark));
+	g.disk(126, 228, 3, col('vsec', C.vesicle));
+	// mitochondries (crêtes en zigzag)
+	const mito = (x: number, y: number, len: number, vert: boolean) => {
+		for (let i = -len; i <= len; i++)
+			for (let j = -4; j <= 4; j++) {
+				const e = (i / len) ** 2 + (j / 4) ** 2;
+				if (e > 1) continue;
+				const [px, py] = vert ? [x + j, y + i] : [x + i, y + j];
+				g.set(px, py, col('mito', e > 0.7 ? C.mitoDark : C.mito));
+			}
+		for (let i = -len + 2; i <= len - 2; i++) {
+			const z = (Math.abs(i) % 4) - 2;
+			const [px, py] = vert ? [x + z, y + i] : [x + i, y + z];
+			g.set(px, py, col('mito', C.mitoDark));
+		}
+	};
+	mito(112, 122, 10, false);
+	mito(152, 152, 9, true);
+	mito(84, 146, 7, false);
+	// lysosomes (roses, points sombres) et peroxysomes (verts)
+	for (const [x, y, r] of [
+		[154, 184, 5],
+		[146, 214, 4],
+	]) {
+		g.disk(x, y, r, col('lyso', C.lyso));
+		g.ring(x, y, r, col('lyso', C.lysoDark));
+		g.set(x - 1, y - 1, col('lyso', C.lysoDark));
+		g.set(x + 1, y + 1, col('lyso', C.lysoDark));
+	}
+	for (const [x, y, r] of [
+		[90, 230, 5],
+		[104, 226, 4],
+	]) {
+		g.disk(x, y, r, col('perox', C.perox));
+		g.ring(x, y, r, col('perox', C.peroxDark));
+	}
+	// centrosome : deux centrioles perpendiculaires, striés
+	g.rect(124, 166, 9, 4, col('centro', C.centro));
+	g.rect(130, 160, 4, 9, col('centro', C.centro));
+	for (let i = 0; i < 9; i += 2) g.set(124 + i, 167, col('centro', C.membDark));
+	// noyau : double enveloppe percée de pores, chromatine, nucléole
+	g.disk(NX, NY, NR, col('noyau', C.nuc));
+	g.disk(NX - 6, NY - 7, 10, col('noyau', C.nucLight));
+	g.ring(NX, NY, NR, col('noyau', C.nucDark));
+	g.ring(NX, NY, NR - 2, col('noyau', C.nucDark));
+	for (let a = 0; a < Math.PI * 2; a += Math.PI / 6) {
+		const pc = col('pore', C.cyto);
+		g.set(NX + Math.cos(a) * NR, NY + Math.sin(a) * NR, pc);
+		g.set(NX + Math.cos(a) * (NR - 1), NY + Math.sin(a) * (NR - 1), pc);
+		g.set(NX + Math.cos(a) * (NR - 2), NY + Math.sin(a) * (NR - 2), pc);
+	}
+	for (let i = 0; i < 60; i++) {
+		const a = i * 0.71;
+		const r = 6 + ((i * 13) % 15);
+		g.set(NX + Math.cos(a) * r, NY + Math.sin(a) * r, col('chromatine', C.nucDark));
+		g.set(NX + Math.cos(a + 0.12) * r, NY + Math.sin(a + 0.12) * r, col('chromatine', C.nucDark));
+	}
+	g.disk(61, 175, 7, col('nucleole', C.nucDark));
+	g.disk(59, 173, 2, col('nucleole', C.nuc));
+};
+
+/** Numéros de l'examen (schéma « muet ») : `n` premiers visibles. */
+const NUMBERED: Part[] = ['membrane', 'cyto', 'mt', 'noyau', 'chromatine', 'nucleole', 'ribo', 'rer', 'rel', 'golgi', 'vsec', 'mito', 'lyso', 'perox', 'centro'];
+const numbers = (g: Px, n: number, z: Zoom = Z1) => {
+	NUMBERED.slice(0, n).forEach((k, i) => {
+		const [x, y] = toScreen(P[k], z);
+		const t = String(i + 1);
+		const w = t.length * 8 + 4;
+		g.rect(x - w / 2, y - 6, w, 12, PX.panel);
+		g.box(x - w / 2, y - 6, w, 12, PX.pink);
+		g.textS(t, x - w / 2 + 2, y - 3, PX.text);
+	});
+};
+
+/* ═══════════════════════════════ CAMÉRA ═══════════════════════════════ */
+
+type Zoom = {s: number; x: number; y: number};
+const Z1: Zoom = {s: 1, x: 90, y: 170};
+/** Point de la cellule → point de l'écran (le calque HUD n'est pas zoomé). */
+const toScreen = ([x, y]: [number, number], z: Zoom): [number, number] => [Math.round(z.x + (x - z.x) * z.s), Math.round(z.y + (y - z.y) * z.s)];
+/** Poussée de caméra au début de la scène (12 images), qui reste jusqu'à la fin. */
+const push = (f: number, target: Zoom, from = 4): Zoom => {
+	const k = ramp(f, from, from + 14);
+	const e = k * k * (3 - 2 * k);
+	return {s: 1 + (target.s - 1) * e, x: target.x, y: target.y};
+};
+
+/* ═══════════════════════════════ SCÈNE TYPE ═══════════════════════════════ */
+
+type Lab = {t: number; text: string; tx: number; ty: number; part: Part; tone?: string};
+
+const Step: React.FC<{n: number; tag: string; zoom: Zoom; focus: Part[]; labels: Lab[]; children?: React.ReactNode}> = ({n, tag, zoom, focus, labels, children}) => {
+	const frame = useCurrentFrame();
+	const z = push(frame, zoom);
 	return (
-		<g transform={`translate(${cx} ${cy}) scale(${scale}) translate(${-cx} ${-cy})`}>
-			<ellipse cx={cx + 10} cy={cy + 24} rx={292} ry={312} fill={alpha(N, 0.1)} filter="url(#ocsSoft)" />
-			{/* membrane plasmique (bicouche) + cytoplasme */}
-			<g opacity={o('membrane')}>
-				<ellipse cx={cx} cy={cy} rx={290 * w} ry={310 / w} fill={LPI.pink} stroke={N} strokeWidth={5} />
-			</g>
-			<ellipse cx={cx} cy={cy} rx={276 * w} ry={296 / w} fill="url(#ocsCyto)" stroke={alpha(N, 0.55)} strokeWidth={3} opacity={Math.max(o('cyto'), 0.7)} />
-			{/* cytosquelette : réseau de fibres */}
-			<g opacity={o('cytosk') * 0.9}>
-				{[
-					'M230 420 Q400 380 560 300',
-					'M640 290 Q700 430 740 600',
-					'M260 700 Q420 820 650 820',
-					'M560 300 Q640 380 740 450',
-					'M220 560 Q240 700 330 860',
-				].map((d) => (
-					<path key={d} d={d} fill="none" stroke={alpha(LPI.blue, 0.75)} strokeWidth={3} strokeDasharray="14 6" />
-				))}
-			</g>
-			{/* réticulum endoplasmique rugueux : feuillets autour du noyau, avec ribosomes */}
-			<g opacity={o('rer')}>
-				{[0, 1, 2].map((k) => {
-					const r = 150 + k * 26;
-					const a0 = -0.2;
-					const a1 = 1.45;
-					const pts = Array.from({length: 14}, (_, i) => {
-						const a = a0 + ((a1 - a0) * i) / 13;
-						return [430 + Math.cos(a) * r, 520 + Math.sin(a) * r];
-					});
-					return (
-						<g key={k}>
-							<path d={pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x} ${y}`).join(' ')} fill="none" stroke={LPI.blue} strokeWidth={11} strokeLinecap="round" strokeLinejoin="round" />
-							<path d={pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x} ${y}`).join(' ')} fill="none" stroke={LPI.sky} strokeWidth={4} strokeLinecap="round" />
-							{pts.map(([x, y], i) => (i % 2 ? <circle key={i} cx={x + 8} cy={y - 2} r={4.5} fill={N} /> : null))}
-						</g>
-					);
-				})}
-			</g>
-			{/* réticulum lisse : tubes sans ribosomes */}
-			<g opacity={o('rel')}>
-				{[0, 1].map((k) => (
-					<path key={k} d={`M${290 + k * 10} ${730 + k * 26} q30 -24 60 0 t60 0 t50 -6`} fill="none" stroke={LPI.blue} strokeWidth={11} strokeLinecap="round" />
-				))}
-				{[0, 1].map((k) => (
-					<path key={`i${k}`} d={`M${290 + k * 10} ${730 + k * 26} q30 -24 60 0 t60 0 t50 -6`} fill="none" stroke={LPI.sky} strokeWidth={4} strokeLinecap="round" />
-				))}
-			</g>
-			{/* appareil de Golgi + vésicules */}
-			<g opacity={o('golgi')}>
-				{[0, 1, 2, 3, 4].map((k) => (
-					<path key={k} d={`M${570 + k * 4} ${690 + k * 14} Q${625} ${666 + k * 14} ${680 - k * 2} ${700 + k * 14}`} fill="none" stroke={LPI.pink} strokeWidth={10} strokeLinecap="round" />
-				))}
-				{[0, 1, 2, 3, 4].map((k) => (
-					<path key={`o${k}`} d={`M${570 + k * 4} ${690 + k * 14} Q${625} ${666 + k * 14} ${680 - k * 2} ${700 + k * 14}`} fill="none" stroke={N} strokeWidth={2} strokeLinecap="round" opacity={0.6} />
-				))}
-			</g>
-			<g opacity={o('vesicule')}>
-				{[0, 1, 2].map((i) => {
-					const t = ((f / 50 + i / 3) % 1);
-					const x = 690 + 60 * t;
-					const y = 650 - 60 * t + i * 20;
-					return <circle key={i} cx={x} cy={y} r={13} fill={alpha(LPI.pink, 0.85)} stroke={N} strokeWidth={3} />;
-				})}
-				<circle cx={706} cy={640} r={14} fill={alpha(LPI.pink, 0.85)} stroke={N} strokeWidth={3} />
-			</g>
-			{/* ribosomes libres */}
-			<g opacity={o('ribo')}>
-				{Array.from({length: 22}).map((_, i) => {
-					const a = i * 2.39;
-					const r = 200 + ((i * 37) % 60);
-					return <circle key={i} cx={cx + Math.cos(a) * r * 0.85} cy={cy + Math.sin(a) * r} r={5} fill={N} opacity={0.75} />;
-				})}
-				<circle cx={240} cy={612} r={6} fill={N} />
-			</g>
-			{/* mitochondries */}
-			<g opacity={o('mito')}>
-				{[
-					[620, 352, -20, 1],
-					[700, 520, 80, 0.8],
-					[250, 640, 100, 0.7],
-				].map(([x, y, r, s], i) => (
-					<g key={i} transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
-						<ellipse rx={58} ry={28} fill={C.mito} stroke={C.mitoDark} strokeWidth={4} />
-						<path d="M-44 0 L-35 -16 L-26 13 L-17 -16 L-8 13 L1 -16 L10 13 L19 -16 L28 13 L37 -16 L44 0" fill="none" stroke={C.mitoDark} strokeWidth={3.5} strokeLinejoin="round" />
-					</g>
-				))}
-			</g>
-			{/* lysosomes */}
-			<g opacity={o('lyso')}>
-				{[
-					[560, 806, 1],
-					[420, 860, 0.7],
-				].map(([x, y, s], i) => (
-					<g key={i} transform={`translate(${x} ${y}) scale(${s})`}>
-						<circle r={28} fill="#B79BD8" stroke={N} strokeWidth={4} />
-						{[[-8, -6], [8, 4], [-2, 10], [10, -10]].map(([a, b], j) => (
-							<circle key={j} cx={a} cy={b} r={4} fill={C.nucleusDark} />
-						))}
-					</g>
-				))}
-			</g>
-			{/* centrosome : deux centrioles perpendiculaires */}
-			<g opacity={o('centro')}>
-				<rect x={282} y={344} width={40} height={18} rx={4} fill={C.fat} stroke={N} strokeWidth={3} />
-				<rect x={296} y={332} width={18} height={40} rx={4} fill={C.fat} stroke={N} strokeWidth={3} transform="translate(26 6)" />
-			</g>
-			{/* noyau : double enveloppe percée de pores, chromatine, nucléole */}
-			<g opacity={o('noyau')}>
-				<circle cx={430} cy={520} r={122} fill="url(#ocsNuc)" stroke={C.nucleusDark} strokeWidth={5} strokeDasharray="70 12" />
-				<circle cx={430} cy={520} r={110} fill="none" stroke={C.nucleusDark} strokeWidth={4} strokeDasharray="70 12" strokeDashoffset={-2} />
-			</g>
-			<g opacity={o('pore')}>
-				{Array.from({length: 7}).map((_, i) => {
-					const a = -Math.PI / 2 + 0.65 + i * 0.9;
-					return <circle key={i} cx={430 + Math.cos(a) * 116} cy={520 + Math.sin(a) * 116} r={7} fill={LPI.paper} stroke={N} strokeWidth={2.5} />;
-				})}
-			</g>
-			<g opacity={o('chromatine')}>
-				<path
-					d={Array.from({length: 30}, (_, i) => {
-						const a = i * 0.83 + f / 50;
-						const r = 26 + ((i * 23) % 64);
-						return `${i ? 'L' : 'M'}${438 + Math.cos(a) * r} ${528 + Math.sin(a) * r}`;
-					}).join(' ')}
-					fill="none"
-					stroke={C.nucleusDark}
-					strokeWidth={4}
-					strokeLinejoin="round"
-					opacity={0.85}
-				/>
-			</g>
-			<g opacity={o('nucleole')}>
-				<circle cx={400} cy={500} r={34} fill={C.nucleusDark} stroke={N} strokeWidth={3} />
-			</g>
-		</g>
+		<AbsoluteFill>
+			<PixelFull
+				zoom={z}
+				draw={(g, f) => drawCell(g, f, focus)}
+				hud={(g, f) => {
+					pxTag(g, tag);
+					pxCounter(g, n, TOTAL, f < 14);
+					const zz = push(f, zoom);
+					for (const l of labels) {
+						const [ax, ay] = toScreen(P[l.part], zz);
+						label(g, f, l.t, 1e9, l.text, l.tx, l.ty, ax, ay, l.tone);
+					}
+				}}
+			/>
+			{children}
+		</AbsoluteFill>
 	);
 };
 
-const draw = (focus: Part[] | null) => (f: number) => (
-	<>
-		<Defs />
-		<BigCell f={f} focus={focus} />
-	</>
-);
+/* ═══════════════════════════════ ACCROCHE ═══════════════════════════════ */
 
 export const Hook: React.FC = () => {
-	const DOUZE = at('intro', 'douze');
+	const QUINZE = at('intro', 'quinze');
 	const SCHEMA = at('intro', 'schéma');
-	const ENS = at('intro', 'ensemble ?');
-	const nums: Part[] = ['membrane', 'cyto', 'noyau', 'nucleole', 'chromatine', 'pore', 'ribo', 'rer', 'rel', 'golgi', 'mito', 'lyso'];
+	const ENSEMBLE = at('intro', 'ensemble');
 	return (
 		<AbsoluteFill>
-			<ShortBg />
-			<SeriesPill cap={S.cap} label={S.label} />
-			<Counter steps={[[0, 0]]} total={S.total} />
-			<Camera punches={[DOUZE + 1, SCHEMA + 1, ENS + 1]} strength={0.02}>
-				<Big from={-60} text={'La *cellule*\nà annoter'} size={88} y={236} />
-				<Pop at={-12} x={540} y={1040}>
-					<SchemaCard
-						draw={(f) => (
-							<>
-								<Defs />
-								<BigCell f={f} />
-								{nums.map((k, i) => {
-									const t = DOUZE - 4 + i * 3;
-									const s = interpolate(f, [t, t + 6], [0, 1], clamp);
-									const [x, y] = P[k];
-									return (
-										<g key={k} transform={`translate(${x} ${y}) scale(${s})`}>
-											<circle r={24} fill={N} stroke={LPI.paper} strokeWidth={4} />
-											<text y={10} textAnchor="middle" fontFamily={FONT.title} fontWeight={900} fontSize={28} fill={LPI.paper}>
-												{i + 1}
-											</text>
-										</g>
-									);
-								})}
-							</>
-						)}
-						anns={[]}
-					/>
-				</Pop>
-				<Note at={SCHEMA - 6} y={1510} size={40} tone={LPI.pink}>
-					on l'annote ensemble ?
-				</Note>
-			</Camera>
-			{nums.map((k, i) => (
-				<Sfx key={k} name="tick" at={DOUZE - 4 + i * 3} volume={0.1} />
-			))}
+			<PixelFull
+				draw={(g, f) => drawCell(g, f)}
+				hud={(g, f) => {
+					pxBubble(g, '15 STRUCTURES', 'TU LES CONNAIS ?', Infinity, 30, 13);
+					pxCounter(g, 0, TOTAL);
+					// les numéros tombent un par un dès « quinze » (image 0 : déjà les trois premiers)
+					numbers(g, Math.min(15, 3 + Math.max(0, Math.floor((f - QUINZE + 4) / 2))));
+					if (f >= ENSEMBLE - 4) banner(g, 'À TOI !', 256);
+				}}
+			/>
+			<Note at={SCHEMA - 4} y={NOTE_Y} size={46}>
+				le schéma à savoir annoter
+			</Note>
 		</AbsoluteFill>
 	);
 };
+
+/** Dernière image = image 0 de l'accroche (la vidéo boucle). */
+export const Loop: React.FC = () => (
+	<Freeze frame={0}>
+		<Hook />
+	</Freeze>
+);
+
+/* ═══════════════════════════════ 1 · L'ENVELOPPE ═══════════════════════════════ */
 
 export const Enveloppe: React.FC = () => {
-	const UN = at('enveloppe', 'un');
-	const anns: Ann[] = [
-		{at: at('enveloppe', 'membrane'), text: 'membrane plasmique', sub: 'filtre les échanges', ax: P.membrane[0], ay: P.membrane[1], tx: 40, ty: 150},
-		{at: at('enveloppe', 'cytoplasme,'), text: 'cytoplasme', sub: 'le liquide intérieur', ax: P.cyto[0], ay: P.cyto[1], tx: 40, ty: 990},
-		{at: at('enveloppe', 'cytosquelette.'), text: 'cytosquelette', sub: 'le squelette de fibres', ax: P.cytosk[0], ay: P.cytosk[1], tx: 560, ty: 150},
-	];
-	return <LevelScene series={S} n={1} numAt={UN} title={"1 · *L'enveloppe*"} cardAt={at('enveloppe', "l'enveloppe.") - 4} caption="" draw={draw(['membrane', 'cyto', 'cytosk'])} anns={anns} />;
-};
-
-export const Noyau: React.FC = () => {
-	const DEUX = at('noyau', 'deux');
-	const anns: Ann[] = [
-		{at: at('noyau', 'double'), text: 'noyau', sub: 'double enveloppe', ax: P.noyau[0], ay: P.noyau[1], tx: 40, ty: 150},
-		{at: at('noyau', 'pores.'), text: 'pore nucléaire', sub: 'laisse passer', ax: P.pore[0], ay: P.pore[1], tx: 540, ty: 150},
-		{at: at('noyau', 'chromatine,'), text: 'chromatine', sub: "c'est l'ADN", ax: P.chromatine[0], ay: P.chromatine[1], tx: 560, ty: 990},
-		{at: at('noyau', 'nucléole,'), text: 'nucléole', sub: 'fait les ribosomes', ax: P.nucleole[0], ay: P.nucleole[1], tx: 40, ty: 990},
-	];
-	return <LevelScene series={S} n={2} numAt={DEUX} title={'2 · Le *noyau*'} pink cardAt={at('noyau', 'noyau.') - 4} caption="" draw={draw(['noyau', 'pore', 'chromatine', 'nucleole'])} anns={anns} />;
-};
-
-export const Fabrication: React.FC = () => {
-	const TROIS = at('fabrication', 'trois');
-	const anns: Ann[] = [
-		{at: at('fabrication', 'ribosomes'), text: 'ribosome', sub: 'les protéines', ax: P.ribo[0], ay: P.ribo[1], tx: 40, ty: 150},
-		{at: at('fabrication', 'rugueux.'), text: 'réticulum rugueux', sub: 'avec ribosomes', ax: P.rer[0], ay: P.rer[1], tx: 520, ty: 960},
-		{at: at('fabrication', 'lisse'), text: 'réticulum lisse', sub: 'les lipides', ax: P.rel[0], ay: P.rel[1], tx: 40, ty: 960},
-		{at: at('fabrication', 'golgi'), text: 'appareil de Golgi', sub: 'trie et emballe', ax: P.golgi[0], ay: P.golgi[1], tx: 520, ty: 1060},
-		{at: at('fabrication', 'vésicules.'), text: 'vésicule', sub: 'le colis', ax: P.vesicule[0], ay: P.vesicule[1], tx: 600, ty: 150},
-	];
+	const MEMB = at('enveloppe', 'membrane');
+	const CYTO = at('enveloppe', 'cytoplasme');
+	const SQUEL = at('enveloppe', 'cytosquelette');
+	const MT = at('enveloppe', 'microtubules');
+	const MF = at('enveloppe', 'microfilaments');
+	const FI = at('enveloppe', 'intermediaires');
 	return (
-		<LevelScene
-			series={S}
-			n={3}
-			numAt={TROIS}
-			title={'3 · La *fabrication*'}
-			cardAt={at('fabrication', 'chaîne') - 4}
-			caption=""
-			draw={draw(['ribo', 'rer', 'rel', 'golgi', 'vesicule'])}
-			anns={anns.map((a) => ({...a, size: 32}))}
-		/>
+		<Step
+			n={1}
+			tag="ENVELOPPE"
+			zoom={{s: 1.15, x: 90, y: 170}}
+			focus={['membrane', 'cyto', 'mt', 'mf', 'fi']}
+			labels={[
+				{t: MEMB, text: 'MEMBRANE\nPLASMIQUE', tx: 52, ty: 34, part: 'membrane', tone: PX.pink},
+				{t: CYTO, text: 'CYTOPLASME', tx: 6, ty: 256, part: 'cyto'},
+				{t: MT, text: 'MICROTUBULE', tx: 60, ty: 66, part: 'mt'},
+				{t: MF, text: 'MICROFILAMENT', tx: 70, ty: 270, part: 'mf'},
+				{t: FI, text: 'FILAMENT INTER.', tx: 6, ty: 284, part: 'fi'},
+			]}
+		>
+			<Note at={SQUEL - 2} y={NOTE_Y} size={46}>
+				le cytosquelette tient la cellule
+			</Note>
+		</Step>
 	);
 };
 
-export const Energie: React.FC = () => {
-	const QUATRE = at('energie', 'quatre');
-	const anns: Ann[] = [
-		{at: at('energie', 'mitochondries'), text: 'mitochondrie', sub: "produit l'énergie", ax: P.mito[0], ay: P.mito[1], tx: 590, ty: 150},
-		{at: at('energie', 'lysosomes'), text: 'lysosome', sub: 'digère les déchets', ax: P.lyso[0], ay: P.lyso[1], tx: 590, ty: 990},
-		{at: at('energie', 'centrosome'), text: 'centrosome', sub: 'organise la division', ax: P.centro[0], ay: P.centro[1], tx: 40, ty: 150},
-	];
-	return <LevelScene series={S} n={4} numAt={QUATRE} title={'4 · *Énergie*'} pink cardAt={at('energie', "l'énergie") - 4} caption="" draw={draw(['mito', 'lyso', 'centro'])} anns={anns} />;
+/* ═══════════════════════════════ 2 · LE NOYAU ═══════════════════════════════ */
+
+export const Noyau: React.FC = () => {
+	const NOYAU = at('noyau', 'noyau');
+	const DOUBLE = at('noyau', 'double');
+	const PORES = at('noyau', 'pores');
+	const CHROM = at('noyau', 'chromatine');
+	const ADN = at('noyau', "l'adn");
+	const NUCL = at('noyau', 'nucleole');
+	return (
+		<Step
+			n={2}
+			tag="NOYAU"
+			zoom={{s: 1.9, x: 66, y: 178}}
+			focus={['noyau', 'pore', 'chromatine', 'nucleole']}
+			labels={[
+				{t: DOUBLE, text: 'DOUBLE\nENVELOPPE', tx: 60, ty: 36, part: 'noyau'},
+				{t: PORES, text: 'PORE', tx: 104, ty: 66, part: 'pore', tone: PX.pink},
+				{t: CHROM, text: 'CHROMATINE', tx: 6, ty: 262, part: 'chromatine'},
+				{t: NUCL, text: 'NUCLÉOLE', tx: 96, ty: 276, part: 'nucleole', tone: PX.pink},
+			]}
+		>
+			<Note at={NOYAU + 2} to={ADN - 4} y={NOTE_Y} size={46}>
+				le centre de commande
+			</Note>
+			<Note at={ADN - 2} y={NOTE_Y} size={50} tone={LPI.pink}>
+				chromatine = l'ADN
+			</Note>
+		</Step>
+	);
 };
 
-/** Fin : le schéma complet, la cellule réduite au centre et les 15 légendes autour. */
-const SC = 0.72;
-const sc = ([x, y]: [number, number]): [number, number] => [480 + (x - 480) * SC, 560 + (y - 560) * SC];
-const FIN: [Part, string, number, number, boolean][] = [
-	['membrane', 'membrane', 255, 380, true],
-	['nucleole', 'nucléole', 255, 470, true],
-	['noyau', 'noyau', 255, 560, true],
-	['ribo', 'ribosome', 255, 650, true],
-	['centro', 'centrosome', 255, 740, true],
-	['mito', 'mitochondrie', 705, 380, false],
-	['cytosk', 'cytosquelette', 705, 470, false],
-	['vesicule', 'vésicule', 705, 560, false],
-	['golgi', 'Golgi', 705, 650, false],
-	['lyso', 'lysosome', 705, 740, false],
-	['pore', 'pore nucléaire', 380, 200, false],
-	['rel', 'réticulum lisse', 60, 900, false],
-	['rer', 'réticulum rugueux', 500, 900, false],
-	['cyto', 'cytoplasme', 60, 990, false],
-	['chromatine', 'chromatine (ADN)', 500, 990, false],
-];
+/* ═══════════════════════════════ 3 · LA FABRICATION ═══════════════════════════════ */
+
+export const Fabrication: React.FC = () => {
+	const RIBO = at('fabrication', 'ribosomes');
+	const PROT = at('fabrication', 'proteines');
+	const RUG = at('fabrication', 'rugueux');
+	const LISSE = at('fabrication', 'lisse');
+	const GOLGI = at('fabrication', 'golgi');
+	const VES = at('fabrication', 'vesicules');
+	return (
+		<Step
+			n={3}
+			tag="FABRICATION"
+			zoom={{s: 1.35, x: 84, y: 190}}
+			focus={['ribo', 'rer', 'rel', 'golgi', 'vsec']}
+			labels={[
+				{t: RIBO, text: 'RIBOSOME', tx: 60, ty: 36, part: 'ribo'},
+				{t: RUG, text: 'RÉTICULUM\nRUGUEUX', tx: 60, ty: 58, part: 'rer'},
+				{t: LISSE, text: 'RÉTICULUM LISSE', tx: 46, ty: 250, part: 'rel'},
+				{t: GOLGI, text: 'GOLGI', tx: 6, ty: 270, part: 'golgi', tone: PX.pink},
+				{t: VES, text: 'VÉSICULE DE\nSÉCRÉTION', tx: 70, ty: 266, part: 'vsec', tone: PX.pink},
+			]}
+		>
+			<Note at={PROT - 2} to={GOLGI - 4} y={NOTE_Y} size={46}>
+				les ribosomes font les protéines
+			</Note>
+			<Note at={GOLGI - 2} y={NOTE_Y} size={46}>
+				Golgi emballe, la vésicule expédie
+			</Note>
+		</Step>
+	);
+};
+
+/* ═══════════════════════════════ 4 · ÉNERGIE ET MÉNAGE ═══════════════════════════════ */
+
+export const Energie: React.FC = () => {
+	const MITO = at('energie', 'mitochondries');
+	const LYSO = at('energie', 'lysosomes');
+	const PEROX = at('energie', 'peroxysomes');
+	const CENTRO = at('energie', 'centrosome');
+	return (
+		<Step
+			n={4}
+			tag="ÉNERGIE"
+			zoom={{s: 1.35, x: 124, y: 176}}
+			focus={['mito', 'lyso', 'perox', 'centro']}
+			labels={[
+				{t: MITO, text: 'MITOCHONDRIE', tx: 50, ty: 36, part: 'mito', tone: PX.pink},
+				{t: LYSO, text: 'LYSOSOME', tx: 96, ty: 256, part: 'lyso'},
+				{t: PEROX, text: 'PEROXYSOME', tx: 6, ty: 270, part: 'perox'},
+				{t: CENTRO, text: 'CENTROSOME', tx: 60, ty: 62, part: 'centro'},
+			]}
+		>
+			<Note at={MITO + 6} to={LYSO - 4} y={NOTE_Y} size={46}>
+				les mitochondries font l'énergie
+			</Note>
+			<Note at={LYSO - 2} to={CENTRO - 4} y={NOTE_Y} size={46}>
+				déchets, toxiques : le ménage
+			</Note>
+			<Note at={CENTRO - 2} y={NOTE_Y} size={46}>
+				le centrosome organise la division
+			</Note>
+		</Step>
+	);
+};
+
+/* ═══════════════════════════════ FIN ═══════════════════════════════ */
 
 export const Fin: React.FC = () => {
-	const VOILA = at('fin', 'voilà');
+	const VOILA = at('fin', 'voila');
 	const COMPLET = at('fin', 'complet');
 	const PROCH = at('fin', 'prochaine');
-	const anns: Ann[] = FIN.map(([k, text, tx, ty, end], i) => {
-		const [ax, ay] = sc(P[k]);
-		return {at: VOILA + i * 3, text, ax, ay, tx, ty, end, size: 27};
-	});
 	return (
 		<AbsoluteFill>
-			<ShortBg tone={PINK_BG} />
-			<SeriesPill cap={S.cap} label={S.label} />
-			<Counter steps={[[0, S.total]]} total={S.total} done />
-			<Camera punches={[VOILA + 1, COMPLET + 1, PROCH + 1]} strength={0.02}>
-				<Big from={-2} text={'Le *schéma* complet'} size={84} y={300} />
-				<Pop at={-4} x={540} y={1012}>
-					<SchemaCard
-						draw={(f) => (
-							<>
-								<Defs />
-								<BigCell f={f} scale={SC} />
-							</>
-						)}
-						anns={anns}
-					/>
-				</Pop>
-				<Confetti at={COMPLET + 30} />
-				<Pop at={PROCH - 2} x={540} y={1528}>
-					<div style={{fontFamily: FONT.title, fontWeight: 900, fontSize: 40, color: LPI.paper, background: N, borderRadius: 40, padding: '22px 40px', whiteSpace: 'nowrap'}}>
-						prochaine vidéo : <span style={{color: LPI.pink}}>les tissus</span>
-					</div>
-				</Pop>
-			</Camera>
-			{anns.map((a, i) => (
-				<Sfx key={i} name="tick" at={a.at} volume={0.08} />
-			))}
-			<Sfx name="ding" at={COMPLET + 30} volume={0.2} />
-			<Sfx name="whoosh" at={PROCH - 2} volume={0.15} />
+			<PixelFull
+				draw={(g, f) => drawCell(g, f)}
+				hud={(g, f) => {
+					pxTag(g, 'COMPLET');
+					pxCounter(g, 4, TOTAL);
+					numbers(g, Math.min(15, Math.max(0, Math.floor((f - VOILA + 2) / 1.5))));
+					if (f >= COMPLET && f < PROCH - 2) banner(g, 'BRAVO !', 256);
+				}}
+			/>
+			<PixelNext t0={PROCH}>Les tissus</PixelNext>
 		</AbsoluteFill>
 	);
 };
-
-

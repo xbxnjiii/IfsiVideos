@@ -830,6 +830,16 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   plasmique, cytoplasme, cytosquelette), noyau (double enveloppe, pore nucléaire, chromatine = ADN, nucléole), fabrication
   (ribosome, réticulum rugueux, réticulum lisse, appareil de Golgi, vésicule), énergie (mitochondrie, lysosome,
   centrosome) ; fin = le schéma complet, cellule réduite (×0,72) et 15 légendes autour, « prochaine vidéo : les tissus ».
+  **v2 au format pixel plein cadre** (29 novembre 2026, demandée : « reprends la vidéo du schéma de la cellule avec le
+  nouveau format Pixel et les nouvelles briques pour faire des vidéos virales », d'après le schéma de manuel fourni
+  `docs/lpi/ref-cellule-schema.png`, redessiné au pixel) : `PixelEpisode` (fondus silencieux, boucle `Loop` = image 0),
+  cellule `drawCell` (vraies couleurs du schéma : cytoplasme beige, noyau violet, RER bleu piqué de ribosomes, Golgi rose,
+  mitochondries orange, lysosomes roses, peroxysomes verts, centrosome, microtubules, microfilaments, filaments
+  intermédiaires, vésicule de sécrétion), `focus` (le reste s'estompe vers le cytoplasme), poussée de caméra par scène
+  (`push`, légendes dans le calque HUD avec l'ancre convertie par `toScreen`), accroche = schéma muet numéroté 1 → 15 +
+  bulle « 15 STRUCTURES / TU LES CONNAIS ? », 4 temps (enveloppe, noyau, fabrication, énergie : 18 légendes au mot), fin =
+  schéma complet numéroté + « prochaine vidéo : les tissus » ; ≈ 61 s, voix gratuite (script v2 : 15 structures,
+  peroxysomes et les 3 filaments du cytosquelette ajoutés). Le police pixel écrit « é » en minuscule dans les capitales.
 - **Le tube bleu (citrate)** (demandé : « la vidéo pour le tube bleu comme les précédentes », contenu complété par l'agent ;
   une seule vidéo dépassait 60 s → 3 vidéos ; storyboard `docs/lpi/storyboard-tube-bleu.md`). `Tube-Bleu-TP-INR` (n° 75,
   ≈ 63 s, voix Laura après validation (1 009 crédits)) : « Le tube bleu, c'est la coagulation. S'il est mal rempli, le résultat est faux… et ton
