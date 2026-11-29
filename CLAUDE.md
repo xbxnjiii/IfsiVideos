@@ -839,7 +839,13 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   (`push`, légendes dans le calque HUD avec l'ancre convertie par `toScreen`), accroche = schéma muet numéroté 1 → 15 +
   bulle « 15 STRUCTURES / TU LES CONNAIS ? », 4 temps (enveloppe, noyau, fabrication, énergie : 18 légendes au mot), fin =
   schéma complet numéroté + « prochaine vidéo : les tissus » ; ≈ 61 s, voix gratuite (script v2 : 15 structures,
-  peroxysomes et les 3 filaments du cytosquelette ajoutés). Le police pixel écrit « é » en minuscule dans les capitales.
+  peroxysomes et les 3 filaments du cytosquelette ajoutés). Le police pixel écrit « é » en minuscule dans les capitales. **Retouche demandée** (« rends la cellule vivante, les traits ne sont pas visibles, fais apparaître ce qu'on
+  montre comme un masque ») : la cellule vit (membrane qui ondule, cytoplasme qui s'écoule, noyau qui respire, organites
+  qui dérivent, vésicules et transport sur les microtubules) ; **une structure à la fois** : au mot, la caméra va dessus
+  (`camAt`, clés par légende), elle seule reste en couleur, tout le reste est éteint à 84 % vers le bleu nuit (masque),
+  projecteur sur le cytoplasme autour des ribosomes (points sombres sinon invisibles), chromatine / nucléole éclaircis ;
+  légende `bigLabel` : trait épais blanc cerné de bleu nuit, gros point rose qui pulse, texte encadré de rose en haut ou
+  en bas selon la place, une seule légende à l'écran.
 - **Le tube bleu (citrate)** (demandé : « la vidéo pour le tube bleu comme les précédentes », contenu complété par l'agent ;
   une seule vidéo dépassait 60 s → 3 vidéos ; storyboard `docs/lpi/storyboard-tube-bleu.md`). `Tube-Bleu-TP-INR` (n° 75,
   ≈ 63 s, voix Laura après validation (1 009 crédits)) : « Le tube bleu, c'est la coagulation. S'il est mal rempli, le résultat est faux… et ton
