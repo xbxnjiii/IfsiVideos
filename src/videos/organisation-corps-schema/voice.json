@@ -1,728 +1,1043 @@
 {
  "voice": "voix.wav (tts_voix.py)",
- "duration": 62.508,
+ "duration": 104.46,
  "sections": [
   {
    "id": "intro",
-   "start": 0.06,
-   "end": 5.783
+   "start": 0.061,
+   "end": 5.883
   },
   {
    "id": "cellule",
-   "start": 6.731,
-   "end": 15.725
+   "start": 6.854,
+   "end": 22.109
   },
   {
    "id": "tissu",
-   "start": 16.654,
-   "end": 27.757
+   "start": 23.074,
+   "end": 38.598
   },
   {
    "id": "organe",
-   "start": 28.711,
-   "end": 37.716
+   "start": 39.621,
+   "end": 58.853
   },
   {
    "id": "appareil",
-   "start": 38.658,
-   "end": 44.956
+   "start": 59.806,
+   "end": 75.913
   },
   {
    "id": "organisme",
-   "start": 45.891,
-   "end": 54.072
+   "start": 76.882,
+   "end": 95.568
   },
   {
    "id": "fin",
-   "start": 55.009,
-   "end": 62.166
+   "start": 96.531,
+   "end": 104.118
   }
  ],
  "words": [
   {
    "text": "Trente-sept",
-   "start": 0.06,
-   "end": 0.469
+   "start": 0.061,
+   "end": 0.466
   },
   {
    "text": "mille",
-   "start": 0.469,
-   "end": 0.613
+   "start": 0.466,
+   "end": 0.625
   },
   {
    "text": "milliards",
-   "start": 0.613,
-   "end": 0.901
+   "start": 0.625,
+   "end": 0.907
   },
   {
    "text": "de",
-   "start": 0.901,
-   "end": 0.998
+   "start": 0.907,
+   "end": 1.005
   },
   {
    "text": "cellules…",
-   "start": 0.998,
-   "end": 1.43
+   "start": 1.005,
+   "end": 1.434
   },
   {
    "text": "rangées",
-   "start": 1.635,
-   "end": 2.019
+   "start": 1.63,
+   "end": 2.034
   },
   {
    "text": "en",
-   "start": 2.019,
-   "end": 2.091
+   "start": 2.034,
+   "end": 2.108
   },
   {
    "text": "cinq",
-   "start": 2.091,
-   "end": 2.332
+   "start": 2.12,
+   "end": 2.377
   },
   {
    "text": "niveaux.",
-   "start": 2.332,
-   "end": 2.74
+   "start": 2.377,
+   "end": 2.794
   },
   {
    "text": "Voici",
-   "start": 3.067,
-   "end": 3.439
+   "start": 3.126,
+   "end": 3.506
   },
   {
    "text": "le",
-   "start": 3.439,
-   "end": 3.548
+   "start": 3.506,
+   "end": 3.616
   },
   {
    "text": "schéma",
-   "start": 3.548,
-   "end": 3.836
+   "start": 3.616,
+   "end": 3.91
   },
   {
    "text": "à",
-   "start": 3.836,
-   "end": 3.896
+   "start": 3.91,
+   "end": 3.972
   },
   {
    "text": "connaître.",
-   "start": 3.896,
-   "end": 4.473
+   "start": 3.972,
+   "end": 4.56
   },
   {
    "text": "On",
-   "start": 4.798,
-   "end": 4.942
+   "start": 4.891,
+   "end": 5.038
   },
   {
    "text": "le",
-   "start": 4.942,
-   "end": 5.026
+   "start": 5.038,
+   "end": 5.136
   },
   {
    "text": "lit",
-   "start": 5.026,
-   "end": 5.17
+   "start": 5.136,
+   "end": 5.271
   },
   {
    "text": "ensemble ?",
-   "start": 5.17,
-   "end": 5.783
+   "start": 5.271,
+   "end": 5.883
   },
   {
    "text": "Un :",
-   "start": 6.731,
-   "end": 6.986
+   "start": 6.854,
+   "end": 7.112
   },
   {
    "text": "la",
-   "start": 7.301,
-   "end": 7.398
+   "start": 7.409,
+   "end": 7.512
   },
   {
    "text": "cellule,",
-   "start": 7.398,
-   "end": 7.871
+   "start": 7.512,
+   "end": 8.027
   },
   {
    "text": "la",
-   "start": 8.151,
-   "end": 8.223
+   "start": 8.336,
+   "end": 8.401
   },
   {
    "text": "plus",
-   "start": 8.223,
-   "end": 8.357
+   "start": 8.414,
+   "end": 8.555
   },
   {
    "text": "petite",
-   "start": 8.357,
-   "end": 8.697
+   "start": 8.555,
+   "end": 8.903
   },
   {
    "text": "unité",
-   "start": 8.697,
-   "end": 8.976
+   "start": 8.903,
+   "end": 9.2
   },
   {
    "text": "vivante.",
-   "start": 8.976,
-   "end": 9.583
+   "start": 9.2,
+   "end": 9.844
   },
   {
-   "text": "Une",
-   "start": 9.912,
-   "end": 10.033
+   "text": "Autour",
+   "start": 10.748,
+   "end": 11.16
   },
   {
-   "text": "membrane",
-   "start": 10.033,
-   "end": 10.373
+   "text": "d'elle,",
+   "start": 11.16,
+   "end": 11.47
   },
   {
-   "text": "autour,",
-   "start": 10.373,
-   "end": 10.822
+   "text": "il",
+   "start": 11.843,
+   "end": 11.908
   },
   {
-   "text": "du",
-   "start": 11.113,
-   "end": 11.174
+   "text": "y",
+   "start": 11.908,
+   "end": 11.959
   },
   {
-   "text": "cytoplasme",
-   "start": 11.174,
-   "end": 11.817
-  },
-  {
-   "text": "avec",
-   "start": 11.817,
-   "end": 11.999
-  },
-  {
-   "text": "ses",
-   "start": 11.999,
-   "end": 12.096
-  },
-  {
-   "text": "mitochondries,",
-   "start": 12.096,
-   "end": 12.788
-  },
-  {
-   "text": "qui",
-   "start": 13.067,
-   "end": 13.176
-  },
-  {
-   "text": "font",
-   "start": 13.176,
-   "end": 13.31
-  },
-  {
-   "text": "l'énergie,",
-   "start": 13.31,
-   "end": 13.88
-  },
-  {
-   "text": "et",
-   "start": 14.171,
-   "end": 14.269
-  },
-  {
-   "text": "un",
-   "start": 14.269,
-   "end": 14.329
-  },
-  {
-   "text": "noyau",
-   "start": 14.329,
-   "end": 14.693
-  },
-  {
-   "text": "qui",
-   "start": 14.693,
-   "end": 14.827
-  },
-  {
-   "text": "garde",
-   "start": 14.827,
-   "end": 15.106
-  },
-  {
-   "text": "l'ADN.",
-   "start": 15.106,
-   "end": 15.725
-  },
-  {
-   "text": "Deux :",
-   "start": 16.654,
-   "end": 17.042
-  },
-  {
-   "text": "le",
-   "start": 17.418,
-   "end": 17.491
-  },
-  {
-   "text": "tissu,",
-   "start": 17.491,
-   "end": 17.964
-  },
-  {
-   "text": "des",
-   "start": 18.268,
-   "end": 18.353
-  },
-  {
-   "text": "cellules",
-   "start": 18.353,
-   "end": 18.668
-  },
-  {
-   "text": "semblables.",
-   "start": 18.668,
-   "end": 19.287
-  },
-  {
-   "text": "Il",
-   "start": 19.626,
-   "end": 19.784
-  },
-  {
-   "text": "en",
-   "start": 19.784,
-   "end": 19.82
-  },
-  {
-   "text": "existe",
-   "start": 19.82,
-   "end": 20.233
-  },
-  {
-   "text": "quatre :",
-   "start": 20.233,
-   "end": 20.597
-  },
-  {
-   "text": "l'épithélial,",
-   "start": 20.876,
-   "end": 21.568
-  },
-  {
-   "text": "qui",
-   "start": 21.762,
-   "end": 21.883
-  },
-  {
-   "text": "recouvre,",
-   "start": 21.883,
-   "end": 22.405
-  },
-  {
-   "text": "le",
-   "start": 22.587,
-   "end": 22.648
-  },
-  {
-   "text": "conjonctif,",
-   "start": 22.648,
-   "end": 23.437
-  },
-  {
-   "text": "qui",
-   "start": 23.631,
-   "end": 23.74
-  },
-  {
-   "text": "soutient,",
-   "start": 23.74,
-   "end": 24.213
-  },
-  {
-   "text": "le",
-   "start": 24.529,
-   "end": 24.589
-  },
-  {
-   "text": "musculaire,",
-   "start": 24.589,
-   "end": 25.208
-  },
-  {
-   "text": "qui",
-   "start": 25.463,
-   "end": 25.548
-  },
-  {
-   "text": "se",
-   "start": 25.548,
-   "end": 25.645
-  },
-  {
-   "text": "contracte,",
-   "start": 25.645,
-   "end": 26.179
-  },
-  {
-   "text": "et",
-   "start": 26.386,
-   "end": 26.41
-  },
-  {
-   "text": "le",
-   "start": 26.41,
-   "end": 26.495
-  },
-  {
-   "text": "nerveux,",
-   "start": 26.495,
-   "end": 26.92
-  },
-  {
-   "text": "qui",
-   "start": 27.089,
-   "end": 27.186
-  },
-  {
-   "text": "transmet.",
-   "start": 27.187,
-   "end": 27.757
-  },
-  {
-   "text": "Trois :",
-   "start": 28.711,
-   "end": 29.05
-  },
-  {
-   "text": "l'organe,",
-   "start": 29.402,
-   "end": 29.961
-  },
-  {
-   "text": "plusieurs",
-   "start": 30.216,
-   "end": 30.543
-  },
-  {
-   "text": "tissus",
-   "start": 30.543,
-   "end": 30.859
-  },
-  {
-   "text": "réunis.",
-   "start": 30.859,
-   "end": 31.368
-  },
-  {
-   "text": "Le",
-   "start": 31.769,
-   "end": 31.878
-  },
-  {
-   "text": "péricarde",
-   "start": 31.878,
-   "end": 32.339
-  },
-  {
-   "text": "enveloppe",
-   "start": 32.339,
-   "end": 32.631
-  },
-  {
-   "text": "le",
-   "start": 32.631,
-   "end": 32.728
-  },
-  {
-   "text": "cœur,",
-   "start": 32.728,
-   "end": 33.055
-  },
-  {
-   "text": "le",
-   "start": 33.419,
-   "end": 33.468
-  },
-  {
-   "text": "myocarde",
-   "start": 33.468,
-   "end": 33.856
-  },
-  {
-   "text": "est",
-   "start": 33.856,
-   "end": 33.893
-  },
-  {
-   "text": "son",
-   "start": 33.893,
-   "end": 34.026
-  },
-  {
-   "text": "muscle,",
-   "start": 34.026,
-   "end": 34.427
-  },
-  {
-   "text": "l'endocarde",
-   "start": 34.682,
-   "end": 35.191
-  },
-  {
-   "text": "tapisse",
-   "start": 35.191,
-   "end": 35.519
-  },
-  {
-   "text": "l'intérieur,",
-   "start": 35.519,
-   "end": 36.089
-  },
-  {
-   "text": "et",
-   "start": 36.453,
-   "end": 36.478
-  },
-  {
-   "text": "des",
-   "start": 36.478,
-   "end": 36.575
-  },
-  {
-   "text": "nerfs",
-   "start": 36.575,
-   "end": 36.817
-  },
-  {
-   "text": "règlent",
-   "start": 36.817,
-   "end": 37.109
-  },
-  {
-   "text": "son",
-   "start": 37.109,
-   "end": 37.254
-  },
-  {
-   "text": "rythme.",
-   "start": 37.254,
-   "end": 37.716
-  },
-  {
-   "text": "Quatre :",
-   "start": 38.658,
-   "end": 39.071
-  },
-  {
-   "text": "l'appareil,",
-   "start": 39.325,
-   "end": 39.896
-  },
-  {
-   "text": "qu'on",
-   "start": 40.102,
-   "end": 40.187
-  },
-  {
-   "text": "appelle",
-   "start": 40.187,
-   "end": 40.466
-  },
-  {
-   "text": "aussi",
-   "start": 40.466,
-   "end": 40.685
-  },
-  {
-   "text": "système.",
-   "start": 40.685,
-   "end": 41.34
-  },
-  {
-   "text": "Le",
-   "start": 41.667,
-   "end": 41.861
-  },
-  {
-   "text": "cœur,",
-   "start": 41.861,
-   "end": 42.225
-  },
-  {
-   "text": "les",
-   "start": 42.504,
-   "end": 42.565
-  },
-  {
-   "text": "artères",
-   "start": 42.565,
-   "end": 42.978
-  },
-  {
-   "text": "et",
-   "start": 42.978,
-   "end": 43.002
-  },
-  {
-   "text": "les",
-   "start": 43.002,
-   "end": 43.099
-  },
-  {
-   "text": "veines",
-   "start": 43.099,
-   "end": 43.402
-  },
-  {
-   "text": "forment",
-   "start": 43.402,
-   "end": 43.645
-  },
-  {
-   "text": "l'appareil",
-   "start": 43.645,
-   "end": 44.046
-  },
-  {
-   "text": "cardiovasculaire.",
-   "start": 44.046,
-   "end": 44.956
-  },
-  {
-   "text": "Cinq :",
-   "start": 45.891,
-   "end": 46.34
-  },
-  {
-   "text": "l'organisme,",
-   "start": 46.558,
-   "end": 47.25
-  },
-  {
-   "text": "tous",
-   "start": 47.505,
-   "end": 47.602
-  },
-  {
-   "text": "les",
-   "start": 47.602,
-   "end": 47.699
-  },
-  {
-   "text": "appareils",
-   "start": 47.699,
-   "end": 48.112
-  },
-  {
-   "text": "réunis :",
-   "start": 48.112,
-   "end": 48.536
-  },
-  {
-   "text": "nerveux,",
-   "start": 48.852,
-   "end": 49.301
-  },
-  {
-   "text": "respiratoire,",
-   "start": 49.689,
-   "end": 50.417
-  },
-  {
-   "text": "digestif,",
-   "start": 50.697,
-   "end": 51.352
-  },
-  {
-   "text": "urinaire…",
-   "start": 51.595,
-   "end": 52.129
-  },
-  {
-   "text": "Et",
-   "start": 52.458,
-   "end": 52.615
-  },
-  {
-   "text": "l'organisme,",
-   "start": 52.615,
-   "end": 53.331
-  },
-  {
-   "text": "c'est",
-   "start": 53.586,
-   "end": 53.72
-  },
-  {
-   "text": "toi !",
-   "start": 53.72,
-   "end": 54.072
-  },
-  {
-   "text": "Cellule,",
-   "start": 55.009,
-   "end": 55.573
-  },
-  {
-   "text": "tissu,",
-   "start": 55.757,
-   "end": 56.198
-  },
-  {
-   "text": "organe,",
-   "start": 56.578,
-   "end": 57.056
-  },
-  {
-   "text": "appareil,",
-   "start": 57.264,
-   "end": 57.779
-  },
-  {
-   "text": "organisme :",
-   "start": 57.975,
-   "end": 58.612
-  },
-  {
-   "text": "voilà",
-   "start": 58.931,
-   "end": 59.139
-  },
-  {
-   "text": "le",
-   "start": 59.139,
-   "end": 59.237
-  },
-  {
-   "text": "schéma",
-   "start": 59.237,
-   "end": 59.495
-  },
-  {
-   "text": "complet !",
-   "start": 59.495,
-   "end": 59.973
-  },
-  {
-   "text": "Prochaine",
-   "start": 60.303,
-   "end": 60.683
-  },
-  {
-   "text": "vidéo :",
-   "start": 60.683,
-   "end": 61.161
+   "text": "a",
+   "start": 11.959,
+   "end": 11.985
   },
   {
    "text": "la",
-   "start": 61.517,
-   "end": 61.602
+   "start": 11.985,
+   "end": 12.062
+  },
+  {
+   "text": "membrane.",
+   "start": 12.062,
+   "end": 12.681
+  },
+  {
+   "text": "À",
+   "start": 13.6,
+   "end": 13.755
+  },
+  {
+   "text": "l'intérieur,",
+   "start": 13.755,
+   "end": 14.489
+  },
+  {
+   "text": "le",
+   "start": 14.837,
+   "end": 14.914
+  },
+  {
+   "text": "cytoplasme,",
+   "start": 14.914,
+   "end": 15.675
+  },
+  {
+   "text": "avec",
+   "start": 15.92,
+   "end": 16.087
+  },
+  {
+   "text": "ses",
+   "start": 16.087,
+   "end": 16.203
+  },
+  {
+   "text": "mitochondries,",
+   "start": 16.203,
+   "end": 16.963
+  },
+  {
+   "text": "qui",
+   "start": 17.247,
+   "end": 17.363
+  },
+  {
+   "text": "fabriquent",
+   "start": 17.363,
+   "end": 17.749
+  },
+  {
+   "text": "l'énergie.",
+   "start": 17.75,
+   "end": 18.342
+  },
+  {
+   "text": "Et",
+   "start": 19.261,
+   "end": 19.415
+  },
+  {
+   "text": "au",
+   "start": 19.415,
+   "end": 19.48
+  },
+  {
+   "text": "centre,",
+   "start": 19.48,
+   "end": 19.97
+  },
+  {
+   "text": "le",
+   "start": 20.266,
+   "end": 20.33
+  },
+  {
+   "text": "noyau,",
+   "start": 20.33,
+   "end": 20.807
+  },
+  {
+   "text": "qui",
+   "start": 21.039,
+   "end": 21.155
+  },
+  {
+   "text": "garde",
+   "start": 21.155,
+   "end": 21.451
+  },
+  {
+   "text": "l'ADN.",
+   "start": 21.451,
+   "end": 22.109
+  },
+  {
+   "text": "Deux :",
+   "start": 23.074,
+   "end": 23.5
+  },
+  {
+   "text": "le",
+   "start": 23.873,
+   "end": 23.964
+  },
+  {
+   "text": "tissu,",
+   "start": 23.964,
+   "end": 24.466
+  },
+  {
+   "text": "des",
+   "start": 24.788,
+   "end": 24.878
+  },
+  {
+   "text": "cellules",
+   "start": 24.879,
+   "end": 25.214
+  },
+  {
+   "text": "semblables",
+   "start": 25.214,
+   "end": 25.755
+  },
+  {
+   "text": "qui",
+   "start": 25.755,
+   "end": 25.858
+  },
+  {
+   "text": "travaillent",
+   "start": 25.858,
+   "end": 26.232
+  },
+  {
+   "text": "ensemble.",
+   "start": 26.232,
+   "end": 26.85
+  },
+  {
+   "text": "L'épithélial",
+   "start": 27.751,
+   "end": 28.421
+  },
+  {
+   "text": "recouvre,",
+   "start": 28.421,
+   "end": 29.065
+  },
+  {
+   "text": "comme",
+   "start": 29.297,
+   "end": 29.452
+  },
+  {
+   "text": "la",
+   "start": 29.452,
+   "end": 29.555
+  },
+  {
+   "text": "peau.",
+   "start": 29.555,
+   "end": 29.89
+  },
+  {
+   "text": "Le",
+   "start": 30.794,
+   "end": 31.0
+  },
+  {
+   "text": "conjonctif",
+   "start": 31.0,
+   "end": 31.593
+  },
+  {
+   "text": "soutient,",
+   "start": 31.593,
+   "end": 32.121
+  },
+  {
+   "text": "grâce",
+   "start": 32.469,
+   "end": 32.727
+  },
+  {
+   "text": "à",
+   "start": 32.727,
+   "end": 32.779
+  },
+  {
+   "text": "ses",
+   "start": 32.779,
+   "end": 32.92
+  },
+  {
+   "text": "fibres.",
+   "start": 32.92,
+   "end": 33.423
+  },
+  {
+   "text": "Le",
+   "start": 34.342,
+   "end": 34.561
+  },
+  {
+   "text": "musculaire",
+   "start": 34.561,
+   "end": 35.116
+  },
+  {
+   "text": "se",
+   "start": 35.116,
+   "end": 35.219
+  },
+  {
+   "text": "contracte.",
+   "start": 35.219,
+   "end": 35.953
+  },
+  {
+   "text": "Et",
+   "start": 36.858,
+   "end": 37.0
+  },
+  {
+   "text": "le",
+   "start": 37.0,
+   "end": 37.09
+  },
+  {
+   "text": "nerveux",
+   "start": 37.09,
+   "end": 37.489
+  },
+  {
+   "text": "transmet",
+   "start": 37.489,
+   "end": 37.889
+  },
+  {
+   "text": "les",
+   "start": 37.889,
+   "end": 37.979
+  },
+  {
+   "text": "messages.",
+   "start": 37.979,
+   "end": 38.598
+  },
+  {
+   "text": "Trois :",
+   "start": 39.621,
+   "end": 39.969
+  },
+  {
+   "text": "l'organe,",
+   "start": 40.381,
+   "end": 40.987
+  },
+  {
+   "text": "plusieurs",
+   "start": 41.258,
+   "end": 41.618
+  },
+  {
+   "text": "tissus",
+   "start": 41.618,
+   "end": 41.941
+  },
+  {
+   "text": "réunis.",
+   "start": 41.941,
+   "end": 42.495
+  },
+  {
+   "text": "Regardons",
+   "start": 42.868,
+   "end": 43.423
+  },
+  {
+   "text": "la",
+   "start": 43.423,
+   "end": 43.526
+  },
+  {
+   "text": "paroi",
+   "start": 43.526,
+   "end": 43.822
+  },
+  {
+   "text": "du",
+   "start": 43.822,
+   "end": 43.938
+  },
+  {
+   "text": "cœur.",
+   "start": 43.938,
+   "end": 44.428
+  },
+  {
+   "text": "Dehors,",
+   "start": 45.348,
+   "end": 45.967
+  },
+  {
+   "text": "le",
+   "start": 46.379,
+   "end": 46.443
+  },
+  {
+   "text": "péricarde,",
+   "start": 46.443,
+   "end": 47.113
+  },
+  {
+   "text": "en",
+   "start": 47.449,
+   "end": 47.487
+  },
+  {
+   "text": "tissu",
+   "start": 47.487,
+   "end": 47.822
+  },
+  {
+   "text": "conjonctif.",
+   "start": 47.822,
+   "end": 48.673
+  },
+  {
+   "text": "Au",
+   "start": 49.632,
+   "end": 49.722
+  },
+  {
+   "text": "milieu,",
+   "start": 49.722,
+   "end": 50.199
+  },
+  {
+   "text": "le",
+   "start": 50.599,
+   "end": 50.663
+  },
+  {
+   "text": "myocarde,",
+   "start": 50.663,
+   "end": 51.243
+  },
+  {
+   "text": "un",
+   "start": 51.552,
+   "end": 51.604
+  },
+  {
+   "text": "muscle",
+   "start": 51.604,
+   "end": 51.939
+  },
+  {
+   "text": "épais.",
+   "start": 51.939,
+   "end": 52.313
+  },
+  {
+   "text": "Dedans,",
+   "start": 53.226,
+   "end": 53.742
+  },
+  {
+   "text": "l'endocarde,",
+   "start": 54.129,
+   "end": 54.824
+  },
+  {
+   "text": "un",
+   "start": 55.159,
+   "end": 55.185
+  },
+  {
+   "text": "épithélium",
+   "start": 55.185,
+   "end": 55.855
+  },
+  {
+   "text": "tout",
+   "start": 55.855,
+   "end": 55.984
+  },
+  {
+   "text": "lisse.",
+   "start": 55.984,
+   "end": 56.474
+  },
+  {
+   "text": "Et",
+   "start": 57.384,
+   "end": 57.526
+  },
+  {
+   "text": "des",
+   "start": 57.526,
+   "end": 57.642
+  },
+  {
+   "text": "nerfs",
+   "start": 57.642,
+   "end": 57.938
+  },
+  {
+   "text": "règlent",
+   "start": 57.938,
+   "end": 58.209
+  },
+  {
+   "text": "son",
+   "start": 58.209,
+   "end": 58.363
+  },
+  {
+   "text": "rythme.",
+   "start": 58.363,
+   "end": 58.853
+  },
+  {
+   "text": "Quatre :",
+   "start": 59.806,
+   "end": 60.244
+  },
+  {
+   "text": "l'appareil,",
+   "start": 60.541,
+   "end": 61.159
+  },
+  {
+   "text": "qu'on",
+   "start": 61.404,
+   "end": 61.507
+  },
+  {
+   "text": "appelle",
+   "start": 61.507,
+   "end": 61.803
+  },
+  {
+   "text": "aussi",
+   "start": 61.803,
+   "end": 62.035
+  },
+  {
+   "text": "système.",
+   "start": 62.035,
+   "end": 62.731
+  },
+  {
+   "text": "Le",
+   "start": 63.595,
+   "end": 63.724
+  },
+  {
+   "text": "cœur",
+   "start": 63.724,
+   "end": 63.995
+  },
+  {
+   "text": "pompe",
+   "start": 63.995,
+   "end": 64.227
+  },
+  {
+   "text": "le",
+   "start": 64.227,
+   "end": 64.342
+  },
+  {
+   "text": "sang.",
+   "start": 64.343,
+   "end": 64.678
+  },
+  {
+   "text": "Les",
+   "start": 65.644,
+   "end": 65.76
+  },
+  {
+   "text": "artères,",
+   "start": 65.76,
+   "end": 66.378
+  },
+  {
+   "text": "à",
+   "start": 66.701,
+   "end": 66.714
+  },
+  {
+   "text": "la",
+   "start": 66.714,
+   "end": 66.804
+  },
+  {
+   "text": "paroi",
+   "start": 66.804,
+   "end": 67.139
+  },
+  {
+   "text": "épaisse,",
+   "start": 67.139,
+   "end": 67.68
+  },
+  {
+   "text": "l'emmènent",
+   "start": 67.989,
+   "end": 68.337
+  },
+  {
+   "text": "vers",
+   "start": 68.337,
+   "end": 68.479
+  },
+  {
+   "text": "le",
+   "start": 68.479,
+   "end": 68.582
+  },
+  {
+   "text": "corps.",
+   "start": 68.582,
+   "end": 69.033
+  },
+  {
+   "text": "Les",
+   "start": 69.942,
+   "end": 70.174
+  },
+  {
+   "text": "veines,",
+   "start": 70.174,
+   "end": 70.6
+  },
+  {
+   "text": "plus",
+   "start": 70.819,
+   "end": 70.973
+  },
+  {
+   "text": "fines,",
+   "start": 70.973,
+   "end": 71.386
+  },
+  {
+   "text": "le",
+   "start": 71.708,
+   "end": 71.785
+  },
+  {
+   "text": "ramènent",
+   "start": 71.785,
+   "end": 72.107
+  },
+  {
+   "text": "au",
+   "start": 72.107,
+   "end": 72.159
+  },
+  {
+   "text": "cœur.",
+   "start": 72.159,
+   "end": 72.623
+  },
+  {
+   "text": "Ensemble,",
+   "start": 73.439,
+   "end": 74.083
+  },
+  {
+   "text": "c'est",
+   "start": 74.341,
+   "end": 74.47
+  },
+  {
+   "text": "l'appareil",
+   "start": 74.47,
+   "end": 74.921
+  },
+  {
+   "text": "cardiovasculaire.",
+   "start": 74.921,
+   "end": 75.913
+  },
+  {
+   "text": "Cinq :",
+   "start": 76.882,
+   "end": 77.385
+  },
+  {
+   "text": "l'organisme,",
+   "start": 77.681,
+   "end": 78.442
+  },
+  {
+   "text": "tous",
+   "start": 78.712,
+   "end": 78.815
+  },
+  {
+   "text": "les",
+   "start": 78.815,
+   "end": 78.918
+  },
+  {
+   "text": "appareils",
+   "start": 78.918,
+   "end": 79.357
+  },
+  {
+   "text": "réunis.",
+   "start": 79.357,
+   "end": 79.898
+  },
+  {
+   "text": "Le",
+   "start": 80.701,
+   "end": 80.894
+  },
+  {
+   "text": "système",
+   "start": 80.894,
+   "end": 81.281
+  },
+  {
+   "text": "nerveux,",
+   "start": 81.281,
+   "end": 81.757
+  },
+  {
+   "text": "avec",
+   "start": 82.054,
+   "end": 82.299
+  },
+  {
+   "text": "le",
+   "start": 82.299,
+   "end": 82.402
+  },
+  {
+   "text": "cerveau",
+   "start": 82.402,
+   "end": 82.775
+  },
+  {
+   "text": "et",
+   "start": 82.776,
+   "end": 82.814
+  },
+  {
+   "text": "la",
+   "start": 82.814,
+   "end": 82.917
+  },
+  {
+   "text": "moelle.",
+   "start": 82.917,
+   "end": 83.381
+  },
+  {
+   "text": "Le",
+   "start": 84.349,
+   "end": 84.465
+  },
+  {
+   "text": "respiratoire,",
+   "start": 84.465,
+   "end": 85.341
+  },
+  {
+   "text": "avec",
+   "start": 85.651,
+   "end": 85.857
+  },
+  {
+   "text": "les",
+   "start": 85.857,
+   "end": 85.947
+  },
+  {
+   "text": "poumons.",
+   "start": 85.947,
+   "end": 86.372
+  },
+  {
+   "text": "Le",
+   "start": 87.306,
+   "end": 87.474
+  },
+  {
+   "text": "digestif,",
+   "start": 87.474,
+   "end": 88.273
+  },
+  {
+   "text": "de",
+   "start": 88.531,
+   "end": 88.608
+  },
+  {
+   "text": "l'estomac",
+   "start": 88.608,
+   "end": 89.098
+  },
+  {
+   "text": "jusqu'à",
+   "start": 89.098,
+   "end": 89.394
+  },
+  {
+   "text": "l'intestin.",
+   "start": 89.394,
+   "end": 90.064
+  },
+  {
+   "text": "L'urinaire,",
+   "start": 91.013,
+   "end": 91.67
+  },
+  {
+   "text": "avec",
+   "start": 91.967,
+   "end": 92.16
+  },
+  {
+   "text": "les",
+   "start": 92.16,
+   "end": 92.25
+  },
+  {
+   "text": "reins",
+   "start": 92.25,
+   "end": 92.443
+  },
+  {
+   "text": "et",
+   "start": 92.444,
+   "end": 92.469
+  },
+  {
+   "text": "la",
+   "start": 92.469,
+   "end": 92.572
+  },
+  {
+   "text": "vessie.",
+   "start": 92.572,
+   "end": 93.062
+  },
+  {
+   "text": "Et",
+   "start": 93.88,
+   "end": 94.048
+  },
+  {
+   "text": "l'organisme,",
+   "start": 94.048,
+   "end": 94.808
+  },
+  {
+   "text": "c'est",
+   "start": 95.078,
+   "end": 95.207
+  },
+  {
+   "text": "toi !",
+   "start": 95.207,
+   "end": 95.568
+  },
+  {
+   "text": "Cellule,",
+   "start": 96.531,
+   "end": 97.118
+  },
+  {
+   "text": "tissu,",
+   "start": 97.318,
+   "end": 97.768
+  },
+  {
+   "text": "organe,",
+   "start": 98.231,
+   "end": 98.706
+  },
+  {
+   "text": "appareil,",
+   "start": 98.956,
+   "end": 99.468
+  },
+  {
+   "text": "organisme :",
+   "start": 99.793,
+   "end": 100.443
+  },
+  {
+   "text": "voilà",
+   "start": 100.868,
+   "end": 101.106
+  },
+  {
+   "text": "les",
+   "start": 101.106,
+   "end": 101.231
+  },
+  {
+   "text": "cinq",
+   "start": 101.231,
+   "end": 101.468
+  },
+  {
+   "text": "niveaux.",
+   "start": 101.468,
+   "end": 101.88
+  },
+  {
+   "text": "Prochaine",
+   "start": 102.243,
+   "end": 102.618
+  },
+  {
+   "text": "vidéo :",
+   "start": 102.618,
+   "end": 103.081
+  },
+  {
+   "text": "la",
+   "start": 103.468,
+   "end": 103.543
   },
   {
    "text": "cellule.",
-   "start": 61.602,
-   "end": 62.166
+   "start": 103.543,
+   "end": 104.118
   }
  ]
 }

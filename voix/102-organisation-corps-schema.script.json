@@ -1,37 +1,9 @@
 [
- {
-  "id": "intro",
-  "rate": "+4%",
-  "text": "Trente-sept mille milliards de cellules… rangées en cinq niveaux. Voici le schéma à connaître. On le lit ensemble ?"
- },
- {
-  "id": "cellule",
-  "rate": "+3%",
-  "text": "Un : la cellule, la plus petite unité vivante. Une membrane autour, du cytoplasme avec ses mitochondries, qui font l'énergie, et un noyau qui garde l'ADN."
- },
- {
-  "id": "tissu",
-  "rate": "+3%",
-  "text": "Deux : le tissu, des cellules semblables. Il en existe quatre : l'épithélial, qui recouvre, le conjonctif, qui soutient, le musculaire, qui se contracte, et le nerveux, qui transmet."
- },
- {
-  "id": "organe",
-  "rate": "+3%",
-  "text": "Trois : l'organe, plusieurs tissus réunis. Le péricarde enveloppe le cœur, le myocarde est son muscle, l'endocarde tapisse l'intérieur, et des nerfs règlent son rythme."
- },
- {
-  "id": "appareil",
-  "rate": "+3%",
-  "text": "Quatre : l'appareil, qu'on appelle aussi système. Le cœur, les artères et les veines forment l'appareil cardiovasculaire."
- },
- {
-  "id": "organisme",
-  "rate": "+3%",
-  "text": "Cinq : l'organisme, tous les appareils réunis : nerveux, respiratoire, digestif, urinaire… Et l'organisme, c'est toi !"
- },
- {
-  "id": "fin",
-  "rate": "+2%",
-  "text": "Cellule, tissu, organe, appareil, organisme : voilà le schéma complet ! Prochaine vidéo : la cellule."
- }
+ {"id": "intro", "rate": "+2%", "text": "Trente-sept mille milliards de cellules… rangées en cinq niveaux. Voici le schéma à connaître. On le lit ensemble ?"},
+ {"id": "cellule", "rate": "-3%", "text": "Un : la cellule, la plus petite unité vivante. [pause 0.5] Autour d'elle, il y a la membrane. [pause 0.5] À l'intérieur, le cytoplasme, avec ses mitochondries, qui fabriquent l'énergie. [pause 0.5] Et au centre, le noyau, qui garde l'ADN."},
+ {"id": "tissu", "rate": "-3%", "text": "Deux : le tissu, des cellules semblables qui travaillent ensemble. [pause 0.5] L'épithélial recouvre, comme la peau. [pause 0.5] Le conjonctif soutient, grâce à ses fibres. [pause 0.5] Le musculaire se contracte. [pause 0.5] Et le nerveux transmet les messages."},
+ {"id": "organe", "rate": "-3%", "text": "Trois : l'organe, plusieurs tissus réunis. Regardons la paroi du cœur. [pause 0.5] Dehors, le péricarde, en tissu conjonctif. [pause 0.5] Au milieu, le myocarde, un muscle épais. [pause 0.5] Dedans, l'endocarde, un épithélium tout lisse. [pause 0.5] Et des nerfs règlent son rythme."},
+ {"id": "appareil", "rate": "-3%", "text": "Quatre : l'appareil, qu'on appelle aussi système. [pause 0.4] Le cœur pompe le sang. [pause 0.5] Les artères, à la paroi épaisse, l'emmènent vers le corps. [pause 0.5] Les veines, plus fines, le ramènent au cœur. [pause 0.4] Ensemble, c'est l'appareil cardiovasculaire."},
+ {"id": "organisme", "rate": "-3%", "text": "Cinq : l'organisme, tous les appareils réunis. [pause 0.4] Le système nerveux, avec le cerveau et la moelle. [pause 0.5] Le respiratoire, avec les poumons. [pause 0.5] Le digestif, de l'estomac jusqu'à l'intestin. [pause 0.5] L'urinaire, avec les reins et la vessie. [pause 0.4] Et l'organisme, c'est toi !"},
+ {"id": "fin", "rate": "+0%", "text": "Cellule, tissu, organe, appareil, organisme : voilà les cinq niveaux. Prochaine vidéo : la cellule."}
 ]

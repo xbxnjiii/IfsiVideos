@@ -69,8 +69,7 @@ export const PixelEpisode = <Id extends string>({tl, ids, scenes, mascot, voice,
  * Mascotte type des vidéos pixel : en haut à gauche, jamais pixelisée ; un petit saut à chaque scène (clé `keys[i]`),
  * une réaction au mot (`cuts`), puis elle sort en courant avant la dernière image (boucle).
  */
-export const pixelMascot = (starts: number[], endStart: number, first: {at: number; key: Beat['key']}, keys: Beat['key'][], cuts: {at: number; key: Beat['key']}[] = []): Beat[] => {
-	const P = {x: 170, y: 540, size: 250};
+export const pixelMascot = (starts: number[], endStart: number, first: {at: number; key: Beat['key']}, keys: Beat['key'][], cuts: {at: number; key: Beat['key']}[] = [], P: {x: number; y: number; size: number} = {x: 170, y: 540, size: 250}): Beat[] => {
 	const beats: Beat[] = [{at: first.at, via: 'pop', key: first.key, ...P}];
 	starts.forEach((st, i) => beats.push({at: st + 8, via: 'hop', dur: 18, key: keys[i % keys.length], ...P}));
 	for (const c of cuts) beats.push({at: c.at, via: 'cut', key: c.key, ...P});

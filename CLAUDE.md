@@ -820,7 +820,21 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   `pixelcell.tsx`), 4 tissus vivants en vignettes (`drawTissues` : cils, fibres, contraction, influx), cœur qui bat + paroi
   en coupe (`drawHeart`), silhouette (`drawBody('cardio')` : artères / veines où avancent les globules, puis
   `drawBody('organs')` : cerveau + moelle, poumons qui respirent, cœur, digestif, reins + vessie, « C'EST TOI ! ») ; fin =
-  l'entonnoir rempli au mot, boucle. Voix gratuite inchangée. **Kit anatomie pixel** : `src/brand/pixelanat.tsx`
+  l'entonnoir rempli au mot, boucle. Voix gratuite inchangée.
+  **v3 (29 novembre 2026)**, demandée : « tout doit ressembler à ce qui existe en vrai, détaille plus ; ça va trop vite ;
+  les traits vers le texte sont mal placés ». Voix gratuite refaite plus lente (−3 %, `[pause 0.5]` entre les structures,
+  ≈ 108 s : au-delà des 45 – 60 s des directives, proposer une série si besoin). Plus de zoom sur des pixels : chaque
+  structure a son **gros plan dessiné à sa taille** (`src/brand/pixelbody.tsx`, couleurs de manuel / coupes colorées :
+  épiderme en couches sur membrane basale + anses capillaires, conjonctif lâche (collagène, élastiques, fibroblastes,
+  adipocytes, macrophage), muscle strié qui se contracte, neurone myélinisé (nœuds de Ranvier, influx), cœur de face
+  (aorte + 3 branches, tronc pulmonaire, caves, coronaires dans la graisse), paroi du cœur en coupe (péricarde fibreux /
+  séreux, épicarde, myocarde ramifié à disques intercalaires, endocarde, nerfs), artère / veine en coupe + valvule,
+  silhouette aux vrais trajets vasculaires, organisme, systèmes nerveux / respiratoire / digestif / urinaire).
+  Kit dans `pixelanat.tsx` : `ShotScene` (plans au mot, fondu tramé ou cercle de scanner `iris`, masque `lit`, zoom et HUD
+  sur la même image quantifiée), `callout` (boîte posée **à côté** de la structure, trait jusqu'au bord le plus proche),
+  formes `spline`, `organ` / `organPoly` (contour, reflet, ombre), `path`, `along`, `blit`. Mascotte en bas à gauche
+  (`pixelMascot` prend une position), à droite sur la fin. Piège : les temps d'un `ShotScene` doivent être dans l'ordre
+  (« l'organisme » 2e occurrence : `at(scène, mot, 2)`). **Kit anatomie pixel** : `src/brand/pixelanat.tsx`
   (`AnatStep` : au mot, caméra sur la structure, masque, une légende `bigLabel` à la fois ; `camAt`, `toScreen`, `mixHex`,
   `dimHex`) et `src/brand/pixelcell.tsx` (`drawCell`, `CELL_P`, `CELL_C`).
   **Kit des schémas annotés : `src/brand/schema.tsx`** (sorti de la n° 102) : `Ann` (légende : `ax/ay` structure, `tx/ty`
