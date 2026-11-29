@@ -188,9 +188,9 @@ export const Arteriel: React.FC = () => {
 	const keys: CamK[] = [
 		WIDE_B,
 		{at: INVERSE + 14, x: AP[0], y: AP[1], s: 7, dur: 16},
-		{at: PIED - 8, x: LEG_B + 150, y: 370, s: 1.15, dur: 14},
+		{at: PIED - 8, x: LEG_B + 146, y: 362, s: 0.78, dur: 14},
 		{at: PLAIE - 6, x: B(LEG.toeUlcer)[0] - 10, y: LEG.toeUlcer[1] - 8, s: 4.2, dur: 14},
-		{at: ORTEILS - 14, x: LEG_B + 160, y: 380, s: 1.3, dur: 12},
+		{at: ORTEILS - 14, x: LEG_B + 196, y: 392, s: 1.25, dur: 12},
 		{at: MAL - 8, x: LEG_B + 215, y: 200, s: 0.55, dur: 16},
 	];
 	const lift = (f: number) => ramp(f, LEVEE - 8, LEVEE + 8);
@@ -298,11 +298,10 @@ export const Bande: React.FC = () => {
 /* ═══════════════════════════════ L'IPS ═══════════════════════════════ */
 /** Petit bras avec son brassard (pixels écran). */
 const arm = (g: Px, x: number, y: number) => {
-	for (let i = 0; i < 56; i++) g.rect(x + i, y + 2 - Math.round(i * 0.06), 1, 12, i < 46 ? '#E8AE8A' : '#F3C6A4');
-	g.rect(x, y + 2, 56, 1, '#D49372');
-	g.rect(x + 14, y - 1, 16, 18, LPI.blue);
-	g.box(x + 14, y - 1, 16, 18, LPI.navy);
-	g.line(x + 22, y - 1, x + 22, y - 9, LPI.navy);
+	for (let i = 0; i < 50; i++) g.rect(x + i, y + 2 - Math.round(i * 0.06), 1, 12, i < 40 ? '#E8AE8A' : '#F3C6A4');
+	g.rect(x, y + 2, 50, 1, '#D49372');
+	g.rect(x + 10, y - 1, 14, 18, LPI.blue);
+	g.box(x + 10, y - 1, 14, 18, LPI.navy);
 };
 
 export const Ips: React.FC = () => {
@@ -321,14 +320,14 @@ export const Ips: React.FC = () => {
 					pxCounter(g, 3, TOTAL);
 					if (f >= IPS) banner(g, 'IPS', 40, PX.text);
 					if (f >= CHEVILLE) {
-						g.rect(14, 72, 152, 74, PX.panel);
-						g.box(14, 72, 152, 74, PX.text);
-						g.textS('PRESSION', 58, 80, PX.text);
-						g.textS('À LA CHEVILLE', 38, 92, PX.pink);
+						g.rect(52, 72, 124, 74, PX.panel);
+						g.box(52, 72, 124, 74, PX.text);
+						g.textS('PRESSION', 82, 80, PX.text);
+						g.textS('À LA CHEVILLE', 62, 92, PX.pink);
 						if (f >= BRAS) {
-							g.rect(26, 106, 128, 2, PX.text);
-							g.textS('AU BRAS', 90, 118, LPI.sky);
-							arm(g, 24, 116);
+							g.rect(60, 106, 108, 2, PX.text);
+							g.textS('AU BRAS', 112, 118, LPI.sky);
+							arm(g, 56, 116);
 						}
 					}
 					// sonde Doppler sur le pied : ondes
