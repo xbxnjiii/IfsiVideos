@@ -937,6 +937,12 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   brassard (IPS). Planche de réglage : composition `Planche-PixelCam` (props {world: 'in' | 'out' | 'legs', x, y, s, st}).
   Bandeaux pixel à y 36 (à y 64 ils passaient sous la mascotte). **Pour les prochaines vidéos pixel : un vrai organe en
   coupe par sujet (pas la même coupe de peau générique) et une caméra qui plonge au mot.**
+  **Accroche v2 de la n° 80 (le foie)** en pixel « vrai zoom » (30 novembre 2026, seule l'accroche, voix gardée) :
+  `src/brand/pixelliver.tsx` (torse dehors ; foie, vésicule, estomac, côtes ; lobules hexagonaux avec veine centrale et
+  espaces portes ; travées d'hépatocytes, globules, enzymes en couleur ASAT rose / ALAT bleu / gamma-GT vert / PAL orange,
+  cellules abîmées qui les laissent filer). Retour : « pixel ne veut pas dire pas fluide » → `PixelFull` prop **`fluid`**
+  (animation et caméra à 30 i/s au lieu de 12) + mouvements de caméra plus longs (24 – 28 images) : **à utiliser pour les
+  prochaines vidéos pixel**.
 
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 

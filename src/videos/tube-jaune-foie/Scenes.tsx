@@ -46,18 +46,19 @@ export const Hook: React.FC = () => {
 	const TU = at('intro', 'tu');
 	const keys: CamK[] = [
 		{at: 0, x: 0, y: 44, s: 0.54},
-		{at: SOUFFRE, x: -40, y: 36, s: 1.05, dur: 18},
-		{at: SILENCE + 2, x: LOBULE[0], y: LOBULE[1], s: 3.2, dur: 18},
-		{at: DANS, x: LOBULE[0], y: LOBULE[1], s: 9, dur: 16},
-		{at: QUATRE - 8, x: CORD_PT[0], y: CORD_PT[1], s: 30, dur: 16},
-		{at: BIEN - 4, x: -40, y: 36, s: 1.05, dur: 16},
+		{at: SOUFFRE - 2, x: -40, y: 36, s: 1.05, dur: 26},
+		{at: SILENCE - 4, x: LOBULE[0], y: LOBULE[1], s: 3.2, dur: 28},
+		{at: DANS - 4, x: LOBULE[0], y: LOBULE[1], s: 9, dur: 24},
+		{at: QUATRE - 14, x: CORD_PT[0], y: CORD_PT[1], s: 30, dur: 24},
+		{at: BIEN - 8, x: -40, y: 36, s: 1.05, dur: 26},
 	];
-	const reveal = (f: number) => ramp(f, SOUFFRE - 2, SOUFFRE + 10);
+	const reveal = (f: number) => ramp(f, SOUFFRE - 4, SOUFFRE + 14);
 	const leak = (f: number) => ramp(f, ALERTE - 6, ALERTE + 14);
 	return (
 		<AbsoluteFill>
 			<PixelFull
 				scan={false}
+				fluid
 				hud={(g, f) => {
 					const c = camAt(keys, f);
 					if (f < SOUFFRE + 12) pxBubble(g, 'LE TUBE JAUNE', 'ET LE FOIE ?', Infinity, 30, 13);
@@ -67,7 +68,7 @@ export const Hook: React.FC = () => {
 					// réticule sur le foie (dehors)
 					if (f < SOUFFRE) {
 						const [rx, ry] = toScreen(c, ...LIVER_PT.spot);
-						const r = 10 + 2 * Math.sin(f * 0.5);
+						const r = 10 + 2 * Math.sin(f * 0.25);
 						g.ring(rx, ry, r, PX.pink);
 						for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) g.line(rx + dx * (r - 4), ry + dy * (r - 4), rx + dx * (r + 4), ry + dy * (r + 4), PX.pink);
 					}
@@ -83,7 +84,7 @@ export const Hook: React.FC = () => {
 						});
 					// le tube jaune qui se remplit d'enzymes
 					if (f >= DANS && f < BIEN - 4) {
-						const k = ramp(f, DANS, DANS + 6);
+						const k = ramp(f, DANS, DANS + 12);
 						const x = 146 + Math.round((1 - k) * 40);
 						g.rect(x, 96, 22, 10, '#E2B007');
 						g.box(x, 96, 22, 10, PX.panel);
@@ -96,7 +97,7 @@ export const Hook: React.FC = () => {
 						for (let i = 0; i < n; i++) g.rect(x + 4 + ((i * 7) % 13), 118 + ((i * 11) % 20), 2, 2, ENZ_LIST[i % 4][1]);
 						if (k >= 1) g.textS('TUBE', x - 2, 180, PX.text), g.textS('JAUNE', x - 6, 190, '#F5D76E');
 					}
-					if (f >= ALERTE && f < BIEN - 4 && Math.floor(f / 5) % 2 === 0) banner(g, 'ALERTE', 236, PX.pink);
+					if (f >= ALERTE && f < BIEN - 4 && Math.floor(f / 8) % 2 === 0) banner(g, 'ALERTE', 236, PX.pink);
 					// avant la jaunisse : l'œil n'est pas encore jaune
 					if (f >= BIEN && f < TU - 4) {
 						g.rect(24, 226, 140, 40, PX.panel);

@@ -224,9 +224,10 @@ export const PixelScreen: React.FC<{draw: (g: Px, f: number) => void; x?: number
  * Écran pixel plein cadre (format « 8bit », sans fenêtre autour) : toile `w` × `h` logiques agrandie × `scale` sans
  * lissage. `zoom` = poussée de caméra (s ≥ 1) vers le point logique (x, y) : les pixels grossissent, toujours nets.
  */
-export const PixelFull: React.FC<{draw: (g: Px, f: number) => void; hud?: (g: Px, f: number) => void; w?: number; h?: number; scale?: number; zoom?: {s: number; x: number; y: number}; scan?: boolean}> = ({draw, hud, w = 180, h = 320, scale = 6, zoom, scan = true}) => {
+export const PixelFull: React.FC<{draw: (g: Px, f: number) => void; hud?: (g: Px, f: number) => void; w?: number; h?: number; scale?: number; zoom?: {s: number; x: number; y: number}; scan?: boolean; fluid?: boolean}> = ({draw, hud, w = 180, h = 320, scale = 6, zoom, scan = true, fluid = false}) => {
 	const frame = useCurrentFrame();
-	const f = px12(frame);
+	// `fluid` : animation à 30 i/s (caméra et mouvements fluides) ; sinon 12 i/s, saccadé voulu
+	const f = fluid ? frame : px12(frame);
 	const ref = useRef<HTMLCanvasElement>(null);
 	const hudRef = useRef<HTMLCanvasElement>(null);
 	const [handle] = useState(() => delayRender('police pixel'));
