@@ -86,6 +86,12 @@ export const mix = (a: string, b: string, k: number) => {
 	return r;
 };
 
+/** 0 → 1 entre a et b, adouci. */
+export const smoothstep = (a: number, b: number, x: number) => {
+	const t = Math.max(0, Math.min(1, (x - a) / (b - a)));
+	return t * t * (3 - 2 * t);
+};
+
 /* ═══════════════════════════════ bruit ═══════════════════════════════ */
 /** Hachage entier → [0, 1). */
 export const hash = (x: number, y: number, s = 0) => {

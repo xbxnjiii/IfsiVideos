@@ -10,38 +10,122 @@ import {interpolate, useCurrentFrame} from 'remotion';
 import {Live} from '../../brand/bold';
 import {PillIcon} from '../../brand/icons';
 import {BileDuct, BoneIcon, LiverCells} from '../../brand/labart';
-import {IconDot, LabFin, LabHook, LabNotion, NextTitle} from '../../brand/labshort';
+import {IconDot, LabFin, LabNotion, NextTitle} from '../../brand/labshort';
 import {FattyLiverIcon} from '../../brand/liver';
 import {LPI} from '../../brand/theme';
 import {CAP} from '../../brand/tubes';
 import {clamp} from '../../brand/ui';
+import {AbsoluteFill} from 'remotion';
+import {Note} from '../../brand/bold';
+import {PixelFull, PX, pxBubble, pxCounter, pxTag} from '../../brand/pixel';
+import {camAt, CamK, shadeInto, shadeReveal, toScreen} from '../../brand/pixelcam';
+import {CORD_PT, ENZ, LIVER_PT, LOBULE, liverInside, torsoOutside} from '../../brand/pixelliver';
+import {banner, label, NOTE_Y, ramp} from '../../brand/pixelshow';
+import {Sfx} from '../../brand/Sfx';
 import {at} from './timeline';
 
 const S = {cap: CAP.gel, label: 'LE TUBE JAUNE · LE FOIE', total: 4};
 
+/*
+ * Accroche v2 (30 novembre 2026, demandée : « avec le nouveau style, un gros zoom sur le foie avec les enzymes ») :
+ * monde pixel + caméra (`pixelcam.tsx`, `pixelliver.tsx`). Image 0 : le torse, bulle « LE TUBE JAUNE · LE FOIE ? »,
+ * réticule sous les côtes à droite ; « souffre » : le scanner ouvre sur le foie ; « silence » : plongée sur les lobules ;
+ * « tube jaune » : le tube apparaît ; « quatre enzymes » : très gros plan sur les cellules, les 4 enzymes en couleur ;
+ * « l'alerte » : des cellules s'abîment, les enzymes filent dans le sang et remplissent le tube, ALERTE ; « avant la
+ * jaunisse » : on recule, l'œil n'est pas encore jaune ; « tu sais les lire ? ». L'ancienne accroche est dans git.
+ */
+const ENZ_LIST: [string, string][] = [['ASAT', ENZ.asat], ['ALAT', ENZ.alat], ['GAMMA-GT', ENZ.ggt], ['PAL', ENZ.pal]];
+
 export const Hook: React.FC = () => {
+	const SOUFFRE = at('intro', 'souffre');
 	const SILENCE = at('intro', 'silence.');
+	const DANS = at('intro', 'dans');
 	const QUATRE = at('intro', 'quatre');
 	const ALERTE = at('intro', "l'alerte,");
-	const JAUN = at('intro', 'jaunisse.');
-	const LIRE = at('intro', 'lire');
+	const BIEN = at('intro', 'bien');
+	const TU = at('intro', 'tu');
+	const keys: CamK[] = [
+		{at: 0, x: 0, y: 44, s: 0.54},
+		{at: SOUFFRE, x: -40, y: 36, s: 1.05, dur: 18},
+		{at: SILENCE + 2, x: LOBULE[0], y: LOBULE[1], s: 3.2, dur: 18},
+		{at: DANS, x: LOBULE[0], y: LOBULE[1], s: 9, dur: 16},
+		{at: QUATRE - 8, x: CORD_PT[0], y: CORD_PT[1], s: 30, dur: 16},
+		{at: BIEN - 4, x: -40, y: 36, s: 1.05, dur: 16},
+	];
+	const reveal = (f: number) => ramp(f, SOUFFRE - 2, SOUFFRE + 10);
+	const leak = (f: number) => ramp(f, ALERTE - 6, ALERTE + 14);
 	return (
-		<LabHook
-			series={S}
-			title={'Le *foie*\ndans le tube *jaune*'}
-			art={<Live render={(f) => <div style={{transform: `scale(${1 + 0.04 * Math.sin(f / 8)})`}}><IconDot size={330}><FattyLiverIcon size={250} /></IconDot></div>} />}
-			chips={[
-				{label: 'ASAT', at: QUATRE},
-				{label: 'ALAT', at: QUATRE + 5, tone: LPI.pink},
-				{label: 'gamma-GT', at: QUATRE + 10},
-				{label: 'PAL', at: QUATRE + 15, tone: LPI.pink},
-			]}
-			notes={[
-				{text: "l'alerte avant la jaunisse", at: JAUN - 8},
-				{text: 'tu sais les lire ?', at: LIRE - 6},
-			]}
-			punches={[SILENCE + 1, QUATRE + 1, ALERTE + 1, JAUN + 1]}
-		/>
+		<AbsoluteFill>
+			<PixelFull
+				scan={false}
+				hud={(g, f) => {
+					const c = camAt(keys, f);
+					if (f < SOUFFRE + 12) pxBubble(g, 'LE TUBE JAUNE', 'ET LE FOIE ?', Infinity, 30, 13);
+					else if (f >= TU - 4) pxBubble(g, '4 ENZYMES', 'TU SAIS LES LIRE ?', Infinity, 30, 13);
+					else pxTag(g, 'LE FOIE');
+					pxCounter(g, 0, 4);
+					// réticule sur le foie (dehors)
+					if (f < SOUFFRE) {
+						const [rx, ry] = toScreen(c, ...LIVER_PT.spot);
+						const r = 10 + 2 * Math.sin(f * 0.5);
+						g.ring(rx, ry, r, PX.pink);
+						for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) g.line(rx + dx * (r - 4), ry + dy * (r - 4), rx + dx * (r + 4), ry + dy * (r + 4), PX.pink);
+					}
+					if (f >= SILENCE - 4 && f < DANS) label(g, f, SILENCE - 4, DANS, 'EN SILENCE', 90, 250, ...toScreen(c, -20, 60), PX.pink);
+					// les 4 enzymes
+					if (f >= QUATRE && f < BIEN - 4)
+						ENZ_LIST.forEach(([name, col], i) => {
+							if (f < QUATRE + i * 5) return;
+							const y = 32 + i * 13;
+							g.rect(116, y - 2, 62, 12, PX.panel);
+							g.rect(119, y + 1, 6, 6, col);
+							g.textS(name.length > 6 ? 'GGT' : name, 129, y, PX.text);
+						});
+					// le tube jaune qui se remplit d'enzymes
+					if (f >= DANS && f < BIEN - 4) {
+						const k = ramp(f, DANS, DANS + 6);
+						const x = 146 + Math.round((1 - k) * 40);
+						g.rect(x, 96, 22, 10, '#E2B007');
+						g.box(x, 96, 22, 10, PX.panel);
+						g.rect(x + 2, 106, 18, 70, '#EEF3FA');
+						g.box(x + 2, 106, 18, 70, PX.panel);
+						g.rect(x + 3, 140, 16, 8, '#F4F0E0'); // gel
+						g.rect(x + 3, 148, 16, 27, '#8E1B2E'); // caillot
+						g.rect(x + 3, 116, 16, 24, '#F3D98A'); // sérum
+						const n = Math.round(28 * leak(f));
+						for (let i = 0; i < n; i++) g.rect(x + 4 + ((i * 7) % 13), 118 + ((i * 11) % 20), 2, 2, ENZ_LIST[i % 4][1]);
+						if (k >= 1) g.textS('TUBE', x - 2, 180, PX.text), g.textS('JAUNE', x - 6, 190, '#F5D76E');
+					}
+					if (f >= ALERTE && f < BIEN - 4 && Math.floor(f / 5) % 2 === 0) banner(g, 'ALERTE', 236, PX.pink);
+					// avant la jaunisse : l'œil n'est pas encore jaune
+					if (f >= BIEN && f < TU - 4) {
+						g.rect(24, 226, 140, 40, PX.panel);
+						g.box(24, 226, 140, 40, PX.text);
+						for (let y = -6; y <= 6; y++) for (let x = -12; x <= 12; x++) if ((x / 12) ** 2 + (y / 6) ** 2 <= 1) g.set(44 + x, 246 + y, Math.hypot(x, y) < 4.5 ? (Math.hypot(x, y) < 2 ? '#1E2638' : '#4E7AC7') : '#FFFFFF');
+						g.textS('PAS ENCORE', 66, 236, PX.text);
+						g.textS('JAUNE', 66, 248, '#F5D76E');
+					}
+				}}
+				draw={(g, f) => {
+					const c = camAt(keys, f);
+					const inside = liverInside({f, s: c.s, flow: f * 0.8, enzymes: ramp(f, QUATRE - 4, QUATRE + 6), damage: leak(f)});
+					if (f < SOUFFRE - 2) return shadeInto(g, c, torsoOutside());
+					const [px, py] = toScreen(c, ...LIVER_PT.spot);
+					shadeReveal(g, c, torsoOutside(), inside, reveal(f), px, py);
+				}}
+			/>
+			<Note at={SOUFFRE - 2} to={QUATRE - 4} y={NOTE_Y} size={48}>
+				le foie souffre en silence
+			</Note>
+			<Note at={QUATRE - 2} to={BIEN - 4} y={NOTE_Y} size={46} tone={LPI.pink}>
+				4 enzymes donnent l'alerte
+			</Note>
+			<Note at={BIEN - 2} y={NOTE_Y} size={48}>
+				bien avant la jaunisse
+			</Note>
+			<Sfx name="whoosh" at={SOUFFRE - 2} volume={0.18} />
+			<Sfx name="whoosh" at={QUATRE - 8} volume={0.15} />
+		</AbsoluteFill>
 	);
 };
 
