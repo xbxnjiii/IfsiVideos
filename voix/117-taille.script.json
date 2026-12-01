@@ -1,0 +1,8 @@
+[
+ {"id": "intro", "rate": "+2%", "text": "Le matin, il mesure un mètre soixante-quinze. Le soir, un mètre soixante-quatorze ! Il a vraiment rétréci ? Oui : dans la journée, les disques de sa colonne se tassent."},
+ {"id": "toise", "rate": "+0%", "text": "Un : on mesure sous une toise fixée au mur. Le patient est pieds nus, et sans rien sur la tête."},
+ {"id": "position", "rate": "+0%", "text": "Deux : les talons joints contre le mur, puis les fesses, les omoplates, et l'arrière de la tête. Et il regarde bien droit devant lui."},
+ {"id": "curseur", "rate": "+0%", "text": "Trois : tu descends le curseur jusqu'au sommet du crâne, en écrasant un peu les cheveux. Puis tu lis le chiffre, les yeux à sa hauteur."},
+ {"id": "alite", "rate": "+0%", "text": "Quatre : il ne peut pas se lever ? On le mesure allongé, ou on estime sa taille avec la hauteur entre le talon et le genou."},
+ {"id": "fin", "rate": "+0%", "text": "Une taille juste, c'est un IMC juste. Et l'IMC, c'est la prochaine vidéo."}
+]

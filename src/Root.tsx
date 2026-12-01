@@ -234,6 +234,10 @@ import {Pam, PamProps} from './videos/pam/Pam';
 import {TL as PAM_TL} from './videos/pam/timeline';
 import {Poids, PoidsProps} from './videos/poids/Poids';
 import {TL as POIDS_TL} from './videos/poids/timeline';
+import {Taille, TailleProps} from './videos/taille/Taille';
+import {TL as TAILLE_TL} from './videos/taille/timeline';
+import {Imc, ImcProps} from './videos/imc/Imc';
+import {TL as IMC_TL} from './videos/imc/timeline';
 
 // Format vertical 9:16 pour TikTok / Reels / Shorts.
 const W = 1080;
@@ -1390,6 +1394,26 @@ export const RemotionRoot: React.FC = () => (
 			width={W}
 			height={H}
 			defaultProps={{voice: true, sfx: true} satisfies PoidsProps}
+		/>
+		{/* 117 · Taille */}
+		<Composition
+			id="Taille"
+			component={Taille}
+			durationInFrames={TAILLE_TL.total}
+			fps={TAILLE_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies TailleProps}
+		/>
+		{/* 118 · IMC */}
+		<Composition
+			id="IMC"
+			component={Imc}
+			durationInFrames={IMC_TL.total}
+			fps={IMC_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies ImcProps}
 		/>
 		{/* contrôle : toutes les images d'une catégorie de la mascotte (cat = expressions, symptomes…) */}
 		<Composition

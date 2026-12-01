@@ -1,0 +1,698 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 52.094,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.05,
+   "end": 8.628
+  },
+  {
+   "id": "calcul",
+   "start": 9.552,
+   "end": 18.715
+  },
+  {
+   "id": "normes",
+   "start": 19.654,
+   "end": 31.654
+  },
+  {
+   "id": "age",
+   "start": 32.612,
+   "end": 38.662
+  },
+  {
+   "id": "limites",
+   "start": 39.618,
+   "end": 46.668
+  },
+  {
+   "id": "fin",
+   "start": 47.645,
+   "end": 51.745
+  }
+ ],
+ "words": [
+  {
+   "text": "Quatre-vingt-dix",
+   "start": 0.05,
+   "end": 0.674
+  },
+  {
+   "text": "kilos,",
+   "start": 0.674,
+   "end": 1.054
+  },
+  {
+   "text": "c'est",
+   "start": 1.336,
+   "end": 1.447
+  },
+  {
+   "text": "trop ?",
+   "start": 1.447,
+   "end": 1.814
+  },
+  {
+   "text": "Ça",
+   "start": 2.157,
+   "end": 2.328
+  },
+  {
+   "text": "dépend !",
+   "start": 2.328,
+   "end": 2.782
+  },
+  {
+   "text": "Pour",
+   "start": 3.162,
+   "end": 3.309
+  },
+  {
+   "text": "lui,",
+   "start": 3.309,
+   "end": 3.554
+  },
+  {
+   "text": "c'est",
+   "start": 3.873,
+   "end": 4.007
+  },
+  {
+   "text": "trop…",
+   "start": 4.007,
+   "end": 4.338
+  },
+  {
+   "text": "pour",
+   "start": 4.522,
+   "end": 4.694
+  },
+  {
+   "text": "lui,",
+   "start": 4.694,
+   "end": 4.939
+  },
+  {
+   "text": "c'est",
+   "start": 5.159,
+   "end": 5.27
+  },
+  {
+   "text": "normal.",
+   "start": 5.27,
+   "end": 5.833
+  },
+  {
+   "text": "Tout",
+   "start": 6.177,
+   "end": 6.324
+  },
+  {
+   "text": "se",
+   "start": 6.324,
+   "end": 6.483
+  },
+  {
+   "text": "joue",
+   "start": 6.483,
+   "end": 6.63
+  },
+  {
+   "text": "dans",
+   "start": 6.63,
+   "end": 6.741
+  },
+  {
+   "text": "un",
+   "start": 6.741,
+   "end": 6.9
+  },
+  {
+   "text": "seul",
+   "start": 6.9,
+   "end": 7.072
+  },
+  {
+   "text": "calcul :",
+   "start": 7.072,
+   "end": 7.66
+  },
+  {
+   "text": "l'IMC.",
+   "start": 7.991,
+   "end": 8.628
+  },
+  {
+   "text": "Un :",
+   "start": 9.552,
+   "end": 9.877
+  },
+  {
+   "text": "le",
+   "start": 10.252,
+   "end": 10.327
+  },
+  {
+   "text": "calcul.",
+   "start": 10.327,
+   "end": 10.977
+  },
+  {
+   "text": "Le",
+   "start": 11.365,
+   "end": 11.515
+  },
+  {
+   "text": "poids",
+   "start": 11.515,
+   "end": 11.715
+  },
+  {
+   "text": "en",
+   "start": 11.715,
+   "end": 11.802
+  },
+  {
+   "text": "kilos,",
+   "start": 11.802,
+   "end": 12.227
+  },
+  {
+   "text": "divisé",
+   "start": 12.552,
+   "end": 12.902
+  },
+  {
+   "text": "par",
+   "start": 12.902,
+   "end": 13.04
+  },
+  {
+   "text": "la",
+   "start": 13.04,
+   "end": 13.127
+  },
+  {
+   "text": "taille",
+   "start": 13.127,
+   "end": 13.34
+  },
+  {
+   "text": "en",
+   "start": 13.34,
+   "end": 13.415
+  },
+  {
+   "text": "mètres,",
+   "start": 13.415,
+   "end": 13.79
+  },
+  {
+   "text": "au",
+   "start": 14.015,
+   "end": 14.052
+  },
+  {
+   "text": "carré.",
+   "start": 14.052,
+   "end": 14.515
+  },
+  {
+   "text": "Soixante-dix",
+   "start": 14.852,
+   "end": 15.402
+  },
+  {
+   "text": "kilos,",
+   "start": 15.402,
+   "end": 15.815
+  },
+  {
+   "text": "un",
+   "start": 16.177,
+   "end": 16.277
+  },
+  {
+   "text": "mètre",
+   "start": 16.277,
+   "end": 16.577
+  },
+  {
+   "text": "soixante-quinze :",
+   "start": 16.577,
+   "end": 17.327
+  },
+  {
+   "text": "ça",
+   "start": 17.577,
+   "end": 17.715
+  },
+  {
+   "text": "fait",
+   "start": 17.715,
+   "end": 17.827
+  },
+  {
+   "text": "environ",
+   "start": 17.827,
+   "end": 18.19
+  },
+  {
+   "text": "vingt-trois.",
+   "start": 18.19,
+   "end": 18.715
+  },
+  {
+   "text": "Deux :",
+   "start": 19.654,
+   "end": 20.066
+  },
+  {
+   "text": "les",
+   "start": 20.416,
+   "end": 20.504
+  },
+  {
+   "text": "repères",
+   "start": 20.504,
+   "end": 20.904
+  },
+  {
+   "text": "chez",
+   "start": 20.904,
+   "end": 21.017
+  },
+  {
+   "text": "l'adulte.",
+   "start": 21.017,
+   "end": 21.654
+  },
+  {
+   "text": "Sous",
+   "start": 21.991,
+   "end": 22.229
+  },
+  {
+   "text": "dix-huit",
+   "start": 22.229,
+   "end": 22.616
+  },
+  {
+   "text": "et",
+   "start": 22.616,
+   "end": 22.666
+  },
+  {
+   "text": "demi,",
+   "start": 22.666,
+   "end": 23.054
+  },
+  {
+   "text": "c'est",
+   "start": 23.366,
+   "end": 23.491
+  },
+  {
+   "text": "la",
+   "start": 23.491,
+   "end": 23.579
+  },
+  {
+   "text": "maigreur.",
+   "start": 23.579,
+   "end": 24.142
+  },
+  {
+   "text": "De",
+   "start": 24.479,
+   "end": 24.679
+  },
+  {
+   "text": "dix-huit",
+   "start": 24.679,
+   "end": 25.054
+  },
+  {
+   "text": "et",
+   "start": 25.054,
+   "end": 25.091
+  },
+  {
+   "text": "demi",
+   "start": 25.091,
+   "end": 25.341
+  },
+  {
+   "text": "à",
+   "start": 25.341,
+   "end": 25.379
+  },
+  {
+   "text": "vingt-cinq,",
+   "start": 25.379,
+   "end": 25.979
+  },
+  {
+   "text": "c'est",
+   "start": 26.229,
+   "end": 26.354
+  },
+  {
+   "text": "normal.",
+   "start": 26.354,
+   "end": 26.929
+  },
+  {
+   "text": "De",
+   "start": 27.267,
+   "end": 27.466
+  },
+  {
+   "text": "vingt-cinq",
+   "start": 27.466,
+   "end": 27.866
+  },
+  {
+   "text": "à",
+   "start": 27.866,
+   "end": 27.916
+  },
+  {
+   "text": "trente,",
+   "start": 27.916,
+   "end": 28.379
+  },
+  {
+   "text": "le",
+   "start": 28.654,
+   "end": 28.729
+  },
+  {
+   "text": "surpoids.",
+   "start": 28.729,
+   "end": 29.291
+  },
+  {
+   "text": "Et",
+   "start": 29.691,
+   "end": 29.791
+  },
+  {
+   "text": "au-dessus",
+   "start": 29.791,
+   "end": 30.116
+  },
+  {
+   "text": "de",
+   "start": 30.116,
+   "end": 30.229
+  },
+  {
+   "text": "trente,",
+   "start": 30.229,
+   "end": 30.691
+  },
+  {
+   "text": "l'obésité.",
+   "start": 30.966,
+   "end": 31.654
+  },
+  {
+   "text": "Trois :",
+   "start": 32.612,
+   "end": 32.999
+  },
+  {
+   "text": "après",
+   "start": 33.287,
+   "end": 33.612
+  },
+  {
+   "text": "soixante-dix",
+   "start": 33.612,
+   "end": 34.112
+  },
+  {
+   "text": "ans,",
+   "start": 34.112,
+   "end": 34.399
+  },
+  {
+   "text": "attention.",
+   "start": 34.649,
+   "end": 35.312
+  },
+  {
+   "text": "Un",
+   "start": 35.649,
+   "end": 35.812
+  },
+  {
+   "text": "IMC",
+   "start": 35.812,
+   "end": 36.187
+  },
+  {
+   "text": "sous",
+   "start": 36.187,
+   "end": 36.337
+  },
+  {
+   "text": "vingt-deux,",
+   "start": 36.337,
+   "end": 36.799
+  },
+  {
+   "text": "c'est",
+   "start": 37.124,
+   "end": 37.237
+  },
+  {
+   "text": "déjà",
+   "start": 37.237,
+   "end": 37.487
+  },
+  {
+   "text": "un",
+   "start": 37.487,
+   "end": 37.562
+  },
+  {
+   "text": "signe",
+   "start": 37.562,
+   "end": 37.837
+  },
+  {
+   "text": "de",
+   "start": 37.837,
+   "end": 37.937
+  },
+  {
+   "text": "dénutrition.",
+   "start": 37.937,
+   "end": 38.662
+  },
+  {
+   "text": "Quatre :",
+   "start": 39.618,
+   "end": 40.068
+  },
+  {
+   "text": "l'IMC",
+   "start": 40.468,
+   "end": 40.868
+  },
+  {
+   "text": "ne",
+   "start": 40.868,
+   "end": 40.956
+  },
+  {
+   "text": "voit",
+   "start": 40.956,
+   "end": 41.093
+  },
+  {
+   "text": "pas",
+   "start": 41.093,
+   "end": 41.218
+  },
+  {
+   "text": "tout.",
+   "start": 41.218,
+   "end": 41.53
+  },
+  {
+   "text": "Un",
+   "start": 41.88,
+   "end": 42.068
+  },
+  {
+   "text": "sportif",
+   "start": 42.068,
+   "end": 42.543
+  },
+  {
+   "text": "très",
+   "start": 42.543,
+   "end": 42.718
+  },
+  {
+   "text": "musclé",
+   "start": 42.718,
+   "end": 43.155
+  },
+  {
+   "text": "peut",
+   "start": 43.155,
+   "end": 43.305
+  },
+  {
+   "text": "sembler",
+   "start": 43.305,
+   "end": 43.618
+  },
+  {
+   "text": "en",
+   "start": 43.618,
+   "end": 43.68
+  },
+  {
+   "text": "surpoids.",
+   "start": 43.68,
+   "end": 44.23
+  },
+  {
+   "text": "Et",
+   "start": 44.568,
+   "end": 44.706
+  },
+  {
+   "text": "des",
+   "start": 44.706,
+   "end": 44.818
+  },
+  {
+   "text": "œdèmes",
+   "start": 44.818,
+   "end": 45.13
+  },
+  {
+   "text": "ajoutent",
+   "start": 45.13,
+   "end": 45.393
+  },
+  {
+   "text": "de",
+   "start": 45.393,
+   "end": 45.518
+  },
+  {
+   "text": "l'eau,",
+   "start": 45.518,
+   "end": 45.78
+  },
+  {
+   "text": "pas",
+   "start": 46.081,
+   "end": 46.193
+  },
+  {
+   "text": "du",
+   "start": 46.193,
+   "end": 46.293
+  },
+  {
+   "text": "gras.",
+   "start": 46.293,
+   "end": 46.668
+  },
+  {
+   "text": "Le",
+   "start": 47.645,
+   "end": 47.783
+  },
+  {
+   "text": "poids,",
+   "start": 47.783,
+   "end": 48.108
+  },
+  {
+   "text": "la",
+   "start": 48.42,
+   "end": 48.52
+  },
+  {
+   "text": "taille,",
+   "start": 48.52,
+   "end": 48.895
+  },
+  {
+   "text": "un",
+   "start": 49.108,
+   "end": 49.158
+  },
+  {
+   "text": "calcul :",
+   "start": 49.158,
+   "end": 49.708
+  },
+  {
+   "text": "et",
+   "start": 50.108,
+   "end": 50.133
+  },
+  {
+   "text": "tu",
+   "start": 50.133,
+   "end": 50.27
+  },
+  {
+   "text": "sais",
+   "start": 50.27,
+   "end": 50.42
+  },
+  {
+   "text": "si",
+   "start": 50.42,
+   "end": 50.558
+  },
+  {
+   "text": "le",
+   "start": 50.558,
+   "end": 50.633
+  },
+  {
+   "text": "poids",
+   "start": 50.633,
+   "end": 50.783
+  },
+  {
+   "text": "de",
+   "start": 50.783,
+   "end": 50.883
+  },
+  {
+   "text": "ton",
+   "start": 50.883,
+   "end": 51.008
+  },
+  {
+   "text": "patient",
+   "start": 51.008,
+   "end": 51.308
+  },
+  {
+   "text": "va",
+   "start": 51.321,
+   "end": 51.42
+  },
+  {
+   "text": "bien.",
+   "start": 51.42,
+   "end": 51.745
+  }
+ ]
+}

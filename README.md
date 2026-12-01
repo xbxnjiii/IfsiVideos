@@ -127,6 +127,8 @@ pas de logiciel de montage, pas de banque d'images.
 | 114 | Les plaies 10/10 (pixel 8-bit) : le score de Braden (fin de série) ; voix Laura | `Score-Braden` | [voix/114-score-braden.script.json](voix/114-score-braden.script.json) | — |
 | 115 | La pression artérielle moyenne (PAM) : accroche « le piège du calcul » (120/80 → pas 100 mais 93), définition, pourquoi (diastole ≈ 2/3), calcul, seuil 65 ; format pixel plein cadre, voix gratuite | `PAM` | [voix/115-pam.script.json](voix/115-pam.script.json) | — |
 | 116 | Bien peser un patient : accroche « le piège de la balance » (lundi 70, mardi 72 kg), même balance, même moment, même tenue, noter et comparer ; format pixel plein cadre, voix gratuite | `Poids` | [voix/116-poids.script.json](voix/116-poids.script.json) | — |
+| 117 | Bien mesurer la taille : accroche « le matin / le soir » (175 → 174 cm, disques qui se tassent), toise, position (4 points), curseur, patient alité (talon-genou) ; format pixel, voix gratuite | `Taille` | [voix/117-taille.script.json](voix/117-taille.script.json) | — |
+| 118 | L'IMC : accroche « 90 kg, c'est trop ? » (1,70 m trop / 2,00 m normal), calcul, repères OMS, après 70 ans < 22, limites (muscles, œdèmes) ; format pixel, voix gratuite | `IMC` | [voix/118-imc.script.json](voix/118-imc.script.json) | — |
 
 ## Utilisation
 

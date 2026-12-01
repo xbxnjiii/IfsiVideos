@@ -232,6 +232,10 @@ import * as pam from '../../src/videos/pam/mascot';
 import * as pamTL from '../../src/videos/pam/timeline';
 import * as poids from '../../src/videos/poids/mascot';
 import * as poidsTL from '../../src/videos/poids/timeline';
+import * as taille from '../../src/videos/taille/mascot';
+import * as tailleTL from '../../src/videos/taille/timeline';
+import * as imc from '../../src/videos/imc/mascot';
+import * as imcTL from '../../src/videos/imc/timeline';
 
 const VIDEOS: Record<string, [typeof constantes.MASCOT, typeof constantesTL.TL]> = {
 	constantes: [constantes.MASCOT, constantesTL.TL],
@@ -349,6 +353,8 @@ const VIDEOS: Record<string, [typeof constantes.MASCOT, typeof constantesTL.TL]>
 	'score-braden': [scorebraden.MASCOT, scorebradenTL.TL],
 	'pam': [pam.MASCOT, pamTL.TL],
 	'poids': [poids.MASCOT, poidsTL.TL],
+	'taille': [taille.MASCOT, tailleTL.TL],
+	'imc': [imc.MASCOT, imcTL.TL],
 };
 const name = process.argv[2] ?? 'constantes';
 const [MASCOT, TL] = VIDEOS[name];

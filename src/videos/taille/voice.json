@@ -1,0 +1,708 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 45.158,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.05,
+   "end": 10.208
+  },
+  {
+   "id": "toise",
+   "start": 11.112,
+   "end": 16.374
+  },
+  {
+   "id": "position",
+   "start": 17.326,
+   "end": 24.438
+  },
+  {
+   "id": "curseur",
+   "start": 25.413,
+   "end": 31.951
+  },
+  {
+   "id": "alite",
+   "start": 32.898,
+   "end": 39.048
+  },
+  {
+   "id": "fin",
+   "start": 40.0,
+   "end": 44.812
+  }
+ ],
+ "words": [
+  {
+   "text": "Le",
+   "start": 0.05,
+   "end": 0.246
+  },
+  {
+   "text": "matin,",
+   "start": 0.246,
+   "end": 0.699
+  },
+  {
+   "text": "il",
+   "start": 1.054,
+   "end": 1.14
+  },
+  {
+   "text": "mesure",
+   "start": 1.14,
+   "end": 1.483
+  },
+  {
+   "text": "un",
+   "start": 1.483,
+   "end": 1.532
+  },
+  {
+   "text": "mètre",
+   "start": 1.532,
+   "end": 1.814
+  },
+  {
+   "text": "soixante-quinze.",
+   "start": 1.814,
+   "end": 2.66
+  },
+  {
+   "text": "Le",
+   "start": 2.991,
+   "end": 3.199
+  },
+  {
+   "text": "soir,",
+   "start": 3.199,
+   "end": 3.628
+  },
+  {
+   "text": "un",
+   "start": 3.935,
+   "end": 3.984
+  },
+  {
+   "text": "mètre",
+   "start": 3.984,
+   "end": 4.278
+  },
+  {
+   "text": "soixante-quatorze !",
+   "start": 4.278,
+   "end": 5.185
+  },
+  {
+   "text": "Il",
+   "start": 5.576,
+   "end": 5.686
+  },
+  {
+   "text": "a",
+   "start": 5.686,
+   "end": 5.723
+  },
+  {
+   "text": "vraiment",
+   "start": 5.723,
+   "end": 6.066
+  },
+  {
+   "text": "rétréci ?",
+   "start": 6.066,
+   "end": 6.703
+  },
+  {
+   "text": "Oui :",
+   "start": 7.047,
+   "end": 7.39
+  },
+  {
+   "text": "dans",
+   "start": 7.721,
+   "end": 7.806
+  },
+  {
+   "text": "la",
+   "start": 7.806,
+   "end": 7.88
+  },
+  {
+   "text": "journée,",
+   "start": 7.88,
+   "end": 8.333
+  },
+  {
+   "text": "les",
+   "start": 8.64,
+   "end": 8.725
+  },
+  {
+   "text": "disques",
+   "start": 8.726,
+   "end": 9.02
+  },
+  {
+   "text": "de",
+   "start": 9.02,
+   "end": 9.13
+  },
+  {
+   "text": "sa",
+   "start": 9.13,
+   "end": 9.24
+  },
+  {
+   "text": "colonne",
+   "start": 9.24,
+   "end": 9.571
+  },
+  {
+   "text": "se",
+   "start": 9.571,
+   "end": 9.706
+  },
+  {
+   "text": "tassent.",
+   "start": 9.706,
+   "end": 10.208
+  },
+  {
+   "text": "Un :",
+   "start": 11.112,
+   "end": 11.425
+  },
+  {
+   "text": "on",
+   "start": 11.812,
+   "end": 11.849
+  },
+  {
+   "text": "mesure",
+   "start": 11.849,
+   "end": 12.237
+  },
+  {
+   "text": "sous",
+   "start": 12.237,
+   "end": 12.337
+  },
+  {
+   "text": "une",
+   "start": 12.337,
+   "end": 12.512
+  },
+  {
+   "text": "toise",
+   "start": 12.512,
+   "end": 12.837
+  },
+  {
+   "text": "fixée",
+   "start": 12.837,
+   "end": 13.174
+  },
+  {
+   "text": "au",
+   "start": 13.174,
+   "end": 13.237
+  },
+  {
+   "text": "mur.",
+   "start": 13.237,
+   "end": 13.637
+  },
+  {
+   "text": "Le",
+   "start": 14.024,
+   "end": 14.137
+  },
+  {
+   "text": "patient",
+   "start": 14.137,
+   "end": 14.487
+  },
+  {
+   "text": "est",
+   "start": 14.487,
+   "end": 14.537
+  },
+  {
+   "text": "pieds",
+   "start": 14.537,
+   "end": 14.749
+  },
+  {
+   "text": "nus,",
+   "start": 14.749,
+   "end": 14.987
+  },
+  {
+   "text": "et",
+   "start": 15.274,
+   "end": 15.312
+  },
+  {
+   "text": "sans",
+   "start": 15.312,
+   "end": 15.462
+  },
+  {
+   "text": "rien",
+   "start": 15.462,
+   "end": 15.662
+  },
+  {
+   "text": "sur",
+   "start": 15.662,
+   "end": 15.799
+  },
+  {
+   "text": "la",
+   "start": 15.799,
+   "end": 15.899
+  },
+  {
+   "text": "tête.",
+   "start": 15.899,
+   "end": 16.374
+  },
+  {
+   "text": "Deux :",
+   "start": 17.326,
+   "end": 17.738
+  },
+  {
+   "text": "les",
+   "start": 18.163,
+   "end": 18.238
+  },
+  {
+   "text": "talons",
+   "start": 18.238,
+   "end": 18.463
+  },
+  {
+   "text": "joints",
+   "start": 18.463,
+   "end": 18.689
+  },
+  {
+   "text": "contre",
+   "start": 18.689,
+   "end": 18.951
+  },
+  {
+   "text": "le",
+   "start": 18.951,
+   "end": 19.064
+  },
+  {
+   "text": "mur,",
+   "start": 19.064,
+   "end": 19.401
+  },
+  {
+   "text": "puis",
+   "start": 19.626,
+   "end": 19.751
+  },
+  {
+   "text": "les",
+   "start": 19.751,
+   "end": 19.863
+  },
+  {
+   "text": "fesses,",
+   "start": 19.863,
+   "end": 20.338
+  },
+  {
+   "text": "les",
+   "start": 20.526,
+   "end": 20.613
+  },
+  {
+   "text": "omoplates,",
+   "start": 20.613,
+   "end": 21.226
+  },
+  {
+   "text": "et",
+   "start": 21.501,
+   "end": 21.526
+  },
+  {
+   "text": "l'arrière",
+   "start": 21.526,
+   "end": 21.838
+  },
+  {
+   "text": "de",
+   "start": 21.838,
+   "end": 21.926
+  },
+  {
+   "text": "la",
+   "start": 21.926,
+   "end": 22.026
+  },
+  {
+   "text": "tête.",
+   "start": 22.026,
+   "end": 22.489
+  },
+  {
+   "text": "Et",
+   "start": 22.826,
+   "end": 22.938
+  },
+  {
+   "text": "il",
+   "start": 22.938,
+   "end": 23.038
+  },
+  {
+   "text": "regarde",
+   "start": 23.038,
+   "end": 23.476
+  },
+  {
+   "text": "bien",
+   "start": 23.476,
+   "end": 23.663
+  },
+  {
+   "text": "droit",
+   "start": 23.663,
+   "end": 23.864
+  },
+  {
+   "text": "devant",
+   "start": 23.864,
+   "end": 24.114
+  },
+  {
+   "text": "lui.",
+   "start": 24.114,
+   "end": 24.438
+  },
+  {
+   "text": "Trois :",
+   "start": 25.413,
+   "end": 25.726
+  },
+  {
+   "text": "tu",
+   "start": 26.038,
+   "end": 26.163
+  },
+  {
+   "text": "descends",
+   "start": 26.163,
+   "end": 26.451
+  },
+  {
+   "text": "le",
+   "start": 26.451,
+   "end": 26.526
+  },
+  {
+   "text": "curseur",
+   "start": 26.526,
+   "end": 26.963
+  },
+  {
+   "text": "jusqu'au",
+   "start": 26.963,
+   "end": 27.213
+  },
+  {
+   "text": "sommet",
+   "start": 27.213,
+   "end": 27.438
+  },
+  {
+   "text": "du",
+   "start": 27.438,
+   "end": 27.538
+  },
+  {
+   "text": "crâne,",
+   "start": 27.538,
+   "end": 27.938
+  },
+  {
+   "text": "en",
+   "start": 28.251,
+   "end": 28.276
+  },
+  {
+   "text": "écrasant",
+   "start": 28.276,
+   "end": 28.738
+  },
+  {
+   "text": "un",
+   "start": 28.738,
+   "end": 28.776
+  },
+  {
+   "text": "peu",
+   "start": 28.776,
+   "end": 28.901
+  },
+  {
+   "text": "les",
+   "start": 28.901,
+   "end": 29.013
+  },
+  {
+   "text": "cheveux.",
+   "start": 29.013,
+   "end": 29.438
+  },
+  {
+   "text": "Puis",
+   "start": 29.838,
+   "end": 29.938
+  },
+  {
+   "text": "tu",
+   "start": 29.938,
+   "end": 30.063
+  },
+  {
+   "text": "lis",
+   "start": 30.063,
+   "end": 30.163
+  },
+  {
+   "text": "le",
+   "start": 30.163,
+   "end": 30.276
+  },
+  {
+   "text": "chiffre,",
+   "start": 30.276,
+   "end": 30.713
+  },
+  {
+   "text": "les",
+   "start": 30.976,
+   "end": 31.063
+  },
+  {
+   "text": "yeux",
+   "start": 31.063,
+   "end": 31.226
+  },
+  {
+   "text": "à",
+   "start": 31.226,
+   "end": 31.3
+  },
+  {
+   "text": "sa",
+   "start": 31.3,
+   "end": 31.451
+  },
+  {
+   "text": "hauteur.",
+   "start": 31.451,
+   "end": 31.951
+  },
+  {
+   "text": "Quatre :",
+   "start": 32.898,
+   "end": 33.335
+  },
+  {
+   "text": "il",
+   "start": 33.736,
+   "end": 33.798
+  },
+  {
+   "text": "ne",
+   "start": 33.798,
+   "end": 33.886
+  },
+  {
+   "text": "peut",
+   "start": 33.886,
+   "end": 34.011
+  },
+  {
+   "text": "pas",
+   "start": 34.011,
+   "end": 34.148
+  },
+  {
+   "text": "se",
+   "start": 34.148,
+   "end": 34.273
+  },
+  {
+   "text": "lever ?",
+   "start": 34.273,
+   "end": 34.66
+  },
+  {
+   "text": "On",
+   "start": 34.998,
+   "end": 35.136
+  },
+  {
+   "text": "le",
+   "start": 35.136,
+   "end": 35.223
+  },
+  {
+   "text": "mesure",
+   "start": 35.223,
+   "end": 35.523
+  },
+  {
+   "text": "allongé,",
+   "start": 35.523,
+   "end": 36.048
+  },
+  {
+   "text": "ou",
+   "start": 36.348,
+   "end": 36.423
+  },
+  {
+   "text": "on",
+   "start": 36.423,
+   "end": 36.473
+  },
+  {
+   "text": "estime",
+   "start": 36.473,
+   "end": 36.798
+  },
+  {
+   "text": "sa",
+   "start": 36.798,
+   "end": 36.935
+  },
+  {
+   "text": "taille",
+   "start": 36.935,
+   "end": 37.21
+  },
+  {
+   "text": "avec",
+   "start": 37.21,
+   "end": 37.41
+  },
+  {
+   "text": "la",
+   "start": 37.41,
+   "end": 37.498
+  },
+  {
+   "text": "hauteur",
+   "start": 37.498,
+   "end": 37.873
+  },
+  {
+   "text": "entre",
+   "start": 37.873,
+   "end": 38.06
+  },
+  {
+   "text": "le",
+   "start": 38.06,
+   "end": 38.148
+  },
+  {
+   "text": "talon",
+   "start": 38.148,
+   "end": 38.473
+  },
+  {
+   "text": "et",
+   "start": 38.473,
+   "end": 38.548
+  },
+  {
+   "text": "le",
+   "start": 38.548,
+   "end": 38.648
+  },
+  {
+   "text": "genou.",
+   "start": 38.648,
+   "end": 39.048
+  },
+  {
+   "text": "Une",
+   "start": 40.0,
+   "end": 40.2
+  },
+  {
+   "text": "taille",
+   "start": 40.2,
+   "end": 40.425
+  },
+  {
+   "text": "juste,",
+   "start": 40.425,
+   "end": 40.888
+  },
+  {
+   "text": "c'est",
+   "start": 41.113,
+   "end": 41.238
+  },
+  {
+   "text": "un",
+   "start": 41.238,
+   "end": 41.388
+  },
+  {
+   "text": "IMC",
+   "start": 41.388,
+   "end": 41.812
+  },
+  {
+   "text": "juste.",
+   "start": 41.812,
+   "end": 42.312
+  },
+  {
+   "text": "Et",
+   "start": 42.65,
+   "end": 42.812
+  },
+  {
+   "text": "l'IMC,",
+   "start": 42.812,
+   "end": 43.425
+  },
+  {
+   "text": "c'est",
+   "start": 43.75,
+   "end": 43.863
+  },
+  {
+   "text": "la",
+   "start": 43.863,
+   "end": 43.938
+  },
+  {
+   "text": "prochaine",
+   "start": 43.938,
+   "end": 44.338
+  },
+  {
+   "text": "vidéo.",
+   "start": 44.338,
+   "end": 44.812
+  }
+ ]
+}

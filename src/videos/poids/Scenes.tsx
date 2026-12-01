@@ -25,7 +25,7 @@ const TOTAL = 4;
 const WALL = '#EAF0F7';
 const FLOOR = '#CBD5E1';
 /** Chambre claire : mur, plinthe, carrelage. */
-const room = (g: Px, floorY = 246) => {
+export const room = (g: Px, floorY = 246) => {
 	g.rect(0, 0, 180, 320, WALL);
 	for (let x = 6; x < 180; x += 24) g.rect(x, 30, 1, floorY - 30, '#E1E8F1');
 	g.rect(0, floorY, 180, 320 - floorY, FLOOR);
@@ -34,21 +34,21 @@ const room = (g: Px, floorY = 246) => {
 	for (let y = floorY + 12; y < 320; y += 16) g.rect(0, y, 180, 1, '#BAC5D3');
 };
 
-type Outfit = 'jean' | 'barefoot' | 'gown';
+export type Outfit = 'jean' | 'barefoot' | 'gown';
 const SKIN = AC.skin;
 /** Personne debout de face (silhouette `inBody` réduite à `k`, pieds en bas) : jean + t-shirt + baskets, jean pieds nus, ou chemise d'hôpital. */
-const person = (g: Px, cx: number, top: number, k: number, outfit: Outfit) => {
+export const person = (g: Px, cx: number, top: number, k: number, outfit: Outfit, kx = k, hair = '#5A3A22') => {
 	const h = 252 * k;
 	for (let y = Math.floor(top); y <= top + h; y++)
-		for (let x = Math.floor(cx - 62 * k); x <= cx + 62 * k; x++) {
-			const lx = 90 + (x - cx) / k;
+		for (let x = Math.floor(cx - 62 * kx); x <= cx + 62 * kx; x++) {
+			const lx = 90 + (x - cx) / kx;
 			const ly = 34 + (y - top) / k;
 			if (!inBody(lx, ly)) continue;
 			const dx = Math.abs(lx - 90);
-			const edge = !inBody(lx - 1.2 / k, ly) || !inBody(lx + 1.2 / k, ly) || !inBody(lx, ly - 1.2 / k) || !inBody(lx, ly + 1.2 / k);
+			const edge = !inBody(lx - 1.2 / kx, ly) || !inBody(lx + 1.2 / kx, ly) || !inBody(lx, ly - 1.2 / k) || !inBody(lx, ly + 1.2 / k);
 			const arm = dx > 30 && ly > 86;
 			let c = SKIN;
-			if (ly < 40 || (ly < 54 && dx > 9.5) || (ly < 47 && dx > 5)) c = '#5A3A22'; // cheveux
+			if (ly < 40 || (ly < 54 && dx > 9.5) || (ly < 47 && dx > 5)) c = hair; // cheveux
 			else if (ly < 66) c = (Math.abs(dx - 4.5) < 1.3 && Math.abs(ly - 51) < 1.3) ? '#2D3A5A' : Math.abs(ly - 58) < 0.8 && dx < 3 ? '#B5544D' : SKIN;
 			else if (ly < 80) c = SKIN;
 			else if (outfit === 'gown') {
@@ -65,7 +65,7 @@ const person = (g: Px, cx: number, top: number, k: number, outfit: Outfit) => {
 };
 
 /** Balance colonne (vraies couleurs) : plateau au sol, colonne, écran en haut ; `tilt` = posée de travers. */
-const scale = (g: Px, x: number, y: number, w: number, tilt = 0) => {
+export const scale = (g: Px, x: number, y: number, w: number, tilt = 0) => {
 	for (let i = 0; i < w; i++) {
 		const dy = Math.round(((i - w / 2) / w) * tilt);
 		g.rect(x + i, y + dy, 1, 8, i === 0 || i === w - 1 ? '#7D8592' : '#D9DDE3');
@@ -73,19 +73,19 @@ const scale = (g: Px, x: number, y: number, w: number, tilt = 0) => {
 		g.rect(x + i, y + dy + 8, 1, 2, '#5F6672');
 	}
 };
-const column = (g: Px, x: number, y0: number, y1: number) => {
+export const column = (g: Px, x: number, y0: number, y1: number) => {
 	g.rect(x, y1, 5, y0 - y1, '#AEB5C0');
 	g.rect(x, y1, 1, y0 - y1, '#D9DDE3');
 };
 /** Écran de la balance (fond sombre, chiffres clairs) ; `hot` = rose (à surveiller). */
-const display = (g: Px, x: number, y: number, val: string, hot = false, unit = true) => {
+export const display = (g: Px, x: number, y: number, val: string, hot = false, unit = true) => {
 	const w = val.length * 16 + (unit ? 28 : 10);
 	g.rect(x - 2, y - 2, w + 4, 26, '#7D8592');
 	g.rect(x, y, w, 22, '#1C232B');
 	g.textS(val, x + 5, y + 4, hot ? PX.pink : '#B8F2C2', 16);
 	if (unit) g.textS('KG', x + 8 + val.length * 16, y + 11, hot ? PX.pink : '#B8F2C2');
 };
-const kg = (v: number) => v.toFixed(1).replace('.', ',');
+export const kg = (v: number) => v.toFixed(1).replace('.', ',');
 
 /** Scène type : la personne sur la balance colonne, l'écran en haut de la colonne. */
 const weigh = (g: Px, v: number | null, outfit: Outfit | null, hot = false, tilt = 0, drop = 0, px = 74) => {

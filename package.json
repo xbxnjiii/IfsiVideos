@@ -130,7 +130,9 @@
     "render:plaie-chronique-pixel": "remotion render Plaie-Chronique-Pixel out/113-plaie-chronique-pixel.mp4",
     "render:score-braden": "remotion render Score-Braden out/114-score-braden.mp4",
     "render:pam": "remotion render PAM out/115-pam.mp4",
-    "render:poids": "remotion render Poids out/116-poids.mp4"
+    "render:poids": "remotion render Poids out/116-poids.mp4",
+    "render:taille": "remotion render Taille out/117-taille.mp4",
+    "render:imc": "remotion render IMC out/118-imc.mp4"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.532",

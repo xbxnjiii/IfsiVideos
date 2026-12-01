@@ -1,0 +1,8 @@
+[
+ {"id": "intro", "rate": "+2%", "text": "Quatre-vingt-dix kilos, c'est trop ? Ça dépend ! Pour lui, c'est trop… pour lui, c'est normal. Tout se joue dans un seul calcul : l'IMC."},
+ {"id": "calcul", "rate": "+0%", "text": "Un : le calcul. Le poids en kilos, divisé par la taille en mètres, au carré. Soixante-dix kilos, un mètre soixante-quinze : ça fait environ vingt-trois."},
+ {"id": "normes", "rate": "+0%", "text": "Deux : les repères chez l'adulte. Sous dix-huit et demi, c'est la maigreur. De dix-huit et demi à vingt-cinq, c'est normal. De vingt-cinq à trente, le surpoids. Et au-dessus de trente, l'obésité."},
+ {"id": "age", "rate": "+0%", "text": "Trois : après soixante-dix ans, attention. Un IMC sous vingt-deux, c'est déjà un signe de dénutrition."},
+ {"id": "limites", "rate": "+0%", "text": "Quatre : l'IMC ne voit pas tout. Un sportif très musclé peut sembler en surpoids. Et des œdèmes ajoutent de l'eau, pas du gras."},
+ {"id": "fin", "rate": "+0%", "text": "Le poids, la taille, un calcul : et tu sais si le poids de ton patient va bien."}
+]

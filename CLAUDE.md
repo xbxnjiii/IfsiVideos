@@ -986,6 +986,22 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   Voix : « qui affiche zéro » entendu « affichez R » → « affiche bien zéro » ; « à {jeun|jun} » entendu « June » → « le
   ventre vide » ; « une vessie pleine » entendu « vaisselle » → « une grosse envie d'uriner ».
 
+- `Taille` (n° 117, ≈ 45 s) et `IMC` (n° 118, ≈ 52 s), format pixel plein cadre, voix gratuite d'abord, accroches
+  choisies par Claude (sources en tête de chaque `Scenes.tsx`). **Taille** : « Le matin, il mesure un mètre soixante-quinze.
+  Le soir, un mètre soixante-quatorze ! Il a vraiment rétréci ? Oui : … les disques de sa colonne se tassent. » (patient de
+  **profil** sous la toise, `profile` : silhouette spline dos au mur, chemise, casquette / baskets qui s'en vont ; loupe
+  sur 3 vertèbres dont les disques se tassent), 1 · toise murale, pieds nus, rien sur la tête, 2 · talons / fesses /
+  omoplates / tête contre le mur + regard droit, 3 · curseur jusqu'au sommet du crâne, lecture les yeux à sa hauteur,
+  4 · alité : mesuré allongé (ruban) ou estimé par la hauteur talon-genou (loupe, toise à coulisse), fin « IMC juste » +
+  prochaine vidéo l'IMC. Voix : « Il a rétréci ? » entendu « il arrêtrait-il » → « Il a vraiment rétréci ? ». **IMC** :
+  « Quatre-vingt-dix kilos, c'est trop ? Ça dépend ! Pour lui, c'est trop… pour lui, c'est normal. Tout se joue dans un seul
+  calcul : l'IMC. » (deux hommes de 90 kg : 1,70 m trapu / 2,00 m mince, `person` a maintenant `kx` (carrure) et
+  `hair`), 1 · calcul (70 / (1,75 × 1,75) = 22,9), 2 · repères OMS (jauge `imcGauge` + une silhouette par zone), 3 · après
+  70 ans < 22 = dénutrition (HAS 2021), 4 · limites (sportif « IMC 27 · muscles », œdèmes « de l'eau, pas du gras »), fin.
+  Voix : « où en est ton patient » entendu « ta passion » → « si le poids de ton patient va bien ». Les briques de la
+  pesée (`room`, `person`, `scale`, `column`, `display`, `kg`) sont exportées par `src/videos/poids/Scenes.tsx` et
+  reprises par ces deux vidéos.
+
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 
 - Connecteur ElevenLabs : voix `Laura` (`MmafIMKg28Wr0yMh8CEB`), modèle `eleven_v4` ; l'ancien flow `6O4tHaBowSG52722wkdC` n'est plus accessible
