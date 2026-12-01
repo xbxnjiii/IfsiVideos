@@ -61,6 +61,27 @@ export const shadeReveal = (g: Px, c: Cam, outside: Shade, inside: Shade, k: num
 	});
 };
 
+/**
+ * Passage « scan » : une ligne de scanner descend du haut vers le bas de l'écran (k 0 → 1) ; au-dessus, l'intérieur du
+ * corps, en dessous, l'extérieur. La ligne : un trait rose avec de petits repères blancs, un halo clair qui la suit
+ * (côté extérieur) et un léger reflet rose côté intérieur, pour un passage net et fini.
+ */
+export const shadeScan = (g: Px, c: Cam, outside: Shade, inside: Shade, k: number, line = '#EAA7C1', glow = '#C5D8F4') => {
+	if (k <= 0) return shadeInto(g, c, outside);
+	if (k >= 1) return shadeInto(g, c, inside);
+	const Y = k * (H + 16) - 8;
+	shadeInto(g, c, (x, y, sx, sy) => {
+		const d = sy - Y;
+		if (d < -1.5) {
+			const col = inside(x, y, sx, sy);
+			return d > -7 && dither(sx, sy, 0.35 * (1 + d / 7)) ? mix(col, line, 0.45) : col;
+		}
+		if (d <= 1.5) return sx % 12 === 0 ? '#FFFFFF' : line;
+		const col = outside(x, y, sx, sy);
+		return d < 10 && dither(sx, sy, 0.75 * (1 - d / 10)) ? mix(col, glow, 0.6) : col;
+	});
+};
+
 /* ═══════════════════════════════ tons ═══════════════════════════════ */
 /** Choisit un ton dans une rampe (du plus sombre au plus clair) avec une trame : v 0 → 1. */
 export const tone = (ramp: readonly string[], v: number, sx: number, sy: number) => {

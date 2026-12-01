@@ -948,6 +948,12 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   interventriculaire antérieure en coupe : paroi intima / média / adventice, plaque d'athérome qui grossit et rétrécit le
   passage, globules qui ralentissent, lipides en couleur LDL orange / HDL bleu / triglycérides jaune pâle) ; dehors, le
   torse `torsoOutside` de `pixelliver.tsx`. Mascotte de l'accroche en haut à gauche (comme les vidéos pixel).
+  Retour : « pas de bruit de fond au début ; passer dans le corps plus lentement, le torse 0,5 s puis un scan du haut vers
+  le bas pendant le zoom, quelque chose de bien fini » → **`shadeScan`** (`pixelcam.tsx` : ligne de scanner rose à repères
+  blancs qui descend, halo clair côté extérieur, reflet rose côté intérieur) : torse 15 images, scan 48 images avec la
+  caméra qui s'approche en même temps (52 images). Le « bruit de fond » = la respiration de Laura dans les blancs (≈ −34 dB)
+  + un whoosh posé dessus : whooshs retirés, **blancs de l'accroche coupés dans le wav** (porte de bruit : passages
+  < −29 dB de plus de 120 ms, 100 ms gardés autour des mots, rampes de 15 ms). À faire aussi sur les prochaines accroches.
 
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 

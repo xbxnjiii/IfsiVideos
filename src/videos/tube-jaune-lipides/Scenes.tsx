@@ -17,11 +17,10 @@ import {clamp} from '../../brand/ui';
 import {AbsoluteFill} from 'remotion';
 import {Note} from '../../brand/bold';
 import {PixelFull, PX, pxBubble, pxCounter, pxGauge, pxTag} from '../../brand/pixel';
-import {camAt, CamK, shadeInto, shadeReveal, toScreen} from '../../brand/pixelcam';
+import {camAt, CamK, shadeScan, toScreen} from '../../brand/pixelcam';
 import {HEART_PT, heartInside, LIPID, PLAQUE_PT} from '../../brand/pixelheart';
 import {torsoOutside} from '../../brand/pixelliver';
 import {label, NOTE_Y, ramp} from '../../brand/pixelshow';
-import {Sfx} from '../../brand/Sfx';
 import {at} from './timeline';
 
 const S = {cap: CAP.gel, label: 'LE TUBE JAUNE · LE CHOLESTÉROL', total: 4};
@@ -44,14 +43,17 @@ export const Hook: React.FC = () => {
 	const QUATRE = at('intro', 'quatre');
 	const TUBE = at('intro', 'tube');
 	const TU = at('intro', 'tu');
+	// le torse 0,5 s, puis le scan descend (1,6 s) pendant que la caméra s'approche du cœur
+	const SCAN = 15;
+	const SCAN_END = SCAN + 48;
 	const keys: CamK[] = [
 		{at: 0, x: 0, y: 44, s: 0.54},
-		{at: MAIS - 6, x: HEART_PT[0], y: HEART_PT[1], s: 1.5, dur: 26},
+		{at: SCAN, x: HEART_PT[0], y: HEART_PT[1], s: 1.5, dur: 52},
 		{at: ARTERES - 10, x: PLAQUE_PT[0], y: PLAQUE_PT[1], s: 6, dur: 26},
 		{at: QUATRE - 14, x: PLAQUE_PT[0], y: PLAQUE_PT[1], s: 22, dur: 26},
 		{at: TU - 10, x: HEART_PT[0], y: HEART_PT[1], s: 1.5, dur: 26},
 	];
-	const reveal = (f: number) => ramp(f, MAIS - 6, MAIS + 12);
+	const scan = (f: number) => ramp(f, SCAN, SCAN_END);
 	const plaque = (f: number) => 0.15 + 0.85 * ramp(f, ARTERES - 4, SILENCE + 24);
 	const fill = (f: number) => ramp(f, TUBE - 4, TUBE + 20);
 	return (
@@ -61,12 +63,12 @@ export const Hook: React.FC = () => {
 				fluid
 				hud={(g, f) => {
 					const c = camAt(keys, f);
-					if (f < MAIS + 12) pxBubble(g, 'LE TUBE JAUNE', 'LE CHOLESTÉROL ?', Infinity, 30, 13);
+					if (f < SCAN_END + 8) pxBubble(g, 'LE TUBE JAUNE', 'LE CHOLESTÉROL ?', Infinity, 30, 13);
 					else if (f >= TU - 4) pxBubble(g, '4 CHIFFRES', 'TU SAIS LES LIRE ?', Infinity, 30, 13);
 					else pxTag(g, 'LE CŒUR');
 					pxCounter(g, 0, 4);
 					// réticule sur le cœur (dehors)
-					if (f < MAIS - 6) {
+					if (f < SCAN) {
 						const [rx, ry] = toScreen(c, ...HEART_PT);
 						const r = 10 + 2 * Math.sin(f * 0.25);
 						g.ring(rx, ry, r, PX.pink);
@@ -109,9 +111,7 @@ export const Hook: React.FC = () => {
 					let ph = 0;
 					for (let k = 0; k < f; k += 1) ph += 0.5 * (1 - 0.6 * plaque(k));
 					const inside = heartInside({f, s: c.s, flow: ph, plaque: plaque(f), lipids: ramp(f, QUATRE - 6, QUATRE + 10), gap: 2.6 + 2 * plaque(f)});
-					if (f < MAIS - 6) return shadeInto(g, c, torsoOutside());
-					const [px, py] = toScreen(c, ...HEART_PT);
-					shadeReveal(g, c, torsoOutside(), inside, reveal(f), px, py);
+					shadeScan(g, c, torsoOutside(), inside, scan(f));
 				}}
 			/>
 			<Note at={MAIS - 2} to={QUATRE - 4} y={NOTE_Y} size={46}>
@@ -120,8 +120,6 @@ export const Hook: React.FC = () => {
 			<Note at={QUATRE - 2} y={NOTE_Y} size={46} tone={LPI.pink}>
 				4 chiffres le surveillent
 			</Note>
-			<Sfx name="whoosh" at={MAIS - 6} volume={0.18} />
-			<Sfx name="whoosh" at={QUATRE - 14} volume={0.15} />
 		</AbsoluteFill>
 	);
 };
