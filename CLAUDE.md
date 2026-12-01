@@ -973,6 +973,19 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   edge-tts : dans un conteneur neuf, ajouter le certificat du proxy (`/root/.ccr/ca-bundle.crt`) au fichier de
   `certifi` (edge-tts n'utilise pas `SSL_CERT_FILE`).
 
+- `Poids` (n° 116, ≈ 53 s, format pixel plein cadre, voix gratuite d'abord, sources en tête de `Scenes.tsx`) : **bien
+  peser un patient** (contenu choisi par le propriétaire : la pesée seulement, pas d'IMC ni de seuils). Accroche **« le piège
+  de la balance »** (choisie parmi 3) : « Lundi, il pèse soixante-dix kilos. Mardi, soixante-douze ! Il a vraiment grossi ?
+  Non : on l'a pesé habillé, après le repas, et sur une autre balance. » (image 0 : LUNDI / MARDI côte à côte, 70,0 / 72,0,
+  bulle « +2 KG EN 1 JOUR ? » barrée sur « Non », les 3 erreurs en lignes). 1 · même balance (à plat, zéro avant, « AUTRE
+  70,6 »), 2 · même moment (fenêtre au lever du soleil, 7 h, à jeun, WC ; l'écran monte avec le repas et la vessie),
+  3 · même tenue (jean + baskets 71,4 → pieds nus → chemise d'hôpital 70,0 → « +1,4 KG »), 4 · noter (feuille de
+  surveillance date / heure / kg, courbe qui saute, « PRÉVIENS LE MÉDECIN »), fin (les 3 « même » cochés, « BIEN PESÉ ! »),
+  boucle. Décor et objets en vraies couleurs (chambre claire, balance colonne, écran LCD). Briques locales `room`, `person`
+  (silhouette `inBody` habillée : `jean`, `barefoot`, `gown`), `scale`, `column`, `display`, `weigh`, `chip`, `clock`.
+  Voix : « qui affiche zéro » entendu « affichez R » → « affiche bien zéro » ; « à {jeun|jun} » entendu « June » → « le
+  ventre vide » ; « une vessie pleine » entendu « vaisselle » → « une grosse envie d'uriner ».
+
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 
 - Connecteur ElevenLabs : voix `Laura` (`MmafIMKg28Wr0yMh8CEB`), modèle `eleven_v4` ; l'ancien flow `6O4tHaBowSG52722wkdC` n'est plus accessible

@@ -1,0 +1,8 @@
+[
+ {"id": "intro", "rate": "+2%", "text": "Lundi, il pèse soixante-dix kilos. Mardi, soixante-douze ! Il a vraiment grossi ? Non : on l'a pesé habillé, après le repas, et sur une autre balance."},
+ {"id": "balance", "rate": "+0%", "text": "Un : toujours la même balance. Posée bien à plat, et qui affiche bien zéro avant qu'il monte dessus. Deux balances différentes ne donnent pas toujours le même chiffre."},
+ {"id": "moment", "rate": "+0%", "text": "Deux : toujours au même moment. Le matin, le ventre vide, après être allé aux toilettes. Un repas, ou une grosse envie d'uriner, ça se voit déjà sur la balance."},
+ {"id": "tenue", "rate": "+0%", "text": "Trois : toujours la même tenue. Sans chaussures, en vêtements légers. Un jean et des baskets, c'est déjà plus d'un kilo en plus."},
+ {"id": "noter", "rate": "+0%", "text": "Quatre : tu notes et tu compares. Le poids, la date et l'heure, dans le dossier. Et si le poids change vite, en plus ou en moins, tu préviens le médecin."},
+ {"id": "fin", "rate": "+0%", "text": "Même balance, même moment, même tenue : comme ça, ton chiffre veut vraiment dire quelque chose."}
+]

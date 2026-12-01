@@ -1,0 +1,778 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 52.862,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.086,
+   "end": 9.718
+  },
+  {
+   "id": "balance",
+   "start": 10.706,
+   "end": 18.731
+  },
+  {
+   "id": "moment",
+   "start": 19.678,
+   "end": 29.028
+  },
+  {
+   "id": "tenue",
+   "start": 30.009,
+   "end": 37.209
+  },
+  {
+   "id": "noter",
+   "start": 38.154,
+   "end": 46.392
+  },
+  {
+   "id": "fin",
+   "start": 47.394,
+   "end": 52.519
+  }
+ ],
+ "words": [
+  {
+   "text": "Lundi,",
+   "start": 0.086,
+   "end": 0.576
+  },
+  {
+   "text": "il",
+   "start": 0.858,
+   "end": 0.98
+  },
+  {
+   "text": "pèse",
+   "start": 0.98,
+   "end": 1.274
+  },
+  {
+   "text": "soixante-dix",
+   "start": 1.274,
+   "end": 1.728
+  },
+  {
+   "text": "kilos.",
+   "start": 1.728,
+   "end": 2.132
+  },
+  {
+   "text": "Mardi,",
+   "start": 2.512,
+   "end": 3.027
+  },
+  {
+   "text": "soixante-douze !",
+   "start": 3.382,
+   "end": 4.191
+  },
+  {
+   "text": "Il",
+   "start": 4.534,
+   "end": 4.681
+  },
+  {
+   "text": "a",
+   "start": 4.681,
+   "end": 4.718
+  },
+  {
+   "text": "vraiment",
+   "start": 4.718,
+   "end": 5.024
+  },
+  {
+   "text": "grossi ?",
+   "start": 5.024,
+   "end": 5.551
+  },
+  {
+   "text": "Non :",
+   "start": 5.895,
+   "end": 6.25
+  },
+  {
+   "text": "on",
+   "start": 6.483,
+   "end": 6.507
+  },
+  {
+   "text": "l'a",
+   "start": 6.507,
+   "end": 6.605
+  },
+  {
+   "text": "pesé",
+   "start": 6.605,
+   "end": 6.863
+  },
+  {
+   "text": "habillé,",
+   "start": 6.863,
+   "end": 7.377
+  },
+  {
+   "text": "après",
+   "start": 7.61,
+   "end": 7.855
+  },
+  {
+   "text": "le",
+   "start": 7.855,
+   "end": 7.941
+  },
+  {
+   "text": "repas,",
+   "start": 7.941,
+   "end": 8.333
+  },
+  {
+   "text": "et",
+   "start": 8.664,
+   "end": 8.689
+  },
+  {
+   "text": "sur",
+   "start": 8.689,
+   "end": 8.86
+  },
+  {
+   "text": "une",
+   "start": 8.86,
+   "end": 8.971
+  },
+  {
+   "text": "autre",
+   "start": 8.971,
+   "end": 9.179
+  },
+  {
+   "text": "balance.",
+   "start": 9.179,
+   "end": 9.718
+  },
+  {
+   "text": "Un :",
+   "start": 10.706,
+   "end": 10.918
+  },
+  {
+   "text": "toujours",
+   "start": 11.181,
+   "end": 11.481
+  },
+  {
+   "text": "la",
+   "start": 11.481,
+   "end": 11.569
+  },
+  {
+   "text": "même",
+   "start": 11.569,
+   "end": 11.756
+  },
+  {
+   "text": "balance.",
+   "start": 11.756,
+   "end": 12.331
+  },
+  {
+   "text": "Posée",
+   "start": 12.718,
+   "end": 12.968
+  },
+  {
+   "text": "bien",
+   "start": 12.968,
+   "end": 13.131
+  },
+  {
+   "text": "à",
+   "start": 13.131,
+   "end": 13.244
+  },
+  {
+   "text": "plat,",
+   "start": 13.244,
+   "end": 13.569
+  },
+  {
+   "text": "et",
+   "start": 13.906,
+   "end": 13.944
+  },
+  {
+   "text": "qui",
+   "start": 13.944,
+   "end": 14.081
+  },
+  {
+   "text": "affiche",
+   "start": 14.081,
+   "end": 14.381
+  },
+  {
+   "text": "bien",
+   "start": 14.381,
+   "end": 14.581
+  },
+  {
+   "text": "zéro",
+   "start": 14.581,
+   "end": 14.893
+  },
+  {
+   "text": "avant",
+   "start": 14.893,
+   "end": 15.081
+  },
+  {
+   "text": "qu'il",
+   "start": 15.081,
+   "end": 15.256
+  },
+  {
+   "text": "monte",
+   "start": 15.256,
+   "end": 15.494
+  },
+  {
+   "text": "dessus.",
+   "start": 15.494,
+   "end": 15.918
+  },
+  {
+   "text": "Deux",
+   "start": 16.256,
+   "end": 16.494
+  },
+  {
+   "text": "balances",
+   "start": 16.494,
+   "end": 16.794
+  },
+  {
+   "text": "différentes",
+   "start": 16.794,
+   "end": 17.343
+  },
+  {
+   "text": "ne",
+   "start": 17.343,
+   "end": 17.431
+  },
+  {
+   "text": "donnent",
+   "start": 17.431,
+   "end": 17.593
+  },
+  {
+   "text": "pas",
+   "start": 17.593,
+   "end": 17.706
+  },
+  {
+   "text": "toujours",
+   "start": 17.706,
+   "end": 17.994
+  },
+  {
+   "text": "le",
+   "start": 17.994,
+   "end": 18.056
+  },
+  {
+   "text": "même",
+   "start": 18.056,
+   "end": 18.206
+  },
+  {
+   "text": "chiffre.",
+   "start": 18.206,
+   "end": 18.731
+  },
+  {
+   "text": "Deux :",
+   "start": 19.678,
+   "end": 20.078
+  },
+  {
+   "text": "toujours",
+   "start": 20.441,
+   "end": 20.753
+  },
+  {
+   "text": "au",
+   "start": 20.753,
+   "end": 20.803
+  },
+  {
+   "text": "même",
+   "start": 20.803,
+   "end": 20.965
+  },
+  {
+   "text": "moment.",
+   "start": 20.965,
+   "end": 21.353
+  },
+  {
+   "text": "Le",
+   "start": 21.728,
+   "end": 21.866
+  },
+  {
+   "text": "matin,",
+   "start": 21.866,
+   "end": 22.316
+  },
+  {
+   "text": "le",
+   "start": 22.728,
+   "end": 22.803
+  },
+  {
+   "text": "ventre",
+   "start": 22.803,
+   "end": 23.116
+  },
+  {
+   "text": "vide,",
+   "start": 23.116,
+   "end": 23.441
+  },
+  {
+   "text": "après",
+   "start": 23.765,
+   "end": 23.953
+  },
+  {
+   "text": "être",
+   "start": 23.953,
+   "end": 24.14
+  },
+  {
+   "text": "allé",
+   "start": 24.14,
+   "end": 24.303
+  },
+  {
+   "text": "aux",
+   "start": 24.303,
+   "end": 24.34
+  },
+  {
+   "text": "toilettes.",
+   "start": 24.34,
+   "end": 24.965
+  },
+  {
+   "text": "Un",
+   "start": 25.316,
+   "end": 25.503
+  },
+  {
+   "text": "repas,",
+   "start": 25.503,
+   "end": 25.916
+  },
+  {
+   "text": "ou",
+   "start": 26.191,
+   "end": 26.253
+  },
+  {
+   "text": "une",
+   "start": 26.253,
+   "end": 26.328
+  },
+  {
+   "text": "grosse",
+   "start": 26.328,
+   "end": 26.59
+  },
+  {
+   "text": "envie",
+   "start": 26.59,
+   "end": 26.803
+  },
+  {
+   "text": "d'uriner,",
+   "start": 26.803,
+   "end": 27.303
+  },
+  {
+   "text": "ça",
+   "start": 27.628,
+   "end": 27.741
+  },
+  {
+   "text": "se",
+   "start": 27.741,
+   "end": 27.84
+  },
+  {
+   "text": "voit",
+   "start": 27.84,
+   "end": 27.953
+  },
+  {
+   "text": "déjà",
+   "start": 27.953,
+   "end": 28.241
+  },
+  {
+   "text": "sur",
+   "start": 28.241,
+   "end": 28.378
+  },
+  {
+   "text": "la",
+   "start": 28.378,
+   "end": 28.465
+  },
+  {
+   "text": "balance.",
+   "start": 28.465,
+   "end": 29.028
+  },
+  {
+   "text": "Trois :",
+   "start": 30.009,
+   "end": 30.372
+  },
+  {
+   "text": "toujours",
+   "start": 30.672,
+   "end": 30.972
+  },
+  {
+   "text": "la",
+   "start": 30.972,
+   "end": 31.059
+  },
+  {
+   "text": "même",
+   "start": 31.059,
+   "end": 31.259
+  },
+  {
+   "text": "tenue.",
+   "start": 31.259,
+   "end": 31.684
+  },
+  {
+   "text": "Sans",
+   "start": 32.022,
+   "end": 32.247
+  },
+  {
+   "text": "chaussures,",
+   "start": 32.247,
+   "end": 32.822
+  },
+  {
+   "text": "en",
+   "start": 33.16,
+   "end": 33.184
+  },
+  {
+   "text": "vêtements",
+   "start": 33.184,
+   "end": 33.497
+  },
+  {
+   "text": "légers.",
+   "start": 33.497,
+   "end": 33.947
+  },
+  {
+   "text": "Un",
+   "start": 34.309,
+   "end": 34.484
+  },
+  {
+   "text": "jean",
+   "start": 34.484,
+   "end": 34.747
+  },
+  {
+   "text": "et",
+   "start": 34.747,
+   "end": 34.785
+  },
+  {
+   "text": "des",
+   "start": 34.785,
+   "end": 34.859
+  },
+  {
+   "text": "baskets,",
+   "start": 34.859,
+   "end": 35.447
+  },
+  {
+   "text": "c'est",
+   "start": 35.697,
+   "end": 35.809
+  },
+  {
+   "text": "déjà",
+   "start": 35.809,
+   "end": 36.047
+  },
+  {
+   "text": "plus",
+   "start": 36.047,
+   "end": 36.26
+  },
+  {
+   "text": "d'un",
+   "start": 36.26,
+   "end": 36.385
+  },
+  {
+   "text": "kilo",
+   "start": 36.385,
+   "end": 36.622
+  },
+  {
+   "text": "en",
+   "start": 36.622,
+   "end": 36.697
+  },
+  {
+   "text": "plus.",
+   "start": 36.697,
+   "end": 37.209
+  },
+  {
+   "text": "Quatre :",
+   "start": 38.154,
+   "end": 38.654
+  },
+  {
+   "text": "tu",
+   "start": 38.904,
+   "end": 39.041
+  },
+  {
+   "text": "notes",
+   "start": 39.041,
+   "end": 39.267
+  },
+  {
+   "text": "et",
+   "start": 39.267,
+   "end": 39.304
+  },
+  {
+   "text": "tu",
+   "start": 39.304,
+   "end": 39.416
+  },
+  {
+   "text": "compares.",
+   "start": 39.416,
+   "end": 40.004
+  },
+  {
+   "text": "Le",
+   "start": 40.341,
+   "end": 40.541
+  },
+  {
+   "text": "poids,",
+   "start": 40.541,
+   "end": 40.892
+  },
+  {
+   "text": "la",
+   "start": 41.204,
+   "end": 41.291
+  },
+  {
+   "text": "date",
+   "start": 41.291,
+   "end": 41.504
+  },
+  {
+   "text": "et",
+   "start": 41.504,
+   "end": 41.541
+  },
+  {
+   "text": "l'heure,",
+   "start": 41.541,
+   "end": 41.892
+  },
+  {
+   "text": "dans",
+   "start": 42.166,
+   "end": 42.254
+  },
+  {
+   "text": "le",
+   "start": 42.254,
+   "end": 42.341
+  },
+  {
+   "text": "dossier.",
+   "start": 42.341,
+   "end": 42.854
+  },
+  {
+   "text": "Et",
+   "start": 43.191,
+   "end": 43.354
+  },
+  {
+   "text": "si",
+   "start": 43.354,
+   "end": 43.504
+  },
+  {
+   "text": "le",
+   "start": 43.504,
+   "end": 43.579
+  },
+  {
+   "text": "poids",
+   "start": 43.579,
+   "end": 43.729
+  },
+  {
+   "text": "change",
+   "start": 43.729,
+   "end": 44.004
+  },
+  {
+   "text": "vite,",
+   "start": 44.004,
+   "end": 44.304
+  },
+  {
+   "text": "en",
+   "start": 44.454,
+   "end": 44.504
+  },
+  {
+   "text": "plus",
+   "start": 44.504,
+   "end": 44.779
+  },
+  {
+   "text": "ou",
+   "start": 44.779,
+   "end": 44.816
+  },
+  {
+   "text": "en",
+   "start": 44.816,
+   "end": 44.916
+  },
+  {
+   "text": "moins,",
+   "start": 44.916,
+   "end": 45.191
+  },
+  {
+   "text": "tu",
+   "start": 45.454,
+   "end": 45.554
+  },
+  {
+   "text": "préviens",
+   "start": 45.554,
+   "end": 45.867
+  },
+  {
+   "text": "le",
+   "start": 45.867,
+   "end": 45.916
+  },
+  {
+   "text": "médecin.",
+   "start": 45.916,
+   "end": 46.392
+  },
+  {
+   "text": "Même",
+   "start": 47.394,
+   "end": 47.619
+  },
+  {
+   "text": "balance,",
+   "start": 47.619,
+   "end": 48.181
+  },
+  {
+   "text": "même",
+   "start": 48.406,
+   "end": 48.594
+  },
+  {
+   "text": "moment,",
+   "start": 48.594,
+   "end": 48.944
+  },
+  {
+   "text": "même",
+   "start": 49.256,
+   "end": 49.431
+  },
+  {
+   "text": "tenue :",
+   "start": 49.431,
+   "end": 49.794
+  },
+  {
+   "text": "comme",
+   "start": 50.044,
+   "end": 50.231
+  },
+  {
+   "text": "ça,",
+   "start": 50.231,
+   "end": 50.506
+  },
+  {
+   "text": "ton",
+   "start": 50.781,
+   "end": 50.881
+  },
+  {
+   "text": "chiffre",
+   "start": 50.881,
+   "end": 51.244
+  },
+  {
+   "text": "veut",
+   "start": 51.244,
+   "end": 51.356
+  },
+  {
+   "text": "vraiment",
+   "start": 51.356,
+   "end": 51.606
+  },
+  {
+   "text": "dire",
+   "start": 51.606,
+   "end": 51.769
+  },
+  {
+   "text": "quelque",
+   "start": 51.769,
+   "end": 52.044
+  },
+  {
+   "text": "chose.",
+   "start": 52.044,
+   "end": 52.519
+  }
+ ]
+}

@@ -129,7 +129,8 @@
     "render:cicatrisation": "remotion render Cicatrisation out/112-cicatrisation.mp4",
     "render:plaie-chronique-pixel": "remotion render Plaie-Chronique-Pixel out/113-plaie-chronique-pixel.mp4",
     "render:score-braden": "remotion render Score-Braden out/114-score-braden.mp4",
-    "render:pam": "remotion render PAM out/115-pam.mp4"
+    "render:pam": "remotion render PAM out/115-pam.mp4",
+    "render:poids": "remotion render Poids out/116-poids.mp4"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.532",

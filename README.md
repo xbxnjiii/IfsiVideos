@@ -126,6 +126,7 @@ pas de logiciel de montage, pas de banque d'images.
 | 113 | Les plaies 9/10 (pixel 8-bit) : la plaie chronique ; voix Laura | `Plaie-Chronique-Pixel` | [voix/113-plaie-chronique-pixel.script.json](voix/113-plaie-chronique-pixel.script.json) | — |
 | 114 | Les plaies 10/10 (pixel 8-bit) : le score de Braden (fin de série) ; voix Laura | `Score-Braden` | [voix/114-score-braden.script.json](voix/114-score-braden.script.json) | — |
 | 115 | La pression artérielle moyenne (PAM) : accroche « le piège du calcul » (120/80 → pas 100 mais 93), définition, pourquoi (diastole ≈ 2/3), calcul, seuil 65 ; format pixel plein cadre, voix gratuite | `PAM` | [voix/115-pam.script.json](voix/115-pam.script.json) | — |
+| 116 | Bien peser un patient : accroche « le piège de la balance » (lundi 70, mardi 72 kg), même balance, même moment, même tenue, noter et comparer ; format pixel plein cadre, voix gratuite | `Poids` | [voix/116-poids.script.json](voix/116-poids.script.json) | — |
 
 ## Utilisation
 

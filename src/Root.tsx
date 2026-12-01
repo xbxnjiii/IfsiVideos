@@ -232,6 +232,8 @@ import {ScoreBraden, ScoreBradenProps} from './videos/score-braden/ScoreBraden';
 import {TL as SCORE_BRADEN_TL} from './videos/score-braden/timeline';
 import {Pam, PamProps} from './videos/pam/Pam';
 import {TL as PAM_TL} from './videos/pam/timeline';
+import {Poids, PoidsProps} from './videos/poids/Poids';
+import {TL as POIDS_TL} from './videos/poids/timeline';
 
 // Format vertical 9:16 pour TikTok / Reels / Shorts.
 const W = 1080;
@@ -1378,6 +1380,16 @@ export const RemotionRoot: React.FC = () => (
 			width={W}
 			height={H}
 			defaultProps={{voice: true, sfx: true} satisfies PamProps}
+		/>
+		{/* 116 · Poids */}
+		<Composition
+			id="Poids"
+			component={Poids}
+			durationInFrames={POIDS_TL.total}
+			fps={POIDS_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies PoidsProps}
 		/>
 		{/* contrôle : toutes les images d'une catégorie de la mascotte (cat = expressions, symptomes…) */}
 		<Composition
