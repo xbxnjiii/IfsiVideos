@@ -9,40 +9,120 @@ import {interpolate, useCurrentFrame} from 'remotion';
 import {Live} from '../../brand/bold';
 import {MeatIcon} from '../../brand/colorectal';
 import {Artery} from '../../brand/labart';
-import {LabFin, LabHook, LabNotion, NextTitle} from '../../brand/labshort';
+import {LabFin, LabNotion, NextTitle} from '../../brand/labshort';
 import {FattyLiverIcon} from '../../brand/liver';
 import {LPI} from '../../brand/theme';
 import {CAP, SugarCube} from '../../brand/tubes';
 import {clamp} from '../../brand/ui';
+import {AbsoluteFill} from 'remotion';
+import {Note} from '../../brand/bold';
+import {PixelFull, PX, pxBubble, pxCounter, pxGauge, pxTag} from '../../brand/pixel';
+import {camAt, CamK, shadeInto, shadeReveal, toScreen} from '../../brand/pixelcam';
+import {HEART_PT, heartInside, LIPID, PLAQUE_PT} from '../../brand/pixelheart';
+import {torsoOutside} from '../../brand/pixelliver';
+import {label, NOTE_Y, ramp} from '../../brand/pixelshow';
+import {Sfx} from '../../brand/Sfx';
 import {at} from './timeline';
 
 const S = {cap: CAP.gel, label: 'LE TUBE JAUNE · LE CHOLESTÉROL', total: 4};
 
+/*
+ * Accroche v2 (1er décembre 2026, demandée : « pareil que la 80 ») : monde pixel + caméra fluide (`pixelcam.tsx`,
+ * `pixelheart.tsx`). Image 0 : le torse, bulle « LE TUBE JAUNE · LE CHOLESTÉROL ? », réticule sur le cœur ; « ne fait pas
+ * mal » : jauge DOULEUR à zéro ; « mais il bouche » : le scanner ouvre sur le cœur et ses coronaires ; « les artères » :
+ * plongée dans la coronaire, la plaque d'athérome grossit et rétrécit le passage ; « en silence » ; « quatre chiffres » :
+ * très gros plan sur le sang, les lipides en couleur (LDL orange, HDL bleu, triglycérides jaune pâle) et les 4 chiffres ;
+ * « tube jaune » : le tube se remplit ; « tu sais les lire ? » : on recule sur le cœur. L'ancienne accroche est dans git.
+ */
+const LIP_LIST: [string, string][] = [['TOTAL', LIPID.total], ['LDL', LIPID.ldl], ['HDL', LIPID.hdl], ['TG', LIPID.tg]];
+
 export const Hook: React.FC = () => {
-	const frame = useCurrentFrame();
-	const BOUCHE = at('intro', 'bouche');
+	const FAIT = at('intro', 'fait');
+	const MAIS = at('intro', 'mais');
+	const ARTERES = at('intro', 'arteres');
 	const SILENCE = at('intro', 'silence.');
 	const QUATRE = at('intro', 'quatre');
-	const LIRE = at('intro', 'lire');
-	const plaque = interpolate(frame, [BOUCHE - 4, SILENCE + 10], [0.15, 0.9], clamp);
+	const TUBE = at('intro', 'tube');
+	const TU = at('intro', 'tu');
+	const keys: CamK[] = [
+		{at: 0, x: 0, y: 44, s: 0.54},
+		{at: MAIS - 6, x: HEART_PT[0], y: HEART_PT[1], s: 1.5, dur: 26},
+		{at: ARTERES - 10, x: PLAQUE_PT[0], y: PLAQUE_PT[1], s: 6, dur: 26},
+		{at: QUATRE - 14, x: PLAQUE_PT[0], y: PLAQUE_PT[1], s: 22, dur: 26},
+		{at: TU - 10, x: HEART_PT[0], y: HEART_PT[1], s: 1.5, dur: 26},
+	];
+	const reveal = (f: number) => ramp(f, MAIS - 6, MAIS + 12);
+	const plaque = (f: number) => 0.15 + 0.85 * ramp(f, ARTERES - 4, SILENCE + 24);
+	const fill = (f: number) => ramp(f, TUBE - 4, TUBE + 20);
 	return (
-		<LabHook
-			series={S}
-			title={'Le *cholestérol*\ndans le tube *jaune*'}
-			titleSize={84}
-			art={<Live render={() => <Artery plaque={plaque} width={400} />} />}
-			chips={[
-				{label: 'total', at: QUATRE},
-				{label: 'LDL', at: QUATRE + 5, tone: LPI.pink},
-				{label: 'HDL', at: QUATRE + 10},
-				{label: 'triglycérides', at: QUATRE + 15, tone: LPI.pink},
-			]}
-			notes={[
-				{text: 'il bouche les artères en silence', at: BOUCHE - 2},
-				{text: 'tu sais les lire ?', at: LIRE - 6},
-			]}
-			punches={[BOUCHE + 1, SILENCE + 1, QUATRE + 1]}
-		/>
+		<AbsoluteFill>
+			<PixelFull
+				scan={false}
+				fluid
+				hud={(g, f) => {
+					const c = camAt(keys, f);
+					if (f < MAIS + 12) pxBubble(g, 'LE TUBE JAUNE', 'LE CHOLESTÉROL ?', Infinity, 30, 13);
+					else if (f >= TU - 4) pxBubble(g, '4 CHIFFRES', 'TU SAIS LES LIRE ?', Infinity, 30, 13);
+					else pxTag(g, 'LE CŒUR');
+					pxCounter(g, 0, 4);
+					// réticule sur le cœur (dehors)
+					if (f < MAIS - 6) {
+						const [rx, ry] = toScreen(c, ...HEART_PT);
+						const r = 10 + 2 * Math.sin(f * 0.25);
+						g.ring(rx, ry, r, PX.pink);
+						for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) g.line(rx + dx * (r - 4), ry + dy * (r - 4), rx + dx * (r + 4), ry + dy * (r + 4), PX.pink);
+					}
+					// ne fait pas mal : jauge de douleur vide
+					if (f >= FAIT - 2 && f < MAIS + 12) {
+						g.rect(120, 63, 58, 27, PX.panel);
+						pxGauge(g, 'DOULEUR', 123, 66, 52, 0.02, 'low', f);
+					}
+					if (f >= SILENCE - 4 && f < QUATRE - 14) label(g, f, SILENCE - 4, QUATRE - 14, 'EN SILENCE', 90, 250, ...toScreen(c, PLAQUE_PT[0] + 1.6, PLAQUE_PT[1]), PX.pink);
+					// les 4 chiffres
+					if (f >= QUATRE)
+						LIP_LIST.forEach(([name, col], i) => {
+							if (f < QUATRE + i * 5) return;
+							const y = 32 + i * 13;
+							g.rect(116, y - 2, 62, 12, PX.panel);
+							g.rect(119, y + 1, 6, 6, col);
+							g.textS(name, 129, y, PX.text);
+						});
+					// le tube jaune qui se remplit de lipides
+					if (f >= TUBE - 6) {
+						const k = ramp(f, TUBE - 6, TUBE + 6);
+						const x = 146 + Math.round((1 - k) * 40);
+						g.rect(x, 96, 22, 10, '#E2B007');
+						g.box(x, 96, 22, 10, PX.panel);
+						g.rect(x + 2, 106, 18, 70, '#EEF3FA');
+						g.box(x + 2, 106, 18, 70, PX.panel);
+						g.rect(x + 3, 140, 16, 8, '#F4F0E0');
+						g.rect(x + 3, 148, 16, 27, '#8E1B2E');
+						g.rect(x + 3, 116, 16, 24, '#F3D98A');
+						const n = Math.round(28 * fill(f));
+						for (let i = 0; i < n; i++) g.rect(x + 4 + ((i * 7) % 13), 118 + ((i * 11) % 20), 2, 2, LIP_LIST[1 + (i % 3)][1]);
+						if (k >= 1) g.textS('TUBE', x - 2, 180, PX.text), g.textS('JAUNE', x - 6, 190, '#F5D76E');
+					}
+				}}
+				draw={(g, f) => {
+					const c = camAt(keys, f);
+					// le sang ralentit quand la plaque grossit
+					let ph = 0;
+					for (let k = 0; k < f; k += 1) ph += 0.5 * (1 - 0.6 * plaque(k));
+					const inside = heartInside({f, s: c.s, flow: ph, plaque: plaque(f), lipids: ramp(f, QUATRE - 6, QUATRE + 10), gap: 2.6 + 2 * plaque(f)});
+					if (f < MAIS - 6) return shadeInto(g, c, torsoOutside());
+					const [px, py] = toScreen(c, ...HEART_PT);
+					shadeReveal(g, c, torsoOutside(), inside, reveal(f), px, py);
+				}}
+			/>
+			<Note at={MAIS - 2} to={QUATRE - 4} y={NOTE_Y} size={46}>
+				il bouche les artères en silence
+			</Note>
+			<Note at={QUATRE - 2} y={NOTE_Y} size={46} tone={LPI.pink}>
+				4 chiffres le surveillent
+			</Note>
+			<Sfx name="whoosh" at={MAIS - 6} volume={0.18} />
+			<Sfx name="whoosh" at={QUATRE - 14} volume={0.15} />
+		</AbsoluteFill>
 	);
 };
 

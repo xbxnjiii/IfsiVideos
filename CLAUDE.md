@@ -943,6 +943,11 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   cellules abîmées qui les laissent filer). Retour : « pixel ne veut pas dire pas fluide » → `PixelFull` prop **`fluid`**
   (animation et caméra à 30 i/s au lieu de 12) + mouvements de caméra plus longs (24 – 28 images) : **à utiliser pour les
   prochaines vidéos pixel**.
+  **Accroche v2 de la n° 81 (le cholestérol)**, même principe (1er décembre 2026, demandée : « pareil pour la 81 ») :
+  `src/brand/pixelheart.tsx` (le cœur de face, aorte, tronc pulmonaire, poumons, graisse dans les sillons ; la coronaire
+  interventriculaire antérieure en coupe : paroi intima / média / adventice, plaque d'athérome qui grossit et rétrécit le
+  passage, globules qui ralentissent, lipides en couleur LDL orange / HDL bleu / triglycérides jaune pâle) ; dehors, le
+  torse `torsoOutside` de `pixelliver.tsx`. Mascotte de l'accroche en haut à gauche (comme les vidéos pixel).
 
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 
