@@ -1,0 +1,848 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 58.766,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.061,
+   "end": 8.506
+  },
+  {
+   "id": "definition",
+   "start": 9.506,
+   "end": 16.794
+  },
+  {
+   "id": "pourquoi",
+   "start": 17.747,
+   "end": 28.984
+  },
+  {
+   "id": "calcul",
+   "start": 29.924,
+   "end": 42.049
+  },
+  {
+   "id": "seuil",
+   "start": 43.002,
+   "end": 53.59
+  },
+  {
+   "id": "fin",
+   "start": 54.556,
+   "end": 58.419
+  }
+ ],
+ "words": [
+  {
+   "text": "Cent",
+   "start": 0.061,
+   "end": 0.294
+  },
+  {
+   "text": "vingt",
+   "start": 0.294,
+   "end": 0.441
+  },
+  {
+   "text": "sur",
+   "start": 0.441,
+   "end": 0.613
+  },
+  {
+   "text": "quatre-vingts…",
+   "start": 0.613,
+   "end": 1.189
+  },
+  {
+   "text": "ta",
+   "start": 1.605,
+   "end": 1.691
+  },
+  {
+   "text": "pression",
+   "start": 1.691,
+   "end": 2.034
+  },
+  {
+   "text": "artérielle",
+   "start": 2.034,
+   "end": 2.426
+  },
+  {
+   "text": "moyenne,",
+   "start": 2.426,
+   "end": 2.892
+  },
+  {
+   "text": "c'est",
+   "start": 3.125,
+   "end": 3.26
+  },
+  {
+   "text": "cent ?",
+   "start": 3.26,
+   "end": 3.566
+  },
+  {
+   "text": "Faux !",
+   "start": 3.898,
+   "end": 4.29
+  },
+  {
+   "text": "C'est",
+   "start": 4.633,
+   "end": 4.854
+  },
+  {
+   "text": "quatre-vingt-treize.",
+   "start": 4.854,
+   "end": 5.761
+  },
+  {
+   "text": "Et",
+   "start": 6.091,
+   "end": 6.238
+  },
+  {
+   "text": "sous",
+   "start": 6.239,
+   "end": 6.373
+  },
+  {
+   "text": "soixante-cinq,",
+   "start": 6.373,
+   "end": 7.133
+  },
+  {
+   "text": "les",
+   "start": 7.403,
+   "end": 7.464
+  },
+  {
+   "text": "organes",
+   "start": 7.464,
+   "end": 7.856
+  },
+  {
+   "text": "manquent",
+   "start": 7.856,
+   "end": 8.064
+  },
+  {
+   "text": "de",
+   "start": 8.064,
+   "end": 8.187
+  },
+  {
+   "text": "sang.",
+   "start": 8.187,
+   "end": 8.506
+  },
+  {
+   "text": "Un :",
+   "start": 9.506,
+   "end": 9.744
+  },
+  {
+   "text": "la",
+   "start": 9.931,
+   "end": 10.019
+  },
+  {
+   "text": "pression",
+   "start": 10.019,
+   "end": 10.369
+  },
+  {
+   "text": "artérielle",
+   "start": 10.369,
+   "end": 10.769
+  },
+  {
+   "text": "moyenne,",
+   "start": 10.769,
+   "end": 11.281
+  },
+  {
+   "text": "qu'on",
+   "start": 11.506,
+   "end": 11.594
+  },
+  {
+   "text": "appelle",
+   "start": 11.594,
+   "end": 11.881
+  },
+  {
+   "text": "la",
+   "start": 11.881,
+   "end": 11.994
+  },
+  {
+   "text": "PAM.",
+   "start": 11.994,
+   "end": 12.469
+  },
+  {
+   "text": "C'est",
+   "start": 12.806,
+   "end": 12.994
+  },
+  {
+   "text": "la",
+   "start": 12.994,
+   "end": 13.069
+  },
+  {
+   "text": "pression",
+   "start": 13.069,
+   "end": 13.431
+  },
+  {
+   "text": "qui",
+   "start": 13.431,
+   "end": 13.556
+  },
+  {
+   "text": "pousse",
+   "start": 13.556,
+   "end": 13.831
+  },
+  {
+   "text": "vraiment",
+   "start": 13.831,
+   "end": 14.156
+  },
+  {
+   "text": "le",
+   "start": 14.156,
+   "end": 14.268
+  },
+  {
+   "text": "sang",
+   "start": 14.268,
+   "end": 14.431
+  },
+  {
+   "text": "dans",
+   "start": 14.431,
+   "end": 14.531
+  },
+  {
+   "text": "les",
+   "start": 14.531,
+   "end": 14.619
+  },
+  {
+   "text": "organes,",
+   "start": 14.619,
+   "end": 15.143
+  },
+  {
+   "text": "pendant",
+   "start": 15.419,
+   "end": 15.643
+  },
+  {
+   "text": "tout",
+   "start": 15.643,
+   "end": 15.781
+  },
+  {
+   "text": "un",
+   "start": 15.781,
+   "end": 15.906
+  },
+  {
+   "text": "battement",
+   "start": 15.906,
+   "end": 16.218
+  },
+  {
+   "text": "du",
+   "start": 16.218,
+   "end": 16.331
+  },
+  {
+   "text": "cœur.",
+   "start": 16.331,
+   "end": 16.794
+  },
+  {
+   "text": "Deux :",
+   "start": 17.747,
+   "end": 18.097
+  },
+  {
+   "text": "pourquoi",
+   "start": 18.347,
+   "end": 18.684
+  },
+  {
+   "text": "elle",
+   "start": 18.684,
+   "end": 18.747
+  },
+  {
+   "text": "ne",
+   "start": 18.747,
+   "end": 18.834
+  },
+  {
+   "text": "vaut",
+   "start": 18.834,
+   "end": 18.947
+  },
+  {
+   "text": "pas",
+   "start": 18.959,
+   "end": 19.097
+  },
+  {
+   "text": "cent ?",
+   "start": 19.097,
+   "end": 19.409
+  },
+  {
+   "text": "Parce",
+   "start": 19.747,
+   "end": 19.984
+  },
+  {
+   "text": "que",
+   "start": 19.984,
+   "end": 20.072
+  },
+  {
+   "text": "le",
+   "start": 20.072,
+   "end": 20.159
+  },
+  {
+   "text": "cœur",
+   "start": 20.159,
+   "end": 20.422
+  },
+  {
+   "text": "se",
+   "start": 20.422,
+   "end": 20.534
+  },
+  {
+   "text": "relâche",
+   "start": 20.534,
+   "end": 20.884
+  },
+  {
+   "text": "plus",
+   "start": 20.884,
+   "end": 21.059
+  },
+  {
+   "text": "longtemps",
+   "start": 21.059,
+   "end": 21.422
+  },
+  {
+   "text": "qu'il",
+   "start": 21.422,
+   "end": 21.572
+  },
+  {
+   "text": "ne",
+   "start": 21.572,
+   "end": 21.672
+  },
+  {
+   "text": "se",
+   "start": 21.672,
+   "end": 21.772
+  },
+  {
+   "text": "contracte.",
+   "start": 21.784,
+   "end": 22.447
+  },
+  {
+   "text": "Le",
+   "start": 22.846,
+   "end": 22.984
+  },
+  {
+   "text": "relâchement,",
+   "start": 22.984,
+   "end": 23.584
+  },
+  {
+   "text": "la",
+   "start": 23.897,
+   "end": 23.959
+  },
+  {
+   "text": "diastole,",
+   "start": 23.959,
+   "end": 24.596
+  },
+  {
+   "text": "dure",
+   "start": 24.897,
+   "end": 25.047
+  },
+  {
+   "text": "environ",
+   "start": 25.047,
+   "end": 25.409
+  },
+  {
+   "text": "deux",
+   "start": 25.409,
+   "end": 25.534
+  },
+  {
+   "text": "tiers",
+   "start": 25.534,
+   "end": 25.759
+  },
+  {
+   "text": "du",
+   "start": 25.759,
+   "end": 25.846
+  },
+  {
+   "text": "battement.",
+   "start": 25.846,
+   "end": 26.322
+  },
+  {
+   "text": "Alors",
+   "start": 26.659,
+   "end": 26.959
+  },
+  {
+   "text": "la",
+   "start": 26.959,
+   "end": 27.059
+  },
+  {
+   "text": "PAM",
+   "start": 27.059,
+   "end": 27.322
+  },
+  {
+   "text": "reste",
+   "start": 27.322,
+   "end": 27.609
+  },
+  {
+   "text": "plus",
+   "start": 27.609,
+   "end": 27.734
+  },
+  {
+   "text": "proche",
+   "start": 27.734,
+   "end": 28.034
+  },
+  {
+   "text": "de",
+   "start": 28.034,
+   "end": 28.122
+  },
+  {
+   "text": "la",
+   "start": 28.122,
+   "end": 28.209
+  },
+  {
+   "text": "diastolique.",
+   "start": 28.209,
+   "end": 28.984
+  },
+  {
+   "text": "Trois :",
+   "start": 29.924,
+   "end": 30.311
+  },
+  {
+   "text": "le",
+   "start": 30.686,
+   "end": 30.761
+  },
+  {
+   "text": "calcul.",
+   "start": 30.761,
+   "end": 31.412
+  },
+  {
+   "text": "On",
+   "start": 31.761,
+   "end": 31.861
+  },
+  {
+   "text": "prend",
+   "start": 31.861,
+   "end": 32.049
+  },
+  {
+   "text": "la",
+   "start": 32.049,
+   "end": 32.136
+  },
+  {
+   "text": "diastolique,",
+   "start": 32.136,
+   "end": 32.811
+  },
+  {
+   "text": "et",
+   "start": 33.149,
+   "end": 33.212
+  },
+  {
+   "text": "on",
+   "start": 33.212,
+   "end": 33.249
+  },
+  {
+   "text": "ajoute",
+   "start": 33.249,
+   "end": 33.587
+  },
+  {
+   "text": "un",
+   "start": 33.587,
+   "end": 33.649
+  },
+  {
+   "text": "tiers",
+   "start": 33.649,
+   "end": 33.874
+  },
+  {
+   "text": "de",
+   "start": 33.874,
+   "end": 33.962
+  },
+  {
+   "text": "l'écart",
+   "start": 33.962,
+   "end": 34.349
+  },
+  {
+   "text": "avec",
+   "start": 34.349,
+   "end": 34.524
+  },
+  {
+   "text": "la",
+   "start": 34.524,
+   "end": 34.624
+  },
+  {
+   "text": "systolique.",
+   "start": 34.624,
+   "end": 35.374
+  },
+  {
+   "text": "Quatre-vingts,",
+   "start": 35.712,
+   "end": 36.349
+  },
+  {
+   "text": "plus",
+   "start": 36.636,
+   "end": 36.824
+  },
+  {
+   "text": "quarante",
+   "start": 36.824,
+   "end": 37.149
+  },
+  {
+   "text": "divisé",
+   "start": 37.149,
+   "end": 37.499
+  },
+  {
+   "text": "par",
+   "start": 37.499,
+   "end": 37.661
+  },
+  {
+   "text": "trois :",
+   "start": 37.661,
+   "end": 37.999
+  },
+  {
+   "text": "ça",
+   "start": 38.374,
+   "end": 38.486
+  },
+  {
+   "text": "fait",
+   "start": 38.486,
+   "end": 38.611
+  },
+  {
+   "text": "quatre-vingt-treize.",
+   "start": 38.611,
+   "end": 39.536
+  },
+  {
+   "text": "Le",
+   "start": 39.886,
+   "end": 40.074
+  },
+  {
+   "text": "scope",
+   "start": 40.074,
+   "end": 40.324
+  },
+  {
+   "text": "l'affiche",
+   "start": 40.324,
+   "end": 40.686
+  },
+  {
+   "text": "souvent",
+   "start": 40.686,
+   "end": 41.049
+  },
+  {
+   "text": "entre",
+   "start": 41.049,
+   "end": 41.311
+  },
+  {
+   "text": "parenthèses.",
+   "start": 41.311,
+   "end": 42.049
+  },
+  {
+   "text": "Quatre :",
+   "start": 43.002,
+   "end": 43.465
+  },
+  {
+   "text": "le",
+   "start": 43.777,
+   "end": 43.889
+  },
+  {
+   "text": "seuil.",
+   "start": 43.889,
+   "end": 44.377
+  },
+  {
+   "text": "Chez",
+   "start": 44.715,
+   "end": 44.939
+  },
+  {
+   "text": "l'adulte,",
+   "start": 44.939,
+   "end": 45.452
+  },
+  {
+   "text": "elle",
+   "start": 45.739,
+   "end": 45.814
+  },
+  {
+   "text": "est",
+   "start": 45.814,
+   "end": 45.84
+  },
+  {
+   "text": "normale",
+   "start": 45.84,
+   "end": 46.289
+  },
+  {
+   "text": "entre",
+   "start": 46.289,
+   "end": 46.514
+  },
+  {
+   "text": "soixante-dix",
+   "start": 46.514,
+   "end": 47.114
+  },
+  {
+   "text": "et",
+   "start": 47.114,
+   "end": 47.164
+  },
+  {
+   "text": "cent",
+   "start": 47.164,
+   "end": 47.314
+  },
+  {
+   "text": "cinq.",
+   "start": 47.314,
+   "end": 47.814
+  },
+  {
+   "text": "En",
+   "start": 48.152,
+   "end": 48.302
+  },
+  {
+   "text": "dessous",
+   "start": 48.302,
+   "end": 48.564
+  },
+  {
+   "text": "de",
+   "start": 48.564,
+   "end": 48.677
+  },
+  {
+   "text": "soixante-cinq,",
+   "start": 48.677,
+   "end": 49.427
+  },
+  {
+   "text": "le",
+   "start": 49.652,
+   "end": 49.727
+  },
+  {
+   "text": "cerveau,",
+   "start": 49.727,
+   "end": 50.215
+  },
+  {
+   "text": "le",
+   "start": 50.465,
+   "end": 50.527
+  },
+  {
+   "text": "cœur",
+   "start": 50.527,
+   "end": 50.777
+  },
+  {
+   "text": "et",
+   "start": 50.777,
+   "end": 50.802
+  },
+  {
+   "text": "les",
+   "start": 50.802,
+   "end": 50.914
+  },
+  {
+   "text": "reins",
+   "start": 50.914,
+   "end": 51.102
+  },
+  {
+   "text": "ne",
+   "start": 51.102,
+   "end": 51.177
+  },
+  {
+   "text": "reçoivent",
+   "start": 51.177,
+   "end": 51.514
+  },
+  {
+   "text": "plus",
+   "start": 51.514,
+   "end": 51.664
+  },
+  {
+   "text": "assez",
+   "start": 51.664,
+   "end": 51.927
+  },
+  {
+   "text": "de",
+   "start": 51.927,
+   "end": 52.052
+  },
+  {
+   "text": "sang :",
+   "start": 52.052,
+   "end": 52.314
+  },
+  {
+   "text": "on",
+   "start": 52.677,
+   "end": 52.702
+  },
+  {
+   "text": "prévient",
+   "start": 52.702,
+   "end": 53.014
+  },
+  {
+   "text": "le",
+   "start": 53.014,
+   "end": 53.077
+  },
+  {
+   "text": "médecin.",
+   "start": 53.077,
+   "end": 53.59
+  },
+  {
+   "text": "Retiens",
+   "start": 54.556,
+   "end": 54.931
+  },
+  {
+   "text": "bien",
+   "start": 54.931,
+   "end": 55.119
+  },
+  {
+   "text": "ce",
+   "start": 55.119,
+   "end": 55.257
+  },
+  {
+   "text": "chiffre :",
+   "start": 55.257,
+   "end": 55.619
+  },
+  {
+   "text": "au-dessus",
+   "start": 56.056,
+   "end": 56.369
+  },
+  {
+   "text": "de",
+   "start": 56.369,
+   "end": 56.494
+  },
+  {
+   "text": "soixante-cinq,",
+   "start": 56.494,
+   "end": 57.231
+  },
+  {
+   "text": "les",
+   "start": 57.444,
+   "end": 57.507
+  },
+  {
+   "text": "organes",
+   "start": 57.507,
+   "end": 57.894
+  },
+  {
+   "text": "sont",
+   "start": 57.894,
+   "end": 58.032
+  },
+  {
+   "text": "nourris.",
+   "start": 58.032,
+   "end": 58.419
+  }
+ ]
+}

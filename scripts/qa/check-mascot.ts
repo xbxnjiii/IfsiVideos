@@ -228,6 +228,8 @@ import * as plaiechroniquepixel from '../../src/videos/plaie-chronique-pixel/mas
 import * as plaiechroniquepixelTL from '../../src/videos/plaie-chronique-pixel/timeline';
 import * as scorebraden from '../../src/videos/score-braden/mascot';
 import * as scorebradenTL from '../../src/videos/score-braden/timeline';
+import * as pam from '../../src/videos/pam/mascot';
+import * as pamTL from '../../src/videos/pam/timeline';
 
 const VIDEOS: Record<string, [typeof constantes.MASCOT, typeof constantesTL.TL]> = {
 	constantes: [constantes.MASCOT, constantesTL.TL],
@@ -343,6 +345,7 @@ const VIDEOS: Record<string, [typeof constantes.MASCOT, typeof constantesTL.TL]>
 	'cicatrisation': [cicatrisation.MASCOT, cicatrisationTL.TL],
 	'plaie-chronique-pixel': [plaiechroniquepixel.MASCOT, plaiechroniquepixelTL.TL],
 	'score-braden': [scorebraden.MASCOT, scorebradenTL.TL],
+	'pam': [pam.MASCOT, pamTL.TL],
 };
 const name = process.argv[2] ?? 'constantes';
 const [MASCOT, TL] = VIDEOS[name];

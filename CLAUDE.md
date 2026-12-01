@@ -958,6 +958,21 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   lettre par lettre garde son mot affiché (« l'IPS » → `at('ips', "l'ips")`). Ne pas supprimer
   `/tmp/remotion-webpack-bundle-*` pendant qu'un `npm run qa` tourne (les images en cours échouent).
 
+- `PAM` (n° 115, ≈ 59 s, **format pixel plein cadre**, voix gratuite d'abord, sources en tête de `Scenes.tsx`) : la
+  pression artérielle moyenne. Accroche **« le piège du calcul »** (choisie par le propriétaire parmi 3) : « Cent vingt sur
+  quatre-vingts… ta pression artérielle moyenne, c'est cent ? Faux ! C'est quatre-vingt-treize. Et sous soixante-cinq, les
+  organes manquent de sang. » (image 0 : scope qui défile 120/80 + bulle « PRESSION MOYENNE · 120/80 = ? » ; (120+80)/2
+  barré ; « (93) » sur le scope ; le corps dont les organes s'éteignent, jauge qui tombe à 60). Puis 1 · définition (le cœur
+  pousse le sang dans l'artère jusqu'à un rein, ligne PAM sur la courbe, un battement encadré), 2 · pourquoi pas 100
+  (systole ≈ 1/3, diastole ≈ 2/3 : la ligne glisse de 100 à 93), 3 · calcul (PAD + (PAS − PAD) / 3, l'écart de 40 coupé en
+  trois, = 93, « (93) » sur le scope), 4 · seuil (normale 70 – 105 mmHg, sous 65 cerveau / cœur / reins éteints, on
+  prévient le médecin), fin « au-dessus de 65, les organes sont nourris », boucle. Tout en `ShotScene` + planches de
+  `pixelbody.tsx` (`drawHeart`, `drawOrganism`, `beat`) ; courbe artérielle `wave`, `scope`, `gauge` locaux. Voix : « la
+  {PAM|P A M} » épelé était entendu « la paix à Monsieur » (« M » lu « Monsieur ») → écrire **« la PAM »** (lu comme un mot,
+  comme le disent les soignants) ; « pourquoi pas cent ? » entendu « passant » → « pourquoi elle ne vaut pas cent ? ».
+  edge-tts : dans un conteneur neuf, ajouter le certificat du proxy (`/root/.ccr/ca-bundle.crt`) au fichier de
+  `certifi` (edge-tts n'utilise pas `SSL_CERT_FILE`).
+
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 
 - Connecteur ElevenLabs : voix `Laura` (`MmafIMKg28Wr0yMh8CEB`), modèle `eleven_v4` ; l'ancien flow `6O4tHaBowSG52722wkdC` n'est plus accessible

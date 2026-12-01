@@ -230,6 +230,8 @@ import {PlaieChroniquePixel, PlaieChroniquePixelProps} from './videos/plaie-chro
 import {TL as PLAIE_CHRONIQUE_PIXEL_TL} from './videos/plaie-chronique-pixel/timeline';
 import {ScoreBraden, ScoreBradenProps} from './videos/score-braden/ScoreBraden';
 import {TL as SCORE_BRADEN_TL} from './videos/score-braden/timeline';
+import {Pam, PamProps} from './videos/pam/Pam';
+import {TL as PAM_TL} from './videos/pam/timeline';
 
 // Format vertical 9:16 pour TikTok / Reels / Shorts.
 const W = 1080;
@@ -1366,6 +1368,16 @@ export const RemotionRoot: React.FC = () => (
 			width={W}
 			height={H}
 			defaultProps={{voice: true, sfx: true} satisfies ScoreBradenProps}
+		/>
+		{/* 115 · PAM */}
+		<Composition
+			id="PAM"
+			component={Pam}
+			durationInFrames={PAM_TL.total}
+			fps={PAM_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies PamProps}
 		/>
 		{/* contrôle : toutes les images d'une catégorie de la mascotte (cat = expressions, symptomes…) */}
 		<Composition

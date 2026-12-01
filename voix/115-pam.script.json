@@ -1,0 +1,8 @@
+[
+ {"id": "intro", "rate": "+2%", "text": "Cent vingt sur quatre-vingts… ta pression artérielle moyenne, c'est cent ? Faux ! C'est quatre-vingt-treize. Et sous soixante-cinq, les organes manquent de sang."},
+ {"id": "definition", "rate": "+0%", "text": "Un : la pression artérielle moyenne, qu'on appelle la PAM. C'est la pression qui pousse vraiment le sang dans les organes, pendant tout un battement du cœur."},
+ {"id": "pourquoi", "rate": "+0%", "text": "Deux : pourquoi elle ne vaut pas cent ? Parce que le cœur se relâche plus longtemps qu'il ne se contracte. Le relâchement, la diastole, dure environ deux tiers du battement. Alors la PAM reste plus proche de la diastolique."},
+ {"id": "calcul", "rate": "+0%", "text": "Trois : le calcul. On prend la diastolique, et on ajoute un tiers de l'écart avec la systolique. Quatre-vingts, plus quarante divisé par trois : ça fait quatre-vingt-treize. Le scope l'affiche souvent entre parenthèses."},
+ {"id": "seuil", "rate": "+0%", "text": "Quatre : le seuil. Chez l'adulte, elle est normale entre soixante-dix et cent cinq. En dessous de soixante-cinq, le cerveau, le cœur et les reins ne reçoivent plus assez de sang : on prévient le médecin."},
+ {"id": "fin", "rate": "+0%", "text": "Retiens bien ce chiffre : au-dessus de soixante-cinq, les organes sont nourris."}
+]
