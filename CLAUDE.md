@@ -954,6 +954,12 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   caméra qui s'approche en même temps (52 images). Le « bruit de fond » = la respiration de Laura dans les blancs (≈ −34 dB)
   + un whoosh posé dessus : whooshs retirés, **blancs de l'accroche coupés dans le wav** (porte de bruit : passages
   < −29 dB de plus de 120 ms, 100 ms gardés autour des mots, rampes de 15 ms). À faire aussi sur les prochaines accroches.
+  **Accroche v2 de la n° 82 (les enzymes)**, même recette (2 décembre 2026, « fais la même chose ») : `src/brand/pixelmuscle.tsx`
+  (le bras **en flexion, haltère dans le poing** : de face et tendu, il ressemblait à une jambe ; une même forme en
+  « capsules » à rayon variable sert dehors et dedans ; coupe : peau, graisse, humérus, radius / ulna, artère / veine
+  brachiales ; de près, les fibres du biceps le long du membre : stries, noyaux en bordure, capillaires où circulent les
+  globules ; fibres qui meurent (pâles, membrane rompue) et enzymes qui filent : CPK rose, LDH bleu, lipase orange à
+  l'écran). Porte de bruit réutilisable : **`python3 scripts/voice/gate_intro.py <épisode> [partie]`**.
 
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 

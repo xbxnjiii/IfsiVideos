@@ -10,39 +10,111 @@ import {Live} from '../../brand/bold';
 import {KidneysIcon, Pancreas} from '../../brand/diabetes';
 import {RunIcon, SyringeIcon} from '../../brand/icons';
 import {BurstCell} from '../../brand/labart';
-import {LabFin, LabHook, LabNotion, NextTitle} from '../../brand/labshort';
+import {LabFin, LabNotion, NextTitle} from '../../brand/labshort';
 import {FattyLiverIcon} from '../../brand/liver';
 import {MuscleArm} from '../../brand/renal';
 import {LPI} from '../../brand/theme';
 import {CAP, RedCell} from '../../brand/tubes';
 import {clamp} from '../../brand/ui';
+import {AbsoluteFill} from 'remotion';
+import {Note} from '../../brand/bold';
+import {PixelFull, PX, pxBubble, pxCounter, pxTag} from '../../brand/pixel';
+import {camAt, CamK, shadeScan, toScreen} from '../../brand/pixelcam';
+import {ARM_PT, ARM_VIEW, armOutside, ENZ3, MUSCLE_PT, muscleInside} from '../../brand/pixelmuscle';
+import {label, NOTE_Y, ramp} from '../../brand/pixelshow';
 import {at} from './timeline';
 
 const S = {cap: CAP.gel, label: 'LE TUBE JAUNE · LES ENZYMES', total: 3};
 
+/*
+ * Accroche v2 (2 décembre 2026, demandée : « pareil que la 81 ») : monde pixel + caméra fluide (`pixelcam.tsx`,
+ * `pixelmuscle.tsx`). Image 0 : le bras qui tient un haltère, bulle « LE TUBE JAUNE · LES ENZYMES ? » ; 0,5 s puis un scan
+ * descend du haut vers le bas pendant que la caméra s'approche du biceps ; plongée dans le muscle jusqu'aux fibres
+ * (stries, noyaux, capillaires) ; « meurent » : des fibres pâlissent et se rompent ; « lâchent leurs enzymes dans le
+ * sang » : points roses (CPK) et bleus (LDH) qui filent dans les capillaires ; « trois » : les 3 enzymes ; « tube jaune » :
+ * le tube se remplit ; « tu sais lesquelles ? ». L'ancienne accroche est dans git.
+ */
+const ENZ_LIST: [string, string][] = [['CPK', ENZ3.cpk], ['LDH', ENZ3.ldh], ['LIPASE', ENZ3.lipase]];
+
 export const Hook: React.FC = () => {
-	const frame = useCurrentFrame();
 	const MEURENT = at('intro', 'meurent,');
 	const LACHENT = at('intro', 'lâchent');
+	const SANG = at('intro', 'sang.');
 	const TROIS = at('intro', 'trois');
-	const LESQ = at('intro', 'lesquelles');
-	const burst = interpolate(frame, [LACHENT - 4, LACHENT + 16], [0, 1], clamp);
+	const TUBE = at('intro', 'tube');
+	const TU = at('intro', 'tu');
+	// le bras 0,5 s, puis le scan descend (1,6 s) pendant que la caméra s'approche du biceps
+	const SCAN = 15;
+	const SCAN_END = SCAN + 48;
+	const keys: CamK[] = [
+		{at: 0, x: ARM_VIEW[0], y: ARM_VIEW[1], s: 0.56},
+		{at: SCAN, x: ARM_PT[0] + 14, y: ARM_PT[1] + 10, s: 0.95, dur: 52},
+		{at: SCAN_END - 4, x: MUSCLE_PT[0], y: MUSCLE_PT[1], s: 7, dur: 24},
+		{at: SANG - 18, x: MUSCLE_PT[0] + 0.6, y: MUSCLE_PT[1], s: 22, dur: 24},
+		{at: TU - 12, x: ARM_VIEW[0], y: ARM_VIEW[1], s: 0.7, dur: 26},
+	];
+	const scan = (f: number) => ramp(f, SCAN, SCAN_END);
+	const damage = (f: number) => 0.75 * ramp(f, SCAN_END - 6, LACHENT + 14);
+	const leak = (f: number) => ramp(f, LACHENT, SANG + 10);
+	const fill = (f: number) => ramp(f, TUBE - 4, TUBE + 20);
 	return (
-		<LabHook
-			series={S}
-			title={'Les *enzymes*\ndans le tube *jaune*'}
-			art={<Live render={() => <BurstCell burst={burst} size={340} />} />}
-			chips={[
-				{label: 'CPK', at: TROIS},
-				{label: 'LDH', at: TROIS + 5, tone: LPI.pink},
-				{label: 'lipase', at: TROIS + 10},
-			]}
-			notes={[
-				{text: 'des cellules qui meurent', at: MEURENT - 2},
-				{text: 'tu sais lesquelles ?', at: LESQ - 6},
-			]}
-			punches={[MEURENT + 1, LACHENT + 1, TROIS + 1]}
-		/>
+		<AbsoluteFill>
+			<PixelFull
+				scan={false}
+				fluid
+				hud={(g, f) => {
+					const c = camAt(keys, f);
+					if (f < SCAN_END + 8) pxBubble(g, 'LE TUBE JAUNE', 'LES ENZYMES ?', Infinity, 30, 13);
+					else if (f >= TU - 4) pxBubble(g, 'TU SAIS', 'LESQUELLES ?', Infinity, 30, 13);
+					else pxTag(g, 'LE MUSCLE');
+					pxCounter(g, 0, 3);
+					// réticule sur le biceps (dehors)
+					if (f < SCAN) {
+						const [rx, ry] = toScreen(c, ...ARM_PT);
+						const r = 10 + 2 * Math.sin(f * 0.25);
+						g.ring(rx, ry, r, PX.pink);
+						for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) g.line(rx + dx * (r - 4), ry + dy * (r - 4), rx + dx * (r + 4), ry + dy * (r + 4), PX.pink);
+					}
+					if (f >= SCAN_END + 6 && f < SANG - 18) label(g, f, SCAN_END + 6, SANG - 18, 'ELLES MEURENT', 74, 250, ...toScreen(c, MUSCLE_PT[0] - 3, MUSCLE_PT[1] + 6), PX.pink);
+					if (f >= SANG - 4 && f < TROIS) label(g, f, SANG - 4, TROIS, 'DANS LE SANG', 82, 250, ...toScreen(c, MUSCLE_PT[0] + 0.4, MUSCLE_PT[1] + 2), PX.text);
+					// les 3 enzymes
+					if (f >= TROIS)
+						ENZ_LIST.forEach(([name, col], i) => {
+							if (f < TROIS + i * 5) return;
+							const y = 32 + i * 13;
+							g.rect(116, y - 2, 62, 12, PX.panel);
+							g.rect(119, y + 1, 6, 6, col);
+							g.textS(name, 129, y, PX.text);
+						});
+					// le tube jaune qui se remplit d'enzymes
+					if (f >= TUBE - 6) {
+						const k = ramp(f, TUBE - 6, TUBE + 6);
+						const x = 146 + Math.round((1 - k) * 40);
+						g.rect(x, 96, 22, 10, '#E2B007');
+						g.box(x, 96, 22, 10, PX.panel);
+						g.rect(x + 2, 106, 18, 70, '#EEF3FA');
+						g.box(x + 2, 106, 18, 70, PX.panel);
+						g.rect(x + 3, 140, 16, 8, '#F4F0E0');
+						g.rect(x + 3, 148, 16, 27, '#8E1B2E');
+						g.rect(x + 3, 116, 16, 24, '#F3D98A');
+						const n = Math.round(28 * fill(f));
+						for (let i = 0; i < n; i++) g.rect(x + 4 + ((i * 7) % 13), 118 + ((i * 11) % 20), 2, 2, ENZ_LIST[i % 3][1]);
+						if (k >= 1) g.textS('TUBE', x - 2, 180, PX.text), g.textS('JAUNE', x - 6, 190, '#F5D76E');
+					}
+				}}
+				draw={(g, f) => {
+					const c = camAt(keys, f);
+					const inside = muscleInside({f, s: c.s, flow: f * 0.5, damage: damage(f), leak: leak(f)});
+					shadeScan(g, c, armOutside(), inside, scan(f));
+				}}
+			/>
+			<Note at={MEURENT - 2} to={TROIS - 4} y={NOTE_Y} size={46}>
+				elles lâchent leurs enzymes
+			</Note>
+			<Note at={TROIS - 2} y={NOTE_Y} size={46} tone={LPI.pink}>
+				3 enzymes dans le tube jaune
+			</Note>
+		</AbsoluteFill>
 	);
 };
 
