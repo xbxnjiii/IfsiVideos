@@ -38,6 +38,53 @@ export type HeartState = {
 	lipids?: number;
 	/** espacement des globules (plus grand = moins de sang) */
 	gap?: number;
+	/** battement du cœur 0 → 1 (le cœur se serre un peu) */
+	beat?: number;
+	/** ions visibles entre et dans les cellules du muscle cardiaque 0 → 1 */
+	ions?: number;
+};
+
+/** ions de l'ionogramme : sodium bleu (dehors), potassium rose (dedans), chlore vert (dehors) */
+export const ION_C = {na: LPI.blue, k: LPI.pink, cl: '#7CC24A'} as const;
+/** un point du myocarde loin des coronaires, pour la plongée */
+export const MYO_PT: [number, number] = [76, -78];
+
+/** Cellules du muscle cardiaque de près : fibres ramifiées striées, disques intercalaires, noyau central, ions. */
+const myocyte = (x: number, y: number, sx: number, sy: number, f: number, ions: number) => {
+	// repère tourné : fibres obliques
+	const u = x * 0.94 + y * 0.34;
+	const w = -x * 0.34 + y * 0.94 + 0.8 * Math.sin(u * 0.25);
+	const H = 4.2;
+	const row = Math.floor(w / H);
+	const lw = w / H - row; // 0 → 1 en travers de la fibre
+	const seg = 9 + 3 * hash(row, 2);
+	const su = u + hash(row, 4) * 20;
+	const cell = Math.floor(su / seg);
+	const lu = su / seg - cell;
+	const inGap = lw < 0.1 || lw > 0.9;
+	if (inGap) {
+		// espace entre les cellules : sodium et chlore (dehors)
+		if (ions > 0) {
+			const k = Math.floor((u + f * 0.08) / 1.1);
+			const h = hash(k, row, 3);
+			if (h < 0.4 * ions && Math.abs(((u + f * 0.08) / 1.1 - k) - 0.5) < 0.3 && lw > 0.92) return h < 0.26 * ions ? ION_C.na : ION_C.cl;
+		}
+		return '#E9B7AE';
+	}
+	// disque intercalaire (en escalier) entre deux cellules
+	if (lu < 0.035 + 0.02 * Math.sign(Math.sin(lw * 18))) return '#5E1A22';
+	// noyau central
+	if (Math.hypot((lu - 0.5) * seg * 0.55, (lw - 0.5) * H) < 0.7) return '#5B3A7A';
+	// potassium (dedans)
+	if (ions > 0) {
+		const gx = Math.floor(u / 0.9);
+		const gy = Math.floor(w / 0.9);
+		if (hash(gx, gy, 7) < 0.06 * ions && lw > 0.2 && lw < 0.8) return ION_C.k;
+	}
+	// stries
+	const ph = ((u / 0.7) % 1 + 1) % 1;
+	const base = tone(MUSCLE, 0.45 + 0.25 * Math.sin(lw * Math.PI), sx, sy);
+	return ph < 0.12 ? '#6E1E28' : ph > 0.55 ? mix(base, '#E59A9C', 0.35) : base;
 };
 
 const MUSCLE = ['#6E2420', '#8E2F2B', '#A83E36', '#C45A4C', '#DE7B66'];
@@ -72,7 +119,13 @@ export const heartInside = (st: HeartState) => {
 	const lip = st.lipids ?? 0;
 	const near = smoothstep(4, 9, st.s); // détails de la paroi
 	const blood: Blood = {...ART, r: 1.7, wall: 1.0, flow: st.flow, gap: st.gap ?? 2.6};
-	return (x: number, y: number, sx: number, sy: number): string => {
+	const beat = st.beat ?? 0;
+	const kb = 1 / (1 - 0.035 * beat);
+	const cells = smoothstep(8, 16, st.s);
+	return (x0: number, y0: number, sx: number, sy: number): string => {
+		// battement : le cœur se serre autour de son centre
+		const x = HEART_PT[0] + (x0 - HEART_PT[0]) * kb;
+		const y = HEART_PT[1] + (y0 - HEART_PT[1]) * kb;
 		const rib = (() => {
 			if (st.s > 1.2) return false;
 			for (let k = 0; k < 6; k++) {
@@ -122,6 +175,8 @@ export const heartInside = (st: HeartState) => {
 			const g2 = RCA.near(x, y, 8)?.d ?? 99;
 			const fat = Math.min(g1, g2);
 			if (fat < 6 + 2 * noise(x * 0.3, y * 0.3, 3)) return mix(tone(FAT, 0.5 + 0.3 * noise(x * 0.6, y * 0.6, 4), sx, sy), '#E7DDD0', rib ? 0.35 : 0);
+			// de très près : les cellules du muscle cardiaque et les ions
+			if (cells > 0 && (cells >= 1 || dither(sx, sy, cells))) return myocyte(x, y, sx, sy, st.f, st.ions ?? 0);
 			// fibres du muscle visibles de près
 			const fib = near > 0 ? 0.08 * Math.sin((x * 0.8 - y * 0.5) * 2.2) : 0;
 			const c = tone(MUSCLE, v + fib + 0.04 * (noise(x * 0.12, y * 0.12, 2) - 0.5), sx, sy);

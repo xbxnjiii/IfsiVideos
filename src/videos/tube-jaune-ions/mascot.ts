@@ -7,8 +7,8 @@ const {L, R} = SPOT;
 const LOW = {y: 1790, size: 300};
 
 export const MASCOT: Beat[] = [
-	{at: start('intro') + 40, via: 'pop', key: 'expressions/surprise', ...R, ...LOW},
-	{at: start('intro') + 150, via: 'cut', key: 'expressions/reflechit', ...R, ...LOW},
+	{at: start('intro') + 40, via: 'pop', key: 'expressions/surprise', x: 170, y: 540, size: 250},
+	{at: start('intro') + 150, via: 'cut', key: 'expressions/reflechit', x: 170, y: 540, size: 250},
 	{at: start('sodium') + 8, via: 'hop', dur: 18, key: 'gestes/presente', ...L, ...LOW},
 	{at: start('potassium') + 8, via: 'hop', dur: 18, key: 'gestes/astuce', ...R, ...LOW},
 	{at: start('chlore') + 8, via: 'hop', dur: 18, key: 'gestes/important', ...L, ...LOW},

@@ -8,37 +8,147 @@ import React from 'react';
 import {interpolate, useCurrentFrame} from 'remotion';
 import {EcgMonitor} from '../../brand/arrest';
 import {Live} from '../../brand/bold';
-import {LabFin, LabHook, LabNotion, NextTitle} from '../../brand/labshort';
+import {LabFin, LabNotion, NextTitle} from '../../brand/labshort';
 import {LPI} from '../../brand/theme';
 import {CAP, Ion} from '../../brand/tubes';
 import {clamp} from '../../brand/ui';
 import {CellMap} from '../tube-jaune/Scenes';
+import {AbsoluteFill} from 'remotion';
+import {Note} from '../../brand/bold';
+import {PixelFull, Px, PX, pxBubble, pxCounter, pxTag} from '../../brand/pixel';
+import {camAt, CamK, shadeScan, toScreen} from '../../brand/pixelcam';
+import {HEART_PT, heartInside, ION_C, MYO_PT} from '../../brand/pixelheart';
+import {torsoOutside} from '../../brand/pixelliver';
+import {banner, label, NOTE_Y, ramp} from '../../brand/pixelshow';
 import {at} from './timeline';
 
 const S = {cap: CAP.gel, label: 'LE TUBE JAUNE · LES IONS 1/2', total: 3};
 
+/*
+ * Accroche v2 (3 décembre 2026, demandée : « refais la 83 avec le nouveau style, que le début accroche ») : monde pixel +
+ * caméra fluide (`pixelcam.tsx`, `pixelheart.tsx`). Image 0 : le torse et un moniteur qui bat (72), bulle « LE TUBE JAUNE ·
+ * LES IONS ? » ; 0,5 s puis le scan descend pendant que la caméra s'approche du cœur, qui bat ; « arrêter » : le tracé
+ * devient plat, le cœur s'arrête, flash rose + secousse, bandeau ARRÊT ! ; « cœur » : plongée dans le muscle cardiaque
+ * jusqu'aux cellules, les ions apparaissent (Na⁺ bleu et Cl⁻ vert autour, K⁺ rose dedans) ; « trois » : les 3 ions ;
+ * « tube jaune » : le tube se remplit ; « tu les connais ? » : recul sur le cœur, qui repart. L'ancienne accroche est dans git.
+ */
+const ION_LIST: [string, string][] = [['NA+ SODIUM', ION_C.na], ['K+ POTASSIUM', ION_C.k], ['CL- CHLORE', ION_C.cl]];
+
 export const Hook: React.FC = () => {
 	const ARR = at('intro', 'arrêter');
+	const COEUR = at('intro', 'cœur.');
+	const TUBE = at('intro', 'tube');
 	const IONO = at('intro', "l'ionogramme");
 	const TROIS = at('intro', 'trois');
-	const CONN = at('intro', 'connais');
+	const TU = at('intro', 'tu');
+	const STOP = ARR + 4;
+	const SCAN = 15;
+	const SCAN_END = SCAN + 48;
+	const keys: CamK[] = [
+		{at: 0, x: 0, y: 44, s: 0.54},
+		{at: SCAN, x: HEART_PT[0], y: HEART_PT[1], s: 1.5, dur: 40},
+		{at: COEUR - 6, x: MYO_PT[0], y: MYO_PT[1], s: 16, dur: 28},
+		{at: TUBE - 4, x: MYO_PT[0] + 0.5, y: MYO_PT[1] + 0.3, s: 22, dur: 40},
+		{at: TU - 8, x: HEART_PT[0], y: HEART_PT[1], s: 1.5, dur: 24},
+	];
+	const scan = (f: number) => ramp(f, SCAN, SCAN_END);
+	// le cœur bat (≈ 72 / min), s'arrête sur « arrêter », repart sur « tu les connais ? »
+	const alive = (f: number) => f < STOP || f >= TU;
+	const beat = (f: number) => (alive(f) ? Math.pow(Math.max(0, Math.sin((f / 25) * Math.PI * 2)), 3) : 0);
+	const ions = (f: number) => ramp(f, TUBE - 4, IONO);
+	const fill = (f: number) => ramp(f, TUBE + 6, IONO + 16);
+	// tracé ECG du moniteur (bas de l'écran)
+	const ecg = (g: Px, f: number) => {
+		const x0 = 8, y0 = 250, w = 164, h = 30;
+		const dead = !alive(f);
+		g.rect(x0, y0, w, h, PX.panel);
+		g.box(x0, y0, w, h, dead && Math.floor(f / 6) % 2 === 0 ? PX.pink : PX.line);
+		const mid = y0 + 18;
+		let prev = mid;
+		for (let i = 0; i < w - 40; i++) {
+			const t = f * 2 - (w - 40 - i);
+			const ft = Math.floor(t / 2);
+			const flat = ft >= STOP && ft < TU;
+			const ph = ((t % 50) + 50) % 50;
+			let v = 0;
+			if (!flat) v = ph > 20 && ph < 22 ? 11 : ph >= 22 && ph < 24 ? -5 : ph > 30 && ph < 36 ? 2 : 0;
+			const y = mid - v;
+			g.line(x0 + 3 + i, prev, x0 + 3 + i, y, flat ? PX.pink : '#7CC24A');
+			prev = y;
+		}
+		g.textS(dead ? '0' : '72', x0 + w - 30, y0 + 6, dead ? PX.pink : '#7CC24A', 16);
+	};
 	return (
-		<LabHook
-			series={S}
-			title={'Les *ions*\ndans le tube *jaune*'}
-			art={<Live render={(f) => <EcgMonitor width={540} height={260} rhythm={(t) => (t < ARR + 4 ? 'sinus' : 'flat')} readout={f < ARR + 4 ? '72' : '0'} alert={f >= ARR + 4 ? 1 : 0} />} />}
-			chips={[
-				{label: 'Na⁺ sodium', at: TROIS},
-				{label: 'K⁺ potassium', at: TROIS + 6, tone: LPI.pink},
-				{label: 'Cl⁻ chlore', at: TROIS + 12},
-			]}
-			notes={[
-				{text: "l'ionogramme", at: IONO - 4},
-				{text: 'tu les connais ?', at: CONN - 6},
-			]}
-			punches={[ARR + 1, IONO + 1, TROIS + 1]}
-			shakes={[ARR + 3]}
-		/>
+		<AbsoluteFill>
+			<Live
+				render={(fr) => {
+					const k = fr >= STOP && fr < STOP + 10 ? (STOP + 10 - fr) / 10 : 0;
+					return (
+						<AbsoluteFill style={{transform: `translate(${Math.sin(fr * 2.3) * 22 * k}px, ${Math.cos(fr * 1.7) * 16 * k}px)`}}>
+							<PixelFull
+								scan={false}
+								fluid
+								hud={(g, f) => {
+									const c = camAt(keys, f);
+									if (f < STOP) pxBubble(g, 'LE TUBE JAUNE', 'LES IONS ?', Infinity, 30, 13);
+									else if (f >= TU - 4) pxBubble(g, 'TU LES', 'CONNAIS ?', Infinity, 30, 13);
+									else if (f < COEUR + 10) banner(g, 'ARRET !', 36);
+									else pxTag(g, 'LE COEUR');
+									pxCounter(g, 0, 3);
+									// réticule sur le cœur (dehors)
+									if (f < SCAN) {
+										const [rx, ry] = toScreen(c, ...HEART_PT);
+										const r = 10 + 2 * Math.sin(f * 0.25);
+										g.ring(rx, ry, r, PX.pink);
+										for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) g.line(rx + dx * (r - 4), ry + dy * (r - 4), rx + dx * (r + 4), ry + dy * (r + 4), PX.pink);
+									}
+									if (f >= COEUR + 4 && f < TUBE - 6) label(g, f, COEUR + 4, TUBE - 6, 'SES CELLULES', 60, 200, ...toScreen(c, MYO_PT[0], MYO_PT[1]), PX.text);
+									if (f >= IONO - 4 && f < TROIS) label(g, f, IONO - 4, TROIS, 'DES IONS', 60, 200, ...toScreen(c, MYO_PT[0] + 0.5, MYO_PT[1] + 0.3), PX.pink);
+									// les 3 ions
+									if (f >= TROIS - 2 && f < TU - 2)
+										ION_LIST.forEach(([name, col], i) => {
+											if (f < TROIS - 2 + i * 4) return;
+											const y = 70 + i * 13;
+											g.rect(62, y - 2, 110, 12, PX.panel);
+											g.rect(65, y + 1, 6, 6, col);
+											g.textS(name, 75, y, PX.text);
+										});
+									// le tube jaune qui se remplit d'ions
+									if (f >= TUBE - 6 && f < TU - 8) {
+										const kk = ramp(f, TUBE - 6, TUBE + 6);
+										const x = 146 + Math.round((1 - kk) * 40);
+										g.rect(x, 126, 22, 10, '#E2B007');
+										g.box(x, 126, 22, 10, PX.panel);
+										g.rect(x + 2, 136, 18, 70, '#EEF3FA');
+										g.box(x + 2, 136, 18, 70, PX.panel);
+										g.rect(x + 3, 170, 16, 8, '#F4F0E0');
+										g.rect(x + 3, 178, 16, 27, '#8E1B2E');
+										g.rect(x + 3, 146, 16, 24, '#F3D98A');
+										if (kk >= 1) g.textS('TUBE', x - 2, 210, PX.text), g.textS('JAUNE', x - 8, 220, '#F5D76E');
+										const n = Math.round(27 * fill(f));
+										for (let i = 0; i < n; i++) g.rect(x + 4 + ((i * 7) % 13), 148 + ((i * 11) % 20), 2, 2, ION_LIST[i % 3][1]);
+									}
+									ecg(g, f);
+									// flash rose à l'arrêt
+									if (f >= STOP && f < STOP + 3) for (let yy = 0; yy < 320; yy += 2) g.line(0, yy, 179, yy, PX.pink);
+								}}
+								draw={(g, f) => {
+									const c = camAt(keys, f);
+									const inside = heartInside({f, s: c.s, flow: alive(f) ? f * 0.5 : STOP * 0.5, beat: beat(f), ions: ions(f), gap: alive(f) ? 2.6 : 3.4});
+									shadeScan(g, c, torsoOutside(), inside, scan(f));
+								}}
+							/>
+						</AbsoluteFill>
+					);
+				}}
+			/>
+			<Note at={ARR - 2} to={COEUR + 10} y={NOTE_Y} size={46} tone={LPI.pink}>
+				un potassium de travers…
+			</Note>
+			<Note at={TROIS - 2} y={NOTE_Y} size={46}>
+				3 ions dans le tube jaune
+			</Note>
+		</AbsoluteFill>
 	);
 };
 

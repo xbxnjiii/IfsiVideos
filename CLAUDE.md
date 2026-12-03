@@ -960,6 +960,12 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   brachiales ; de près, les fibres du biceps le long du membre : stries, noyaux en bordure, capillaires où circulent les
   globules ; fibres qui meurent (pâles, membrane rompue) et enzymes qui filent : CPK rose, LDH bleu, lipase orange à
   l'écran). Porte de bruit réutilisable : **`python3 scripts/voice/gate_intro.py <épisode> [partie]`**.
+  **Accroche v2 de la n° 83 (les ions)**, même recette (3 décembre 2026, « que le début accroche ») : torse + moniteur qui
+  bat (72) dès l'image 0, scan + zoom sur le cœur qui bat (`pixelheart.tsx` : `beat`), sur « arrêter » le tracé devient
+  plat, le cœur s'arrête (flash rose, secousse, bandeau ARRET !), plongée directe dans le muscle cardiaque (`myocyte` :
+  cellules striées, disques intercalaires, noyaux ; `ions` : Na⁺ bleu et Cl⁻ vert autour, K⁺ rose dedans, `ION_C`,
+  `MYO_PT`), le tube jaune se remplit d'ions, les 3 ions, recul sur le cœur qui repart sur « tu les connais ? ».
+  Plonger directement à fort zoom (s 16) : à s ≈ 6 le muscle n'est que des rayures (plan vide).
 
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 
