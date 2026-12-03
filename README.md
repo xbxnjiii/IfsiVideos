@@ -129,6 +129,7 @@ pas de logiciel de montage, pas de banque d'images.
 | 116 | Bien peser un patient : accroche « le piège de la balance » (lundi 70, mardi 72 kg), même balance, même moment, même tenue, noter et comparer ; format pixel plein cadre, voix gratuite | `Poids` | [voix/116-poids.script.json](voix/116-poids.script.json) | — |
 | 117 | Bien mesurer la taille : accroche « le matin / le soir » (175 → 174 cm, disques qui se tassent), toise, position (4 points), curseur, patient alité (talon-genou) ; format pixel, voix gratuite | `Taille` | [voix/117-taille.script.json](voix/117-taille.script.json) | — |
 | 118 | L'IMC : accroche « 90 kg, c'est trop ? » (1,70 m trop / 2,00 m normal), calcul, repères OMS, après 70 ans < 22, limites (muscles, œdèmes) ; format pixel, voix gratuite | `IMC` | [voix/118-imc.script.json](voix/118-imc.script.json) | — |
+| 119 | Les 4 tissus : accroche « 4 tissus, tu les connais ? » (4 vignettes vivantes, noms cachés), épithélial (peau, muqueuse, glande), conjonctif (fibroblaste, collagène, graisse, cartilage, os, sang), musculaire (squelettique, cardiaque, lisse), nerveux (neurone, influx, glie) ; format pixel, voix gratuite | `Tissus` | [voix/119-tissus.script.json](voix/119-tissus.script.json) | — |
 
 ## Utilisation
 

@@ -155,7 +155,7 @@ const ELASTIC: Pt[][] = [
 	[[160, 36], [150, 130], [170, 210], [150, 286]],
 	[[-4, 190], [80, 200], [186, 176]],
 ];
-const FIBRO: Pt[] = [
+export const FIBRO: Pt[] = [
 	[64, 92],
 	[118, 140],
 	[40, 168],
@@ -393,12 +393,13 @@ const TILE: Record<TissuePart, Pt> = {epi: [3, 44], conj: [92, 44], musc: [3, 16
 const TILE_NAME: Record<TissuePart, string> = {epi: 'ÉPITHÉLIAL', conj: 'CONJONCTIF', musc: 'MUSCULAIRE', nerv: 'NERVEUX'};
 
 /** Les 4 tissus côte à côte (chaque planche réduite de moitié), nom sous chacune. */
-export const drawTissueGrid = (g: Px, f: number, on: TissuePart[] | null) => {
+export const drawTissueGrid = (g: Px, f: number, on: TissuePart[] | null, named = true, oy = 0) => {
 	(Object.keys(TILE) as TissuePart[]).forEach((k) => {
 		const o = new Px(180, 320);
 		o.fill(PX.bg);
 		TISSUE_DRAW[k](o, f);
-		const [x, y] = TILE[k];
+		const [x, y0] = TILE[k];
+		const y = y0 + oy;
 		const dim = on && !on.includes(k);
 		g.rect(x - 1, y - 1, 87, 108, dim ? PX.line : PX.text);
 		const t = new Px(180, 320);
@@ -410,7 +411,8 @@ export const drawTissueGrid = (g: Px, f: number, on: TissuePart[] | null) => {
 			}
 		void t;
 		g.rect(x, y + 96, 85, 11, PX.panel);
-		g.textS(TILE_NAME[k], x + Math.round((85 - TILE_NAME[k].length * 8) / 2), y + 98, dim ? PX.line : PX.text);
+		const nm = named ? TILE_NAME[k] : '?';
+		g.textS(nm, x + Math.round((85 - nm.length * 8) / 2), y + 98, dim ? PX.line : named ? PX.text : PX.pink);
 	});
 };
 

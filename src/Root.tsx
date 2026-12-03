@@ -238,6 +238,8 @@ import {Taille, TailleProps} from './videos/taille/Taille';
 import {TL as TAILLE_TL} from './videos/taille/timeline';
 import {Imc, ImcProps} from './videos/imc/Imc';
 import {TL as IMC_TL} from './videos/imc/timeline';
+import {Tissus, TissusProps} from './videos/tissus/Tissus';
+import {TL as TISSUS_TL} from './videos/tissus/timeline';
 
 // Format vertical 9:16 pour TikTok / Reels / Shorts.
 const W = 1080;
@@ -1414,6 +1416,16 @@ export const RemotionRoot: React.FC = () => (
 			width={W}
 			height={H}
 			defaultProps={{voice: true, sfx: true} satisfies ImcProps}
+		/>
+		{/* 119 · Tissus */}
+		<Composition
+			id="Tissus"
+			component={Tissus}
+			durationInFrames={TISSUS_TL.total}
+			fps={TISSUS_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies TissusProps}
 		/>
 		{/* contrôle : toutes les images d'une catégorie de la mascotte (cat = expressions, symptomes…) */}
 		<Composition

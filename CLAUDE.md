@@ -1002,6 +1002,16 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   pesée (`room`, `person`, `scale`, `column`, `display`, `kg`) sont exportées par `src/videos/poids/Scenes.tsx` et
   reprises par ces deux vidéos.
 
+- `Tissus` (n° 119, ≈ 67 s, format pixel plein cadre, voix gratuite d'abord, demandé : « comme la vidéo sur la cellule, la
+  vidéo sur les tissus ») : accroche « Ta peau, ton cœur, ton cerveau… tout ton corps est fait de seulement quatre tissus. Tu
+  sais les reconnaître au microscope ? » (image 0 : les 4 vignettes vivantes de `drawTissueGrid`, noms en « ? » (`named`,
+  `oy`), bulle « 4 TISSUS / TU LES CONNAIS ? »), 1 · épithélial (épiderme : cellules serrées, sans vaisseaux ; puis
+  muqueuse de l'intestin `drawColumnar` : microvillosités, cellules caliciformes, glande), 2 · conjonctif (fibroblaste,
+  collagène, substance fondamentale ; puis `drawConjVarieties` : graisse, cartilage, os, sang), 3 · musculaire (fibres qui
+  se contractent ; puis `drawMuscleTypes` : squelettique, cardiaque qui bat, lisse), 4 · nerveux (neurone, influx, cellules
+  gliales), fin = les vignettes nommées au mot, boucle. Planches `src/brand/pixeltissue.tsx`. Mascotte plus petite et plus
+  basse sur l'accroche et la fin (sinon elle cache le nom de la vignette en bas à gauche).
+
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 
 - Connecteur ElevenLabs : voix `Laura` (`MmafIMKg28Wr0yMh8CEB`), modèle `eleven_v4` ; l'ancien flow `6O4tHaBowSG52722wkdC` n'est plus accessible

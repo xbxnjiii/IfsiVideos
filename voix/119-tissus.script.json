@@ -1,0 +1,8 @@
+[
+ {"id": "intro", "rate": "+2%", "text": "Ta peau, ton cœur, ton cerveau… tout ton corps est fait de seulement quatre tissus. Tu sais les reconnaître au microscope ?"},
+ {"id": "epithelial", "rate": "+0%", "text": "Un : le tissu épithélial. Des cellules bien serrées, collées les unes aux autres, et sans vaisseaux. Il recouvre la peau, il tapisse l'intérieur des organes… et il forme les glandes."},
+ {"id": "conjonctif", "rate": "+0%", "text": "Deux : le tissu conjonctif. Peu de cellules, beaucoup de fibres, dans une substance qui les entoure. Il soutient et il relie : la graisse, le cartilage, l'os… et même le sang."},
+ {"id": "musculaire", "rate": "+0%", "text": "Trois : le tissu musculaire. Ses cellules sont des fibres qui se contractent. Il en existe trois : le squelettique, qu'on commande ; le cardiaque, qui bat tout seul ; et le lisse, dans la paroi des organes."},
+ {"id": "nerveux", "rate": "+0%", "text": "Quatre : le tissu nerveux. Des neurones, qui transmettent l'influx nerveux… et des cellules gliales, qui les protègent et les nourrissent."},
+ {"id": "fin", "rate": "+0%", "text": "Épithélial, conjonctif, musculaire, nerveux : quatre tissus pour construire tout le corps."}
+]

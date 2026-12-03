@@ -1,0 +1,768 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 66.038,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.099,
+   "end": 7.12
+  },
+  {
+   "id": "epithelial",
+   "start": 8.618,
+   "end": 20.068
+  },
+  {
+   "id": "conjonctif",
+   "start": 21.6,
+   "end": 33.525
+  },
+  {
+   "id": "musculaire",
+   "start": 35.038,
+   "end": 48.463
+  },
+  {
+   "id": "nerveux",
+   "start": 49.988,
+   "end": 57.963
+  },
+  {
+   "id": "fin",
+   "start": 59.466,
+   "end": 65.166
+  }
+ ],
+ "words": [
+  {
+   "text": "Ta",
+   "start": 0.099,
+   "end": 0.258
+  },
+  {
+   "text": "peau,",
+   "start": 0.271,
+   "end": 0.528
+  },
+  {
+   "text": "ton",
+   "start": 0.7,
+   "end": 0.871
+  },
+  {
+   "text": "cœur,",
+   "start": 0.883,
+   "end": 1.288
+  },
+  {
+   "text": "ton",
+   "start": 1.508,
+   "end": 1.643
+  },
+  {
+   "text": "cerveau…",
+   "start": 1.655,
+   "end": 2.158
+  },
+  {
+   "text": "tout",
+   "start": 2.452,
+   "end": 2.574
+  },
+  {
+   "text": "ton",
+   "start": 2.587,
+   "end": 2.771
+  },
+  {
+   "text": "corps",
+   "start": 2.783,
+   "end": 3.028
+  },
+  {
+   "text": "est",
+   "start": 3.04,
+   "end": 3.089
+  },
+  {
+   "text": "fait",
+   "start": 3.101,
+   "end": 3.261
+  },
+  {
+   "text": "de",
+   "start": 3.273,
+   "end": 3.396
+  },
+  {
+   "text": "seulement",
+   "start": 3.408,
+   "end": 3.751
+  },
+  {
+   "text": "quatre",
+   "start": 3.763,
+   "end": 4.082
+  },
+  {
+   "text": "tissus.",
+   "start": 4.094,
+   "end": 4.511
+  },
+  {
+   "text": "Tu",
+   "start": 5.355,
+   "end": 5.527
+  },
+  {
+   "text": "sais",
+   "start": 5.539,
+   "end": 5.686
+  },
+  {
+   "text": "les",
+   "start": 5.699,
+   "end": 5.797
+  },
+  {
+   "text": "reconnaître",
+   "start": 5.809,
+   "end": 6.336
+  },
+  {
+   "text": "au",
+   "start": 6.348,
+   "end": 6.385
+  },
+  {
+   "text": "microscope ?",
+   "start": 6.397,
+   "end": 7.12
+  },
+  {
+   "text": "Un :",
+   "start": 8.618,
+   "end": 8.843
+  },
+  {
+   "text": "le",
+   "start": 9.056,
+   "end": 9.181
+  },
+  {
+   "text": "tissu",
+   "start": 9.193,
+   "end": 9.53
+  },
+  {
+   "text": "épithélial.",
+   "start": 9.543,
+   "end": 10.343
+  },
+  {
+   "text": "Des",
+   "start": 11.206,
+   "end": 11.381
+  },
+  {
+   "text": "cellules",
+   "start": 11.393,
+   "end": 11.78
+  },
+  {
+   "text": "bien",
+   "start": 11.793,
+   "end": 11.993
+  },
+  {
+   "text": "serrées,",
+   "start": 12.006,
+   "end": 12.431
+  },
+  {
+   "text": "collées",
+   "start": 12.743,
+   "end": 13.018
+  },
+  {
+   "text": "les",
+   "start": 13.03,
+   "end": 13.155
+  },
+  {
+   "text": "unes",
+   "start": 13.168,
+   "end": 13.368
+  },
+  {
+   "text": "aux",
+   "start": 13.381,
+   "end": 13.443
+  },
+  {
+   "text": "autres,",
+   "start": 13.456,
+   "end": 13.843
+  },
+  {
+   "text": "et",
+   "start": 14.093,
+   "end": 14.131
+  },
+  {
+   "text": "sans",
+   "start": 14.143,
+   "end": 14.331
+  },
+  {
+   "text": "vaisseaux.",
+   "start": 14.343,
+   "end": 14.806
+  },
+  {
+   "text": "Il",
+   "start": 15.668,
+   "end": 15.818
+  },
+  {
+   "text": "recouvre",
+   "start": 15.831,
+   "end": 16.268
+  },
+  {
+   "text": "la",
+   "start": 16.28,
+   "end": 16.393
+  },
+  {
+   "text": "peau,",
+   "start": 16.405,
+   "end": 16.655
+  },
+  {
+   "text": "il",
+   "start": 16.918,
+   "end": 17.043
+  },
+  {
+   "text": "tapisse",
+   "start": 17.056,
+   "end": 17.456
+  },
+  {
+   "text": "l'intérieur",
+   "start": 17.468,
+   "end": 17.993
+  },
+  {
+   "text": "des",
+   "start": 18.006,
+   "end": 18.105
+  },
+  {
+   "text": "organes…",
+   "start": 18.118,
+   "end": 18.631
+  },
+  {
+   "text": "et",
+   "start": 18.98,
+   "end": 19.018
+  },
+  {
+   "text": "il",
+   "start": 19.03,
+   "end": 19.143
+  },
+  {
+   "text": "forme",
+   "start": 19.155,
+   "end": 19.431
+  },
+  {
+   "text": "les",
+   "start": 19.443,
+   "end": 19.543
+  },
+  {
+   "text": "glandes.",
+   "start": 19.556,
+   "end": 20.068
+  },
+  {
+   "text": "Deux :",
+   "start": 21.6,
+   "end": 21.962
+  },
+  {
+   "text": "le",
+   "start": 22.188,
+   "end": 22.312
+  },
+  {
+   "text": "tissu",
+   "start": 22.325,
+   "end": 22.613
+  },
+  {
+   "text": "conjonctif.",
+   "start": 22.625,
+   "end": 23.363
+  },
+  {
+   "text": "Peu",
+   "start": 24.212,
+   "end": 24.4
+  },
+  {
+   "text": "de",
+   "start": 24.413,
+   "end": 24.55
+  },
+  {
+   "text": "cellules,",
+   "start": 24.562,
+   "end": 25.05
+  },
+  {
+   "text": "beaucoup",
+   "start": 25.225,
+   "end": 25.475
+  },
+  {
+   "text": "de",
+   "start": 25.488,
+   "end": 25.613
+  },
+  {
+   "text": "fibres,",
+   "start": 25.625,
+   "end": 26.012
+  },
+  {
+   "text": "dans",
+   "start": 26.262,
+   "end": 26.363
+  },
+  {
+   "text": "une",
+   "start": 26.375,
+   "end": 26.55
+  },
+  {
+   "text": "substance",
+   "start": 26.562,
+   "end": 27.062
+  },
+  {
+   "text": "qui",
+   "start": 27.075,
+   "end": 27.2
+  },
+  {
+   "text": "les",
+   "start": 27.212,
+   "end": 27.312
+  },
+  {
+   "text": "entoure.",
+   "start": 27.325,
+   "end": 27.975
+  },
+  {
+   "text": "Il",
+   "start": 28.837,
+   "end": 29.05
+  },
+  {
+   "text": "soutient",
+   "start": 29.062,
+   "end": 29.538
+  },
+  {
+   "text": "et",
+   "start": 29.55,
+   "end": 29.65
+  },
+  {
+   "text": "il",
+   "start": 29.663,
+   "end": 29.788
+  },
+  {
+   "text": "relie :",
+   "start": 29.8,
+   "end": 30.163
+  },
+  {
+   "text": "la",
+   "start": 30.375,
+   "end": 30.512
+  },
+  {
+   "text": "graisse,",
+   "start": 30.525,
+   "end": 31.0
+  },
+  {
+   "text": "le",
+   "start": 31.212,
+   "end": 31.312
+  },
+  {
+   "text": "cartilage,",
+   "start": 31.325,
+   "end": 32.05
+  },
+  {
+   "text": "l'os…",
+   "start": 32.225,
+   "end": 32.6
+  },
+  {
+   "text": "et",
+   "start": 32.85,
+   "end": 32.888
+  },
+  {
+   "text": "même",
+   "start": 32.9,
+   "end": 33.112
+  },
+  {
+   "text": "le",
+   "start": 33.125,
+   "end": 33.225
+  },
+  {
+   "text": "sang.",
+   "start": 33.237,
+   "end": 33.525
+  },
+  {
+   "text": "Trois :",
+   "start": 35.038,
+   "end": 35.388
+  },
+  {
+   "text": "le",
+   "start": 35.601,
+   "end": 35.713
+  },
+  {
+   "text": "tissu",
+   "start": 35.726,
+   "end": 36.026
+  },
+  {
+   "text": "musculaire.",
+   "start": 36.038,
+   "end": 36.726
+  },
+  {
+   "text": "Ses",
+   "start": 37.588,
+   "end": 37.813
+  },
+  {
+   "text": "cellules",
+   "start": 37.826,
+   "end": 38.276
+  },
+  {
+   "text": "sont",
+   "start": 38.288,
+   "end": 38.463
+  },
+  {
+   "text": "des",
+   "start": 38.476,
+   "end": 38.613
+  },
+  {
+   "text": "fibres",
+   "start": 38.626,
+   "end": 38.976
+  },
+  {
+   "text": "qui",
+   "start": 38.988,
+   "end": 39.126
+  },
+  {
+   "text": "se",
+   "start": 39.138,
+   "end": 39.251
+  },
+  {
+   "text": "contractent.",
+   "start": 39.263,
+   "end": 39.988
+  },
+  {
+   "text": "Il",
+   "start": 40.863,
+   "end": 41.063
+  },
+  {
+   "text": "en",
+   "start": 41.076,
+   "end": 41.138
+  },
+  {
+   "text": "existe",
+   "start": 41.151,
+   "end": 41.638
+  },
+  {
+   "text": "trois :",
+   "start": 41.651,
+   "end": 41.976
+  },
+  {
+   "text": "le",
+   "start": 42.213,
+   "end": 42.3
+  },
+  {
+   "text": "squelettique,",
+   "start": 42.313,
+   "end": 42.963
+  },
+  {
+   "text": "qu'on",
+   "start": 43.213,
+   "end": 43.363
+  },
+  {
+   "text": "commande ;",
+   "start": 43.376,
+   "end": 43.813
+  },
+  {
+   "text": "le",
+   "start": 44.088,
+   "end": 44.175
+  },
+  {
+   "text": "cardiaque,",
+   "start": 44.188,
+   "end": 44.763
+  },
+  {
+   "text": "qui",
+   "start": 45.088,
+   "end": 45.238
+  },
+  {
+   "text": "bat",
+   "start": 45.251,
+   "end": 45.413
+  },
+  {
+   "text": "tout",
+   "start": 45.425,
+   "end": 45.588
+  },
+  {
+   "text": "seul ;",
+   "start": 45.601,
+   "end": 45.988
+  },
+  {
+   "text": "et",
+   "start": 46.263,
+   "end": 46.313
+  },
+  {
+   "text": "le",
+   "start": 46.326,
+   "end": 46.451
+  },
+  {
+   "text": "lisse,",
+   "start": 46.463,
+   "end": 46.838
+  },
+  {
+   "text": "dans",
+   "start": 47.175,
+   "end": 47.288
+  },
+  {
+   "text": "la",
+   "start": 47.3,
+   "end": 47.413
+  },
+  {
+   "text": "paroi",
+   "start": 47.425,
+   "end": 47.751
+  },
+  {
+   "text": "des",
+   "start": 47.763,
+   "end": 47.863
+  },
+  {
+   "text": "organes.",
+   "start": 47.876,
+   "end": 48.463
+  },
+  {
+   "text": "Quatre :",
+   "start": 49.988,
+   "end": 50.388
+  },
+  {
+   "text": "le",
+   "start": 50.688,
+   "end": 50.8
+  },
+  {
+   "text": "tissu",
+   "start": 50.813,
+   "end": 51.113
+  },
+  {
+   "text": "nerveux.",
+   "start": 51.125,
+   "end": 51.588
+  },
+  {
+   "text": "Des",
+   "start": 52.45,
+   "end": 52.6
+  },
+  {
+   "text": "neurones,",
+   "start": 52.613,
+   "end": 53.138
+  },
+  {
+   "text": "qui",
+   "start": 53.338,
+   "end": 53.463
+  },
+  {
+   "text": "transmettent",
+   "start": 53.475,
+   "end": 54.038
+  },
+  {
+   "text": "l'influx",
+   "start": 54.05,
+   "end": 54.425
+  },
+  {
+   "text": "nerveux…",
+   "start": 54.438,
+   "end": 54.888
+  },
+  {
+   "text": "et",
+   "start": 55.125,
+   "end": 55.175
+  },
+  {
+   "text": "des",
+   "start": 55.188,
+   "end": 55.325
+  },
+  {
+   "text": "cellules",
+   "start": 55.338,
+   "end": 55.713
+  },
+  {
+   "text": "gliales,",
+   "start": 55.725,
+   "end": 56.238
+  },
+  {
+   "text": "qui",
+   "start": 56.513,
+   "end": 56.638
+  },
+  {
+   "text": "les",
+   "start": 56.651,
+   "end": 56.75
+  },
+  {
+   "text": "protègent",
+   "start": 56.763,
+   "end": 57.3
+  },
+  {
+   "text": "et",
+   "start": 57.313,
+   "end": 57.338
+  },
+  {
+   "text": "les",
+   "start": 57.35,
+   "end": 57.425
+  },
+  {
+   "text": "nourrissent.",
+   "start": 57.438,
+   "end": 57.963
+  },
+  {
+   "text": "Épithélial,",
+   "start": 59.466,
+   "end": 60.316
+  },
+  {
+   "text": "conjonctif,",
+   "start": 60.553,
+   "end": 61.303
+  },
+  {
+   "text": "musculaire,",
+   "start": 61.516,
+   "end": 62.166
+  },
+  {
+   "text": "nerveux :",
+   "start": 62.416,
+   "end": 62.879
+  },
+  {
+   "text": "quatre",
+   "start": 63.203,
+   "end": 63.516
+  },
+  {
+   "text": "tissus",
+   "start": 63.529,
+   "end": 63.853
+  },
+  {
+   "text": "pour",
+   "start": 63.866,
+   "end": 64.041
+  },
+  {
+   "text": "construire",
+   "start": 64.053,
+   "end": 64.466
+  },
+  {
+   "text": "tout",
+   "start": 64.478,
+   "end": 64.603
+  },
+  {
+   "text": "le",
+   "start": 64.616,
+   "end": 64.704
+  },
+  {
+   "text": "corps.",
+   "start": 64.716,
+   "end": 65.166
+  }
+ ]
+}
