@@ -130,6 +130,7 @@ pas de logiciel de montage, pas de banque d'images.
 | 117 | Bien mesurer la taille : accroche « le matin / le soir » (175 → 174 cm, disques qui se tassent), toise, position (4 points), curseur, patient alité (talon-genou) ; format pixel, voix gratuite | `Taille` | [voix/117-taille.script.json](voix/117-taille.script.json) | — |
 | 118 | L'IMC : accroche « 90 kg, c'est trop ? » (1,70 m trop / 2,00 m normal), calcul, repères OMS, après 70 ans < 22, limites (muscles, œdèmes) ; format pixel, voix gratuite | `IMC` | [voix/118-imc.script.json](voix/118-imc.script.json) | — |
 | 119 | Les 4 tissus : accroche « 4 tissus, tu les connais ? » (4 vignettes vivantes, noms cachés), épithélial (peau, muqueuse, glande), conjonctif (fibroblaste, collagène, graisse, cartilage, os, sang), musculaire (squelettique, cardiaque, lisse), nerveux (neurone, influx, glie) ; format pixel, voix gratuite | `Tissus` | [voix/119-tissus.script.json](voix/119-tissus.script.json) | — |
+| 120 | Les 5 organes vitaux : accroche « Cerveau, cœur, poumons, foie, reins : cinq organes vitaux… tu sais où ils se cachent ? » (corps éteint, « ? » sur les organes), un organe = plusieurs tissus (paroi du cœur), puis pour chacun : où (caméra dans le corps) et à quoi il sert (planche) ; format pixel, voix gratuite | `Organes` | [voix/120-organes.script.json](voix/120-organes.script.json) | — |
 
 ## Utilisation
 

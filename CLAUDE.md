@@ -1012,6 +1012,16 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   gliales), fin = les vignettes nommées au mot, boucle. Planches `src/brand/pixeltissue.tsx`. Mascotte plus petite et plus
   basse sur l'accroche et la fin (sinon elle cache le nom de la vignette en bas à gauche).
 
+- `Organes` (n° 120, ≈ 78 s, format pixel plein cadre, voix gratuite d'abord, demandé : « maintenant fais la vidéo sur les
+  organes », suite de la cellule et des tissus) : accroche « Cerveau, cœur, poumons, foie, reins : cinq organes vitaux. Sans
+  un seul d'entre eux, impossible de vivre. Tu sais où ils se cachent ? » (image 0 : le corps `drawOrganism` éteint, descendu
+  sous la bulle (`blit`, DY 38), « ? » roses sur les 5 organes, bulle « 5 ORGANES VITAUX / TU SAIS OÙ ? » ; chaque organe
+  s'allume et se nomme au mot), un organe = plusieurs tissus (cœur puis sa paroi `drawWall` : muscle, conjonctif,
+  épithélium, nerfs), puis pour chacun des 5 un plan « OÙ ? » (le corps, caméra sur l'organe, le reste éteint) et un plan
+  « À QUOI ? » (planche de `pixelbody.tsx`) ; foie : Note « sa droite = ta gauche à l'écran » ; fin = les 5 nommés au mot,
+  boucle. Voix : « pour une même mission » entendu « une main de mission » → « une seule mission » ; « Deux : le cœur, entre… »
+  entendu « le terre » → « Deux : le cœur. Il est entre… ».
+
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 
 - Connecteur ElevenLabs : voix `Laura` (`MmafIMKg28Wr0yMh8CEB`), modèle `eleven_v4` ; l'ancien flow `6O4tHaBowSG52722wkdC` n'est plus accessible

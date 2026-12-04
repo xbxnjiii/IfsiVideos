@@ -1,0 +1,948 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 75.634,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.099,
+   "end": 9.816
+  },
+  {
+   "id": "organe",
+   "start": 11.329,
+   "end": 20.593
+  },
+  {
+   "id": "cerveau",
+   "start": 22.103,
+   "end": 29.737
+  },
+  {
+   "id": "coeur",
+   "start": 31.245,
+   "end": 38.805
+  },
+  {
+   "id": "poumons",
+   "start": 40.315,
+   "end": 48.648
+  },
+  {
+   "id": "foie",
+   "start": 50.153,
+   "end": 58.142
+  },
+  {
+   "id": "reins",
+   "start": 59.655,
+   "end": 67.656
+  },
+  {
+   "id": "fin",
+   "start": 69.181,
+   "end": 74.769
+  }
+ ],
+ "words": [
+  {
+   "text": "Cerveau,",
+   "start": 0.099,
+   "end": 0.7
+  },
+  {
+   "text": "cœur,",
+   "start": 0.92,
+   "end": 1.3
+  },
+  {
+   "text": "poumons,",
+   "start": 1.557,
+   "end": 1.949
+  },
+  {
+   "text": "foie,",
+   "start": 2.256,
+   "end": 2.587
+  },
+  {
+   "text": "reins :",
+   "start": 2.82,
+   "end": 3.077
+  },
+  {
+   "text": "cinq",
+   "start": 3.298,
+   "end": 3.579
+  },
+  {
+   "text": "organes",
+   "start": 3.592,
+   "end": 3.923
+  },
+  {
+   "text": "vitaux.",
+   "start": 3.935,
+   "end": 4.364
+  },
+  {
+   "text": "Sans",
+   "start": 5.208,
+   "end": 5.404
+  },
+  {
+   "text": "un",
+   "start": 5.417,
+   "end": 5.588
+  },
+  {
+   "text": "seul",
+   "start": 5.601,
+   "end": 5.833
+  },
+  {
+   "text": "d'entre",
+   "start": 5.846,
+   "end": 6.213
+  },
+  {
+   "text": "eux,",
+   "start": 6.226,
+   "end": 6.324
+  },
+  {
+   "text": "impossible",
+   "start": 6.691,
+   "end": 7.157
+  },
+  {
+   "text": "de",
+   "start": 7.169,
+   "end": 7.267
+  },
+  {
+   "text": "vivre.",
+   "start": 7.279,
+   "end": 7.696
+  },
+  {
+   "text": "Tu",
+   "start": 8.542,
+   "end": 8.713
+  },
+  {
+   "text": "sais",
+   "start": 8.726,
+   "end": 8.983
+  },
+  {
+   "text": "où",
+   "start": 8.995,
+   "end": 9.118
+  },
+  {
+   "text": "ils",
+   "start": 9.13,
+   "end": 9.24
+  },
+  {
+   "text": "se",
+   "start": 9.252,
+   "end": 9.399
+  },
+  {
+   "text": "cachent ?",
+   "start": 9.412,
+   "end": 9.816
+  },
+  {
+   "text": "Un",
+   "start": 11.329,
+   "end": 11.452
+  },
+  {
+   "text": "organe,",
+   "start": 11.464,
+   "end": 11.966
+  },
+  {
+   "text": "c'est",
+   "start": 12.199,
+   "end": 12.334
+  },
+  {
+   "text": "plusieurs",
+   "start": 12.346,
+   "end": 12.665
+  },
+  {
+   "text": "tissus",
+   "start": 12.677,
+   "end": 12.959
+  },
+  {
+   "text": "réunis",
+   "start": 12.971,
+   "end": 13.327
+  },
+  {
+   "text": "pour",
+   "start": 13.339,
+   "end": 13.486
+  },
+  {
+   "text": "une",
+   "start": 13.498,
+   "end": 13.584
+  },
+  {
+   "text": "seule",
+   "start": 13.596,
+   "end": 13.792
+  },
+  {
+   "text": "mission.",
+   "start": 13.805,
+   "end": 14.246
+  },
+  {
+   "text": "Regarde",
+   "start": 15.09,
+   "end": 15.642
+  },
+  {
+   "text": "la",
+   "start": 15.654,
+   "end": 15.789
+  },
+  {
+   "text": "paroi",
+   "start": 15.801,
+   "end": 16.132
+  },
+  {
+   "text": "du",
+   "start": 16.144,
+   "end": 16.267
+  },
+  {
+   "text": "cœur :",
+   "start": 16.279,
+   "end": 16.634
+  },
+  {
+   "text": "du",
+   "start": 16.88,
+   "end": 17.014
+  },
+  {
+   "text": "muscle,",
+   "start": 17.027,
+   "end": 17.443
+  },
+  {
+   "text": "du",
+   "start": 17.786,
+   "end": 17.897
+  },
+  {
+   "text": "conjonctif,",
+   "start": 17.909,
+   "end": 18.644
+  },
+  {
+   "text": "un",
+   "start": 18.853,
+   "end": 18.902
+  },
+  {
+   "text": "épithélium…",
+   "start": 18.914,
+   "end": 19.686
+  },
+  {
+   "text": "et",
+   "start": 19.956,
+   "end": 20.005
+  },
+  {
+   "text": "des",
+   "start": 20.017,
+   "end": 20.139
+  },
+  {
+   "text": "nerfs.",
+   "start": 20.152,
+   "end": 20.593
+  },
+  {
+   "text": "Un :",
+   "start": 22.103,
+   "end": 22.336
+  },
+  {
+   "text": "le",
+   "start": 22.593,
+   "end": 22.703
+  },
+  {
+   "text": "cerveau,",
+   "start": 22.716,
+   "end": 23.23
+  },
+  {
+   "text": "protégé",
+   "start": 23.476,
+   "end": 23.978
+  },
+  {
+   "text": "par",
+   "start": 23.99,
+   "end": 24.137
+  },
+  {
+   "text": "le",
+   "start": 24.15,
+   "end": 24.26
+  },
+  {
+   "text": "crâne.",
+   "start": 24.272,
+   "end": 24.787
+  },
+  {
+   "text": "Il",
+   "start": 25.644,
+   "end": 25.828
+  },
+  {
+   "text": "reçoit",
+   "start": 25.84,
+   "end": 26.171
+  },
+  {
+   "text": "les",
+   "start": 26.183,
+   "end": 26.293
+  },
+  {
+   "text": "messages",
+   "start": 26.305,
+   "end": 26.734
+  },
+  {
+   "text": "du",
+   "start": 26.747,
+   "end": 26.869
+  },
+  {
+   "text": "corps",
+   "start": 26.881,
+   "end": 27.2
+  },
+  {
+   "text": "et",
+   "start": 27.212,
+   "end": 27.249
+  },
+  {
+   "text": "il",
+   "start": 27.261,
+   "end": 27.384
+  },
+  {
+   "text": "commande",
+   "start": 27.396,
+   "end": 27.739
+  },
+  {
+   "text": "tout,",
+   "start": 27.752,
+   "end": 27.96
+  },
+  {
+   "text": "grâce",
+   "start": 28.315,
+   "end": 28.573
+  },
+  {
+   "text": "à",
+   "start": 28.585,
+   "end": 28.622
+  },
+  {
+   "text": "la",
+   "start": 28.634,
+   "end": 28.744
+  },
+  {
+   "text": "moelle",
+   "start": 28.756,
+   "end": 29.038
+  },
+  {
+   "text": "et",
+   "start": 29.051,
+   "end": 29.136
+  },
+  {
+   "text": "aux",
+   "start": 29.149,
+   "end": 29.222
+  },
+  {
+   "text": "nerfs.",
+   "start": 29.234,
+   "end": 29.737
+  },
+  {
+   "text": "Deux :",
+   "start": 31.245,
+   "end": 31.54
+  },
+  {
+   "text": "le",
+   "start": 31.822,
+   "end": 31.944
+  },
+  {
+   "text": "cœur.",
+   "start": 31.956,
+   "end": 32.41
+  },
+  {
+   "text": "Il",
+   "start": 33.254,
+   "end": 33.45
+  },
+  {
+   "text": "est",
+   "start": 33.462,
+   "end": 33.523
+  },
+  {
+   "text": "entre",
+   "start": 33.536,
+   "end": 33.781
+  },
+  {
+   "text": "les",
+   "start": 33.793,
+   "end": 33.903
+  },
+  {
+   "text": "deux",
+   "start": 33.916,
+   "end": 34.05
+  },
+  {
+   "text": "poumons,",
+   "start": 34.063,
+   "end": 34.406
+  },
+  {
+   "text": "un",
+   "start": 34.724,
+   "end": 34.773
+  },
+  {
+   "text": "peu",
+   "start": 34.786,
+   "end": 34.92
+  },
+  {
+   "text": "à",
+   "start": 34.933,
+   "end": 35.006
+  },
+  {
+   "text": "gauche.",
+   "start": 35.019,
+   "end": 35.447
+  },
+  {
+   "text": "C'est",
+   "start": 36.293,
+   "end": 36.465
+  },
+  {
+   "text": "une",
+   "start": 36.477,
+   "end": 36.697
+  },
+  {
+   "text": "pompe :",
+   "start": 36.71,
+   "end": 37.028
+  },
+  {
+   "text": "il",
+   "start": 37.286,
+   "end": 37.384
+  },
+  {
+   "text": "envoie",
+   "start": 37.396,
+   "end": 37.653
+  },
+  {
+   "text": "le",
+   "start": 37.666,
+   "end": 37.788
+  },
+  {
+   "text": "sang",
+   "start": 37.8,
+   "end": 37.96
+  },
+  {
+   "text": "dans",
+   "start": 37.972,
+   "end": 38.095
+  },
+  {
+   "text": "tout",
+   "start": 38.107,
+   "end": 38.229
+  },
+  {
+   "text": "le",
+   "start": 38.242,
+   "end": 38.327
+  },
+  {
+   "text": "corps.",
+   "start": 38.34,
+   "end": 38.805
+  },
+  {
+   "text": "Trois :",
+   "start": 40.315,
+   "end": 40.707
+  },
+  {
+   "text": "les",
+   "start": 40.965,
+   "end": 41.075
+  },
+  {
+   "text": "poumons,",
+   "start": 41.087,
+   "end": 41.491
+  },
+  {
+   "text": "dans",
+   "start": 41.651,
+   "end": 41.773
+  },
+  {
+   "text": "la",
+   "start": 41.786,
+   "end": 41.896
+  },
+  {
+   "text": "cage",
+   "start": 41.908,
+   "end": 42.165
+  },
+  {
+   "text": "thoracique,",
+   "start": 42.178,
+   "end": 42.803
+  },
+  {
+   "text": "posés",
+   "start": 43.023,
+   "end": 43.293
+  },
+  {
+   "text": "sur",
+   "start": 43.305,
+   "end": 43.44
+  },
+  {
+   "text": "le",
+   "start": 43.452,
+   "end": 43.563
+  },
+  {
+   "text": "diaphragme.",
+   "start": 43.575,
+   "end": 44.261
+  },
+  {
+   "text": "Ils",
+   "start": 45.118,
+   "end": 45.29
+  },
+  {
+   "text": "font",
+   "start": 45.302,
+   "end": 45.462
+  },
+  {
+   "text": "entrer",
+   "start": 45.474,
+   "end": 45.792
+  },
+  {
+   "text": "l'oxygène",
+   "start": 45.805,
+   "end": 46.381
+  },
+  {
+   "text": "dans",
+   "start": 46.393,
+   "end": 46.515
+  },
+  {
+   "text": "le",
+   "start": 46.528,
+   "end": 46.65
+  },
+  {
+   "text": "sang…",
+   "start": 46.663,
+   "end": 46.895
+  },
+  {
+   "text": "et",
+   "start": 47.104,
+   "end": 47.153
+  },
+  {
+   "text": "sortir",
+   "start": 47.165,
+   "end": 47.582
+  },
+  {
+   "text": "le",
+   "start": 47.594,
+   "end": 47.704
+  },
+  {
+   "text": "gaz",
+   "start": 47.717,
+   "end": 47.949
+  },
+  {
+   "text": "carbonique.",
+   "start": 47.962,
+   "end": 48.648
+  },
+  {
+   "text": "Quatre :",
+   "start": 50.153,
+   "end": 50.545
+  },
+  {
+   "text": "le",
+   "start": 50.717,
+   "end": 50.815
+  },
+  {
+   "text": "foie,",
+   "start": 50.827,
+   "end": 51.158
+  },
+  {
+   "text": "en",
+   "start": 51.379,
+   "end": 51.501
+  },
+  {
+   "text": "haut",
+   "start": 51.513,
+   "end": 51.587
+  },
+  {
+   "text": "à",
+   "start": 51.599,
+   "end": 51.673
+  },
+  {
+   "text": "droite",
+   "start": 51.685,
+   "end": 52.004
+  },
+  {
+   "text": "du",
+   "start": 52.016,
+   "end": 52.138
+  },
+  {
+   "text": "ventre,",
+   "start": 52.151,
+   "end": 52.543
+  },
+  {
+   "text": "juste",
+   "start": 52.898,
+   "end": 53.205
+  },
+  {
+   "text": "sous",
+   "start": 53.217,
+   "end": 53.376
+  },
+  {
+   "text": "les",
+   "start": 53.388,
+   "end": 53.499
+  },
+  {
+   "text": "côtes.",
+   "start": 53.511,
+   "end": 53.952
+  },
+  {
+   "text": "Il",
+   "start": 54.797,
+   "end": 54.968
+  },
+  {
+   "text": "nettoie",
+   "start": 54.98,
+   "end": 55.299
+  },
+  {
+   "text": "le",
+   "start": 55.311,
+   "end": 55.434
+  },
+  {
+   "text": "sang,",
+   "start": 55.446,
+   "end": 55.703
+  },
+  {
+   "text": "il",
+   "start": 56.022,
+   "end": 56.132
+  },
+  {
+   "text": "stocke",
+   "start": 56.145,
+   "end": 56.476
+  },
+  {
+   "text": "du",
+   "start": 56.488,
+   "end": 56.623
+  },
+  {
+   "text": "sucre",
+   "start": 56.635,
+   "end": 57.015
+  },
+  {
+   "text": "et",
+   "start": 57.027,
+   "end": 57.076
+  },
+  {
+   "text": "il",
+   "start": 57.088,
+   "end": 57.199
+  },
+  {
+   "text": "fabrique",
+   "start": 57.211,
+   "end": 57.615
+  },
+  {
+   "text": "la",
+   "start": 57.628,
+   "end": 57.738
+  },
+  {
+   "text": "bile.",
+   "start": 57.75,
+   "end": 58.142
+  },
+  {
+   "text": "Cinq :",
+   "start": 59.655,
+   "end": 60.096
+  },
+  {
+   "text": "les",
+   "start": 60.255,
+   "end": 60.39
+  },
+  {
+   "text": "reins,",
+   "start": 60.403,
+   "end": 60.648
+  },
+  {
+   "text": "dans",
+   "start": 60.831,
+   "end": 60.979
+  },
+  {
+   "text": "le",
+   "start": 60.991,
+   "end": 61.126
+  },
+  {
+   "text": "dos,",
+   "start": 61.138,
+   "end": 61.371
+  },
+  {
+   "text": "de",
+   "start": 61.591,
+   "end": 61.726
+  },
+  {
+   "text": "chaque",
+   "start": 61.738,
+   "end": 61.996
+  },
+  {
+   "text": "côté",
+   "start": 62.008,
+   "end": 62.278
+  },
+  {
+   "text": "de",
+   "start": 62.29,
+   "end": 62.388
+  },
+  {
+   "text": "la",
+   "start": 62.4,
+   "end": 62.51
+  },
+  {
+   "text": "colonne.",
+   "start": 62.523,
+   "end": 63.05
+  },
+  {
+   "text": "Ils",
+   "start": 63.894,
+   "end": 64.078
+  },
+  {
+   "text": "filtrent",
+   "start": 64.09,
+   "end": 64.482
+  },
+  {
+   "text": "le",
+   "start": 64.495,
+   "end": 64.629
+  },
+  {
+   "text": "sang",
+   "start": 64.642,
+   "end": 64.85
+  },
+  {
+   "text": "et",
+   "start": 64.862,
+   "end": 64.936
+  },
+  {
+   "text": "fabriquent",
+   "start": 64.948,
+   "end": 65.353
+  },
+  {
+   "text": "l'urine,",
+   "start": 65.365,
+   "end": 65.794
+  },
+  {
+   "text": "qui",
+   "start": 66.027,
+   "end": 66.174
+  },
+  {
+   "text": "descend",
+   "start": 66.186,
+   "end": 66.505
+  },
+  {
+   "text": "ensuite",
+   "start": 66.517,
+   "end": 66.958
+  },
+  {
+   "text": "dans",
+   "start": 66.97,
+   "end": 67.093
+  },
+  {
+   "text": "la",
+   "start": 67.105,
+   "end": 67.179
+  },
+  {
+   "text": "vessie.",
+   "start": 67.191,
+   "end": 67.656
+  },
+  {
+   "text": "Cerveau,",
+   "start": 69.181,
+   "end": 69.757
+  },
+  {
+   "text": "cœur,",
+   "start": 69.978,
+   "end": 70.357
+  },
+  {
+   "text": "poumons,",
+   "start": 70.652,
+   "end": 71.032
+  },
+  {
+   "text": "foie,",
+   "start": 71.338,
+   "end": 71.681
+  },
+  {
+   "text": "reins :",
+   "start": 71.889,
+   "end": 72.159
+  },
+  {
+   "text": "cinq",
+   "start": 72.367,
+   "end": 72.649
+  },
+  {
+   "text": "organes",
+   "start": 72.661,
+   "end": 72.992
+  },
+  {
+   "text": "vitaux,",
+   "start": 73.005,
+   "end": 73.421
+  },
+  {
+   "text": "chacun",
+   "start": 73.728,
+   "end": 74.058
+  },
+  {
+   "text": "à",
+   "start": 74.071,
+   "end": 74.132
+  },
+  {
+   "text": "sa",
+   "start": 74.144,
+   "end": 74.279
+  },
+  {
+   "text": "place.",
+   "start": 74.291,
+   "end": 74.769
+  }
+ ]
+}

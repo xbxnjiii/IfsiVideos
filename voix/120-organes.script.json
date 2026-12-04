@@ -1,0 +1,10 @@
+[
+ {"id": "intro", "rate": "+2%", "text": "Cerveau, cœur, poumons, foie, reins : cinq organes vitaux. Sans un seul d'entre eux, impossible de vivre. Tu sais où ils se cachent ?"},
+ {"id": "organe", "rate": "+2%", "text": "Un organe, c'est plusieurs tissus réunis pour une seule mission. Regarde la paroi du cœur : du muscle, du conjonctif, un épithélium… et des nerfs."},
+ {"id": "cerveau", "rate": "+2%", "text": "Un : le cerveau, protégé par le crâne. Il reçoit les messages du corps et il commande tout, grâce à la moelle et aux nerfs."},
+ {"id": "coeur", "rate": "+2%", "text": "Deux : le cœur. Il est entre les deux poumons, un peu à gauche. C'est une pompe : il envoie le sang dans tout le corps."},
+ {"id": "poumons", "rate": "+2%", "text": "Trois : les poumons, dans la cage thoracique, posés sur le diaphragme. Ils font entrer l'oxygène dans le sang… et sortir le gaz carbonique."},
+ {"id": "foie", "rate": "+2%", "text": "Quatre : le foie, en haut à droite du ventre, juste sous les côtes. Il nettoie le sang, il stocke du sucre et il fabrique la bile."},
+ {"id": "reins", "rate": "+2%", "text": "Cinq : les reins, dans le dos, de chaque côté de la colonne. Ils filtrent le sang et fabriquent l'urine, qui descend ensuite dans la vessie."},
+ {"id": "fin", "rate": "+2%", "text": "Cerveau, cœur, poumons, foie, reins : cinq organes vitaux, chacun à sa place."}
+]
