@@ -242,6 +242,8 @@ import {Tissus, TissusProps} from './videos/tissus/Tissus';
 import {TL as TISSUS_TL} from './videos/tissus/timeline';
 import {Organes, OrganesProps} from './videos/organes/Organes';
 import {TL as ORGANES_TL} from './videos/organes/timeline';
+import {Appareils, AppareilsProps} from './videos/appareils/Appareils';
+import {TL as APPAREILS_TL} from './videos/appareils/timeline';
 
 // Format vertical 9:16 pour TikTok / Reels / Shorts.
 const W = 1080;
@@ -1438,6 +1440,16 @@ export const RemotionRoot: React.FC = () => (
 			width={W}
 			height={H}
 			defaultProps={{voice: true, sfx: true} satisfies OrganesProps}
+		/>
+		{/* 121 · Appareils */}
+		<Composition
+			id="Appareils"
+			component={Appareils}
+			durationInFrames={APPAREILS_TL.total}
+			fps={APPAREILS_TL.fps}
+			width={W}
+			height={H}
+			defaultProps={{voice: true, sfx: true} satisfies AppareilsProps}
 		/>
 		{/* contrôle : toutes les images d'une catégorie de la mascotte (cat = expressions, symptomes…) */}
 		<Composition

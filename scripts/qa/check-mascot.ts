@@ -240,6 +240,8 @@ import * as tissus from '../../src/videos/tissus/mascot';
 import * as tissusTL from '../../src/videos/tissus/timeline';
 import * as organes from '../../src/videos/organes/mascot';
 import * as organesTL from '../../src/videos/organes/timeline';
+import * as appareils from '../../src/videos/appareils/mascot';
+import * as appareilsTL from '../../src/videos/appareils/timeline';
 
 const VIDEOS: Record<string, [typeof constantes.MASCOT, typeof constantesTL.TL]> = {
 	constantes: [constantes.MASCOT, constantesTL.TL],
@@ -361,6 +363,7 @@ const VIDEOS: Record<string, [typeof constantes.MASCOT, typeof constantesTL.TL]>
 	'imc': [imc.MASCOT, imcTL.TL],
 	'tissus': [tissus.MASCOT, tissusTL.TL],
 	'organes': [organes.MASCOT, organesTL.TL],
+	'appareils': [appareils.MASCOT, appareilsTL.TL],
 };
 const name = process.argv[2] ?? 'constantes';
 const [MASCOT, TL] = VIDEOS[name];

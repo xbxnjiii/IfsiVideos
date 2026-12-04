@@ -1,0 +1,868 @@
+{
+ "voice": "voix.wav (tts_voix.py)",
+ "duration": 82.858,
+ "sections": [
+  {
+   "id": "intro",
+   "start": 0.099,
+   "end": 8.701
+  },
+  {
+   "id": "definition",
+   "start": 10.201,
+   "end": 19.967
+  },
+  {
+   "id": "cardio",
+   "start": 21.479,
+   "end": 30.755
+  },
+  {
+   "id": "respi",
+   "start": 32.277,
+   "end": 42.325
+  },
+  {
+   "id": "nerveux",
+   "start": 43.819,
+   "end": 53.168
+  },
+  {
+   "id": "digestif",
+   "start": 54.689,
+   "end": 64.1
+  },
+  {
+   "id": "urinaire",
+   "start": 65.607,
+   "end": 74.135
+  },
+  {
+   "id": "fin",
+   "start": 75.637,
+   "end": 81.997
+  }
+ ],
+ "words": [
+  {
+   "text": "Pouls,",
+   "start": 0.099,
+   "end": 0.307
+  },
+  {
+   "text": "respiration,",
+   "start": 0.528,
+   "end": 1.374
+  },
+  {
+   "text": "conscience,",
+   "start": 1.643,
+   "end": 2.305
+  },
+  {
+   "text": "transit,",
+   "start": 2.526,
+   "end": 3.028
+  },
+  {
+   "text": "diurèse :",
+   "start": 3.236,
+   "end": 3.812
+  },
+  {
+   "text": "chaque",
+   "start": 4.106,
+   "end": 4.376
+  },
+  {
+   "text": "surveillance",
+   "start": 4.388,
+   "end": 4.976
+  },
+  {
+   "text": "infirmière",
+   "start": 4.989,
+   "end": 5.577
+  },
+  {
+   "text": "regarde",
+   "start": 5.589,
+   "end": 6.006
+  },
+  {
+   "text": "un",
+   "start": 6.018,
+   "end": 6.067
+  },
+  {
+   "text": "appareil",
+   "start": 6.079,
+   "end": 6.496
+  },
+  {
+   "text": "du",
+   "start": 6.508,
+   "end": 6.619
+  },
+  {
+   "text": "corps.",
+   "start": 6.631,
+   "end": 6.986
+  },
+  {
+   "text": "Tu",
+   "start": 7.831,
+   "end": 7.978
+  },
+  {
+   "text": "sais",
+   "start": 7.99,
+   "end": 8.137
+  },
+  {
+   "text": "lesquels ?",
+   "start": 8.149,
+   "end": 8.701
+  },
+  {
+   "text": "Un",
+   "start": 10.201,
+   "end": 10.324
+  },
+  {
+   "text": "appareil,",
+   "start": 10.336,
+   "end": 10.912
+  },
+  {
+   "text": "ou",
+   "start": 11.12,
+   "end": 11.157
+  },
+  {
+   "text": "système,",
+   "start": 11.169,
+   "end": 11.708
+  },
+  {
+   "text": "c'est",
+   "start": 11.953,
+   "end": 12.1
+  },
+  {
+   "text": "plusieurs",
+   "start": 12.113,
+   "end": 12.444
+  },
+  {
+   "text": "organes",
+   "start": 12.456,
+   "end": 12.909
+  },
+  {
+   "text": "qui",
+   "start": 12.922,
+   "end": 13.044
+  },
+  {
+   "text": "travaillent",
+   "start": 13.056,
+   "end": 13.424
+  },
+  {
+   "text": "ensemble",
+   "start": 13.436,
+   "end": 13.853
+  },
+  {
+   "text": "pour",
+   "start": 13.865,
+   "end": 14.025
+  },
+  {
+   "text": "une",
+   "start": 14.037,
+   "end": 14.123
+  },
+  {
+   "text": "grande",
+   "start": 14.135,
+   "end": 14.355
+  },
+  {
+   "text": "fonction.",
+   "start": 14.368,
+   "end": 14.895
+  },
+  {
+   "text": "Ton",
+   "start": 15.752,
+   "end": 15.923
+  },
+  {
+   "text": "corps",
+   "start": 15.935,
+   "end": 16.193
+  },
+  {
+   "text": "en",
+   "start": 16.205,
+   "end": 16.291
+  },
+  {
+   "text": "compte",
+   "start": 16.303,
+   "end": 16.56
+  },
+  {
+   "text": "onze.",
+   "start": 16.573,
+   "end": 16.903
+  },
+  {
+   "text": "Voici",
+   "start": 17.749,
+   "end": 18.19
+  },
+  {
+   "text": "les",
+   "start": 18.203,
+   "end": 18.313
+  },
+  {
+   "text": "cinq",
+   "start": 18.325,
+   "end": 18.631
+  },
+  {
+   "text": "que",
+   "start": 18.644,
+   "end": 18.791
+  },
+  {
+   "text": "tu",
+   "start": 18.803,
+   "end": 18.926
+  },
+  {
+   "text": "surveilles",
+   "start": 18.938,
+   "end": 19.281
+  },
+  {
+   "text": "chaque",
+   "start": 19.293,
+   "end": 19.514
+  },
+  {
+   "text": "jour.",
+   "start": 19.526,
+   "end": 19.967
+  },
+  {
+   "text": "Un :",
+   "start": 21.479,
+   "end": 21.687
+  },
+  {
+   "text": "l'appareil",
+   "start": 22.03,
+   "end": 22.521
+  },
+  {
+   "text": "cardiovasculaire.",
+   "start": 22.533,
+   "end": 23.55
+  },
+  {
+   "text": "Le",
+   "start": 24.395,
+   "end": 24.615
+  },
+  {
+   "text": "cœur,",
+   "start": 24.628,
+   "end": 24.971
+  },
+  {
+   "text": "les",
+   "start": 25.265,
+   "end": 25.363
+  },
+  {
+   "text": "artères",
+   "start": 25.375,
+   "end": 25.865
+  },
+  {
+   "text": "et",
+   "start": 25.878,
+   "end": 25.902
+  },
+  {
+   "text": "les",
+   "start": 25.914,
+   "end": 26.025
+  },
+  {
+   "text": "veines",
+   "start": 26.037,
+   "end": 26.368
+  },
+  {
+   "text": "font",
+   "start": 26.38,
+   "end": 26.539
+  },
+  {
+   "text": "circuler",
+   "start": 26.552,
+   "end": 26.993
+  },
+  {
+   "text": "le",
+   "start": 27.005,
+   "end": 27.115
+  },
+  {
+   "text": "sang.",
+   "start": 27.128,
+   "end": 27.336
+  },
+  {
+   "text": "Tu",
+   "start": 28.181,
+   "end": 28.328
+  },
+  {
+   "text": "le",
+   "start": 28.341,
+   "end": 28.451
+  },
+  {
+   "text": "surveilles",
+   "start": 28.463,
+   "end": 28.917
+  },
+  {
+   "text": "avec",
+   "start": 28.929,
+   "end": 29.186
+  },
+  {
+   "text": "le",
+   "start": 29.199,
+   "end": 29.333
+  },
+  {
+   "text": "pouls",
+   "start": 29.346,
+   "end": 29.517
+  },
+  {
+   "text": "et",
+   "start": 29.529,
+   "end": 29.566
+  },
+  {
+   "text": "la",
+   "start": 29.579,
+   "end": 29.701
+  },
+  {
+   "text": "tension",
+   "start": 29.713,
+   "end": 30.044
+  },
+  {
+   "text": "artérielle.",
+   "start": 30.056,
+   "end": 30.755
+  },
+  {
+   "text": "Deux :",
+   "start": 32.277,
+   "end": 32.584
+  },
+  {
+   "text": "l'appareil",
+   "start": 32.902,
+   "end": 33.393
+  },
+  {
+   "text": "respiratoire.",
+   "start": 33.405,
+   "end": 34.324
+  },
+  {
+   "text": "La",
+   "start": 35.169,
+   "end": 35.279
+  },
+  {
+   "text": "trachée,",
+   "start": 35.291,
+   "end": 35.769
+  },
+  {
+   "text": "les",
+   "start": 36.014,
+   "end": 36.125
+  },
+  {
+   "text": "bronches",
+   "start": 36.137,
+   "end": 36.529
+  },
+  {
+   "text": "et",
+   "start": 36.541,
+   "end": 36.578
+  },
+  {
+   "text": "les",
+   "start": 36.59,
+   "end": 36.713
+  },
+  {
+   "text": "poumons",
+   "start": 36.725,
+   "end": 37.093
+  },
+  {
+   "text": "apportent",
+   "start": 37.105,
+   "end": 37.497
+  },
+  {
+   "text": "l'oxygène.",
+   "start": 37.509,
+   "end": 38.22
+  },
+  {
+   "text": "Tu",
+   "start": 39.078,
+   "end": 39.225
+  },
+  {
+   "text": "le",
+   "start": 39.237,
+   "end": 39.347
+  },
+  {
+   "text": "surveilles",
+   "start": 39.359,
+   "end": 39.788
+  },
+  {
+   "text": "avec",
+   "start": 39.801,
+   "end": 40.033
+  },
+  {
+   "text": "la",
+   "start": 40.046,
+   "end": 40.156
+  },
+  {
+   "text": "fréquence",
+   "start": 40.168,
+   "end": 40.658
+  },
+  {
+   "text": "respiratoire",
+   "start": 40.671,
+   "end": 41.455
+  },
+  {
+   "text": "et",
+   "start": 41.467,
+   "end": 41.492
+  },
+  {
+   "text": "la",
+   "start": 41.504,
+   "end": 41.602
+  },
+  {
+   "text": "saturation.",
+   "start": 41.614,
+   "end": 42.325
+  },
+  {
+   "text": "Trois :",
+   "start": 43.819,
+   "end": 44.174
+  },
+  {
+   "text": "le",
+   "start": 44.407,
+   "end": 44.518
+  },
+  {
+   "text": "système",
+   "start": 44.53,
+   "end": 44.946
+  },
+  {
+   "text": "nerveux.",
+   "start": 44.959,
+   "end": 45.449
+  },
+  {
+   "text": "Le",
+   "start": 46.294,
+   "end": 46.49
+  },
+  {
+   "text": "cerveau,",
+   "start": 46.502,
+   "end": 46.968
+  },
+  {
+   "text": "la",
+   "start": 47.311,
+   "end": 47.434
+  },
+  {
+   "text": "moelle",
+   "start": 47.446,
+   "end": 47.728
+  },
+  {
+   "text": "et",
+   "start": 47.74,
+   "end": 47.765
+  },
+  {
+   "text": "les",
+   "start": 47.777,
+   "end": 47.887
+  },
+  {
+   "text": "nerfs",
+   "start": 47.899,
+   "end": 48.279
+  },
+  {
+   "text": "reçoivent",
+   "start": 48.292,
+   "end": 48.72
+  },
+  {
+   "text": "les",
+   "start": 48.733,
+   "end": 48.831
+  },
+  {
+   "text": "messages",
+   "start": 48.843,
+   "end": 49.272
+  },
+  {
+   "text": "et",
+   "start": 49.284,
+   "end": 49.333
+  },
+  {
+   "text": "commandent",
+   "start": 49.346,
+   "end": 49.689
+  },
+  {
+   "text": "le",
+   "start": 49.701,
+   "end": 49.811
+  },
+  {
+   "text": "corps.",
+   "start": 49.823,
+   "end": 50.24
+  },
+  {
+   "text": "Tu",
+   "start": 51.085,
+   "end": 51.245
+  },
+  {
+   "text": "le",
+   "start": 51.257,
+   "end": 51.367
+  },
+  {
+   "text": "surveilles",
+   "start": 51.379,
+   "end": 51.857
+  },
+  {
+   "text": "avec",
+   "start": 51.87,
+   "end": 52.115
+  },
+  {
+   "text": "l'état",
+   "start": 52.127,
+   "end": 52.397
+  },
+  {
+   "text": "de",
+   "start": 52.409,
+   "end": 52.494
+  },
+  {
+   "text": "conscience.",
+   "start": 52.507,
+   "end": 53.168
+  },
+  {
+   "text": "Quatre :",
+   "start": 54.689,
+   "end": 55.118
+  },
+  {
+   "text": "l'appareil",
+   "start": 55.4,
+   "end": 55.878
+  },
+  {
+   "text": "digestif.",
+   "start": 55.89,
+   "end": 56.552
+  },
+  {
+   "text": "L'œsophage,",
+   "start": 57.384,
+   "end": 58.119
+  },
+  {
+   "text": "l'estomac,",
+   "start": 58.377,
+   "end": 58.928
+  },
+  {
+   "text": "les",
+   "start": 59.296,
+   "end": 59.382
+  },
+  {
+   "text": "intestins",
+   "start": 59.394,
+   "end": 60.019
+  },
+  {
+   "text": "et",
+   "start": 60.031,
+   "end": 60.08
+  },
+  {
+   "text": "le",
+   "start": 60.092,
+   "end": 60.19
+  },
+  {
+   "text": "foie",
+   "start": 60.203,
+   "end": 60.374
+  },
+  {
+   "text": "transforment",
+   "start": 60.387,
+   "end": 60.889
+  },
+  {
+   "text": "les",
+   "start": 60.901,
+   "end": 60.987
+  },
+  {
+   "text": "aliments.",
+   "start": 60.999,
+   "end": 61.514
+  },
+  {
+   "text": "Tu",
+   "start": 62.36,
+   "end": 62.507
+  },
+  {
+   "text": "le",
+   "start": 62.519,
+   "end": 62.629
+  },
+  {
+   "text": "surveilles",
+   "start": 62.641,
+   "end": 63.095
+  },
+  {
+   "text": "avec",
+   "start": 63.107,
+   "end": 63.34
+  },
+  {
+   "text": "le",
+   "start": 63.352,
+   "end": 63.438
+  },
+  {
+   "text": "transit.",
+   "start": 63.45,
+   "end": 64.1
+  },
+  {
+   "text": "Cinq :",
+   "start": 65.607,
+   "end": 66.109
+  },
+  {
+   "text": "l'appareil",
+   "start": 66.318,
+   "end": 66.808
+  },
+  {
+   "text": "urinaire.",
+   "start": 66.82,
+   "end": 67.433
+  },
+  {
+   "text": "Les",
+   "start": 68.278,
+   "end": 68.474
+  },
+  {
+   "text": "reins,",
+   "start": 68.486,
+   "end": 68.707
+  },
+  {
+   "text": "les",
+   "start": 69.013,
+   "end": 69.123
+  },
+  {
+   "text": "uretères",
+   "start": 69.135,
+   "end": 69.65
+  },
+  {
+   "text": "et",
+   "start": 69.662,
+   "end": 69.687
+  },
+  {
+   "text": "la",
+   "start": 69.699,
+   "end": 69.797
+  },
+  {
+   "text": "vessie",
+   "start": 69.809,
+   "end": 70.116
+  },
+  {
+   "text": "fabriquent",
+   "start": 70.128,
+   "end": 70.581
+  },
+  {
+   "text": "et",
+   "start": 70.594,
+   "end": 70.667
+  },
+  {
+   "text": "évacuent",
+   "start": 70.68,
+   "end": 71.023
+  },
+  {
+   "text": "l'urine.",
+   "start": 71.035,
+   "end": 71.55
+  },
+  {
+   "text": "Tu",
+   "start": 72.407,
+   "end": 72.555
+  },
+  {
+   "text": "le",
+   "start": 72.567,
+   "end": 72.677
+  },
+  {
+   "text": "surveilles",
+   "start": 72.689,
+   "end": 73.167
+  },
+  {
+   "text": "avec",
+   "start": 73.18,
+   "end": 73.412
+  },
+  {
+   "text": "la",
+   "start": 73.425,
+   "end": 73.535
+  },
+  {
+   "text": "diurèse.",
+   "start": 73.547,
+   "end": 74.135
+  },
+  {
+   "text": "Circuler,",
+   "start": 75.637,
+   "end": 76.287
+  },
+  {
+   "text": "respirer,",
+   "start": 76.568,
+   "end": 77.206
+  },
+  {
+   "text": "commander,",
+   "start": 77.451,
+   "end": 77.99
+  },
+  {
+   "text": "digérer,",
+   "start": 78.235,
+   "end": 78.774
+  },
+  {
+   "text": "éliminer :",
+   "start": 78.934,
+   "end": 79.436
+  },
+  {
+   "text": "cinq",
+   "start": 79.693,
+   "end": 79.951
+  },
+  {
+   "text": "appareils…",
+   "start": 79.963,
+   "end": 80.502
+  },
+  {
+   "text": "et",
+   "start": 80.833,
+   "end": 80.919
+  },
+  {
+   "text": "autant",
+   "start": 80.931,
+   "end": 81.152
+  },
+  {
+   "text": "de",
+   "start": 81.164,
+   "end": 81.262
+  },
+  {
+   "text": "surveillances.",
+   "start": 81.274,
+   "end": 81.997
+  }
+ ]
+}

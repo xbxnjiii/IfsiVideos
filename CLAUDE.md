@@ -1022,6 +1022,17 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   boucle. Voix : « pour une même mission » entendu « une main de mission » → « une seule mission » ; « Deux : le cœur, entre… »
   entendu « le terre » → « Deux : le cœur. Il est entre… ».
 
+- `Appareils` (n° 121, ≈ 83 s, format pixel plein cadre, voix gratuite d'abord, demandé : « maintenant fais la vidéo sur les
+  appareils et systèmes ») : accroche « Pouls, respiration, conscience, transit, diurèse : chaque surveillance infirmière
+  regarde un appareil du corps. Tu sais lesquels ? » (lien avec le métier : image 0 = le corps éteint, « ? » sur les 5
+  appareils, bulle « 5 SURVEILLANCES / QUEL APPAREIL ? », chaque appareil s'allume au mot de sa surveillance), définition
+  (plusieurs organes pour une grande fonction ; 11 appareils (Marieb) ; « les 5 que tu surveilles chaque jour »), puis pour
+  chacun : le corps (l'appareil allumé), sa planche avec ses organes nommés au mot, sa surveillance en bandeau
+  (cardiovasculaire : pouls et tension ; respiratoire : FR et saturation ; nerveux : conscience ; digestif : transit ;
+  urinaire : diurèse) ; fin « circuler, respirer, commander, digérer, éliminer », boucle. Gabarit local `System` (une scène =
+  un appareil) et `BodyScene`. Voix : « la tension » entendu « l'attention » → « la tension artérielle ». Des pastilles `Note`
+  à moins de ~30 images d'écart se chevauchent : une seule par passage rapide.
+
 ## Voix ElevenLabs « Laura » (choisie par le propriétaire pour les nouvelles vidéos)
 
 - Connecteur ElevenLabs : voix `Laura` (`MmafIMKg28Wr0yMh8CEB`), modèle `eleven_v4` ; l'ancien flow `6O4tHaBowSG52722wkdC` n'est plus accessible

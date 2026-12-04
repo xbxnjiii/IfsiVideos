@@ -1,0 +1,10 @@
+[
+ {"id": "intro", "rate": "+2%", "text": "Pouls, respiration, conscience, transit, diurèse : chaque surveillance infirmière regarde un appareil du corps. Tu sais lesquels ?"},
+ {"id": "definition", "rate": "+2%", "text": "Un appareil, ou système, c'est plusieurs organes qui travaillent ensemble pour une grande fonction. Ton corps en compte onze. Voici les cinq que tu surveilles chaque jour."},
+ {"id": "cardio", "rate": "+2%", "text": "Un : l'appareil cardiovasculaire. Le cœur, les artères et les veines font circuler le sang. Tu le surveilles avec le pouls et la tension artérielle."},
+ {"id": "respi", "rate": "+2%", "text": "Deux : l'appareil respiratoire. La trachée, les bronches et les poumons apportent l'oxygène. Tu le surveilles avec la fréquence respiratoire et la saturation."},
+ {"id": "nerveux", "rate": "+2%", "text": "Trois : le système nerveux. Le cerveau, la moelle et les nerfs reçoivent les messages et commandent le corps. Tu le surveilles avec l'état de conscience."},
+ {"id": "digestif", "rate": "+2%", "text": "Quatre : l'appareil digestif. L'œsophage, l'estomac, les intestins et le foie transforment les aliments. Tu le surveilles avec le transit."},
+ {"id": "urinaire", "rate": "+2%", "text": "Cinq : l'appareil urinaire. Les reins, les uretères et la vessie fabriquent et évacuent l'urine. Tu le surveilles avec la diurèse."},
+ {"id": "fin", "rate": "+2%", "text": "Circuler, respirer, commander, digérer, éliminer : cinq appareils… et autant de surveillances."}
+]

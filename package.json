@@ -134,7 +134,8 @@
     "render:taille": "remotion render Taille out/117-taille.mp4",
     "render:imc": "remotion render IMC out/118-imc.mp4",
     "render:tissus": "remotion render Tissus out/119-tissus.mp4",
-    "render:organes": "remotion render Organes out/120-organes.mp4"
+    "render:organes": "remotion render Organes out/120-organes.mp4",
+    "render:appareils": "remotion render Appareils out/121-appareils.mp4"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.532",
