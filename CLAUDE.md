@@ -968,9 +968,7 @@ script), « en France » / « le 15 (ou le numéro d'urgence de ton pays) ». Ca
   Plonger directement à fort zoom (s 16) : à s ≈ 6 le muscle n'est que des rayures (plan vide).
   **Accroche v2 de la n° 84 (les ions 2/2)** (5 décembre 2026, demandée : « anime une crampe, nouvelle voix, puis pose
   l'objectif ») : nouveau texte « Ohh… une crampe ? Et si c'était un ion qui manque dans ton sang ? Calcium, phosphore,
-  magnésium, bicarbonates : on décode ces quatre ions du tube jaune. » — **voix de l'intro en edge-tts provisoire**
-  (connecteur ElevenLabs indisponible ce jour-là ; le propriétaire valide d'avance la prise Laura de l'intro seule, ≈ 160
-  crédits, à recoller puis réaligner). Le bras (`armOutside`) est **plus détaillé** (demandé : « davantage de détails aux
+  magnésium, bicarbonates : on décode ces quatre ions du tube jaune. » — voix de l'intro **Laura** (174 crédits, une prise ; recollée devant le reste de la voix Laura, alignement d'origine du reste gardé et décalé, `align_voice` ayant mal calé la fin du phosphore ; Whisper entend « crompe » pour « crampe » dans cette prise, le reste est net). Le bras (`armOutside`) est **plus détaillé** (demandé : « davantage de détails aux
   membres ») : biceps / triceps en volume, éclairage cylindrique, veines, plis du coude et du poignet, poing à 4 doigts,
   ongles et pouce, manche à plis et surpiqûre, haltère moleté ; `armOutside({f, cramp, drop})` : boule de crampe qui
   rougit et tremble, l'haltère tombe. `muscleInside` : `ions` (4 ions entre les fibres, `ION4`), `missing` / `gone`,
