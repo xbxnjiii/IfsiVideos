@@ -16,7 +16,7 @@ export const PlanchePixelCam: React.FC<PlanchePixelCamProps> = ({world, x, y, s,
 		<PixelFull
 			scan={false}
 			draw={(g, f) => {
-				const sh = world === 'muscle' ? muscleInside({f, s, flow: f * 0.6, ...st}) : world === 'arm' ? armOutside() : world === 'heart' ? heartInside({f, s, flow: f * 0.6, ...st}) : world === 'liver' ? liverInside({f, s, flow: f * 0.6, ...st}) : world === 'torso' ? torsoOutside() : world === 'legs' ? legsWorld({f, ...(st.a as object)}, {f, ...(st.b as object)}) : world === 'out' ? footOutside({f, ...st}) : footInside({f, flow: f * 0.6, ...st});
+				const sh = world === 'muscle' ? muscleInside({f, s, flow: f * 0.6, ...st}) : world === 'arm' ? armOutside({f, ...st}) : world === 'heart' ? heartInside({f, s, flow: f * 0.6, ...st}) : world === 'liver' ? liverInside({f, s, flow: f * 0.6, ...st}) : world === 'torso' ? torsoOutside() : world === 'legs' ? legsWorld({f, ...(st.a as object)}, {f, ...(st.b as object)}) : world === 'out' ? footOutside({f, ...st}) : footInside({f, flow: f * 0.6, ...st});
 				shadeInto(g, {x, y, s}, sh);
 			}}
 		/>

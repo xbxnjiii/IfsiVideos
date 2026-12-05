@@ -1,788 +1,803 @@
 {
  "voice": "pad-tube-jaune-ions-2.wav",
- "duration": 59.203,
+ "duration": 61.303,
  "sections": [
   {
    "id": "intro",
-   "start": 0.0,
-   "end": 8.4
+   "start": 0.099,
+   "end": 10.502
   },
   {
    "id": "calcium",
-   "start": 9.273,
-   "end": 19.382
+   "start": 11.373,
+   "end": 21.482
   },
   {
    "id": "phosphore",
-   "start": 20.209,
-   "end": 28.52
+   "start": 22.309,
+   "end": 30.62
   },
   {
    "id": "magnesium",
-   "start": 29.393,
-   "end": 39.848
+   "start": 31.493,
+   "end": 41.948
   },
   {
    "id": "bicar",
-   "start": 40.66,
-   "end": 50.616
+   "start": 42.76,
+   "end": 52.716
   },
   {
    "id": "fin",
-   "start": 51.417,
-   "end": 59.0
+   "start": 53.517,
+   "end": 61.1
   }
  ],
  "words": [
   {
+   "text": "Ohh…",
+   "start": 0.099,
+   "end": 0.246
+  },
+  {
+   "text": "une",
+   "start": 0.43,
+   "end": 0.565
+  },
+  {
+   "text": "crampe ?",
+   "start": 0.577,
+   "end": 1.067
+  },
+  {
+   "text": "Et",
+   "start": 1.912,
+   "end": 2.047
+  },
+  {
+   "text": "si",
+   "start": 2.059,
+   "end": 2.23
+  },
+  {
+   "text": "c'était",
+   "start": 2.243,
+   "end": 2.537
+  },
+  {
+   "text": "un",
+   "start": 2.549,
+   "end": 2.721
+  },
+  {
+   "text": "ion",
+   "start": 2.733,
+   "end": 3.039
+  },
+  {
+   "text": "qui",
+   "start": 3.051,
+   "end": 3.186
+  },
+  {
+   "text": "manque",
+   "start": 3.199,
+   "end": 3.456
+  },
+  {
+   "text": "dans",
+   "start": 3.468,
+   "end": 3.615
+  },
+  {
+   "text": "ton",
+   "start": 3.627,
+   "end": 3.787
+  },
+  {
+   "text": "sang ?",
+   "start": 3.799,
+   "end": 4.081
+  },
+  {
    "text": "Calcium,",
-   "start": 0.0,
-   "end": 0.68
+   "start": 4.926,
+   "end": 5.588
   },
   {
    "text": "phosphore,",
-   "start": 0.82,
-   "end": 1.4
+   "start": 5.858,
+   "end": 6.495
   },
   {
    "text": "magnésium,",
-   "start": 1.56,
-   "end": 2.08
+   "start": 6.74,
+   "end": 7.451
   },
   {
-   "text": "bicarbonates :",
-   "start": 2.22,
-   "end": 3.1
+   "text": "bicarbonates :",
+   "start": 7.696,
+   "end": 8.395
+  },
+  {
+   "text": "on",
+   "start": 8.676,
+   "end": 8.738
+  },
+  {
+   "text": "décode",
+   "start": 8.75,
+   "end": 9.167
+  },
+  {
+   "text": "ces",
+   "start": 9.179,
+   "end": 9.314
   },
   {
    "text": "quatre",
-   "start": 3.32,
-   "end": 3.58
+   "start": 9.326,
+   "end": 9.62
   },
   {
    "text": "ions",
-   "start": 3.58,
-   "end": 3.74
+   "start": 9.632,
+   "end": 9.743
   },
   {
-   "text": "plus",
-   "start": 3.74,
-   "end": 4.1
+   "text": "du",
+   "start": 9.755,
+   "end": 9.865
   },
   {
-   "text": "discrets…",
-   "start": 4.1,
-   "end": 4.54
+   "text": "tube",
+   "start": 9.877,
+   "end": 10.049
   },
   {
-   "text": "mais",
-   "start": 4.76,
-   "end": 5.0
-  },
-  {
-   "text": "un",
-   "start": 5.0,
-   "end": 5.28
-  },
-  {
-   "text": "seul",
-   "start": 5.28,
-   "end": 5.42
-  },
-  {
-   "text": "de",
-   "start": 5.42,
-   "end": 5.66
-  },
-  {
-   "text": "travers",
-   "start": 5.66,
-   "end": 5.92
-  },
-  {
-   "text": "peut",
-   "start": 5.92,
-   "end": 6.12
-  },
-  {
-   "text": "donner",
-   "start": 6.12,
-   "end": 6.3
-  },
-  {
-   "text": "des",
-   "start": 6.3,
-   "end": 6.56
-  },
-  {
-   "text": "crampes,",
-   "start": 6.56,
-   "end": 6.94
-  },
-  {
-   "text": "ou",
-   "start": 7.04,
-   "end": 7.24
-  },
-  {
-   "text": "pire.",
-   "start": 7.24,
-   "end": 7.72
-  },
-  {
-   "text": "Tu",
-   "start": 7.92,
-   "end": 8.04
-  },
-  {
-   "text": "les",
-   "start": 8.04,
-   "end": 8.26
-  },
-  {
-   "text": "connais ?",
-   "start": 8.26,
-   "end": 8.4
+   "text": "jaune.",
+   "start": 10.061,
+   "end": 10.502
   },
   {
    "text": "Un :",
-   "start": 9.273,
-   "end": 9.52
+   "start": 11.373,
+   "end": 11.62
   },
   {
    "text": "le",
-   "start": 9.82,
-   "end": 10.08
-  },
-  {
-   "text": "calcium,",
-   "start": 10.08,
-   "end": 10.52
-  },
-  {
-   "text": "pour",
-   "start": 10.82,
-   "end": 10.94
-  },
-  {
-   "text": "les",
-   "start": 10.94,
-   "end": 11.16
-  },
-  {
-   "text": "os,",
-   "start": 11.16,
-   "end": 11.32
-  },
-  {
-   "text": "les",
-   "start": 11.52,
-   "end": 11.72
-  },
-  {
-   "text": "muscles",
-   "start": 11.72,
-   "end": 12.0
-  },
-  {
-   "text": "et",
-   "start": 12.0,
+   "start": 11.92,
    "end": 12.18
   },
   {
-   "text": "le",
+   "text": "calcium,",
    "start": 12.18,
-   "end": 12.38
-  },
-  {
-   "text": "cœur.",
-   "start": 12.38,
-   "end": 12.68
-  },
-  {
-   "text": "La",
-   "start": 13.12,
-   "end": 13.3
-  },
-  {
-   "text": "norme :",
-   "start": 13.3,
-   "end": 13.82
-  },
-  {
-   "text": "de",
-   "start": 13.88,
-   "end": 14.14
-  },
-  {
-   "text": "deux",
-   "start": 14.14,
-   "end": 14.3
-  },
-  {
-   "text": "virgule",
-   "start": 14.3,
-   "end": 14.35
-  },
-  {
-   "text": "deux",
-   "start": 14.3,
-   "end": 14.86
-  },
-  {
-   "text": "à",
-   "start": 14.86,
-   "end": 15.02
-  },
-  {
-   "text": "deux",
-   "start": 15.02,
-   "end": 15.28
-  },
-  {
-   "text": "virgule",
-   "start": 15.28,
-   "end": 15.33
-  },
-  {
-   "text": "six",
-   "start": 15.28,
-   "end": 15.84
-  },
-  {
-   "text": "millimoles",
-   "start": 15.84,
-   "end": 16.22
-  },
-  {
-   "text": "par",
-   "start": 16.22,
-   "end": 16.44
-  },
-  {
-   "text": "litre.",
-   "start": 16.44,
-   "end": 16.96
-  },
-  {
-   "text": "Trop",
-   "start": 17.14,
-   "end": 17.34
-  },
-  {
-   "text": "bas :",
-   "start": 17.34,
-   "end": 17.56
-  },
-  {
-   "text": "des",
-   "start": 17.88,
-   "end": 18.1
-  },
-  {
-   "text": "fourmillements",
-   "start": 18.1,
-   "end": 18.62
-  },
-  {
-   "text": "et",
-   "start": 18.62,
-   "end": 18.84
-  },
-  {
-   "text": "des",
-   "start": 18.84,
-   "end": 19.02
-  },
-  {
-   "text": "crampes.",
-   "start": 19.02,
-   "end": 19.382
-  },
-  {
-   "text": "Deux :",
-   "start": 20.209,
-   "end": 20.64
-  },
-  {
-   "text": "le",
-   "start": 20.86,
-   "end": 21.1
-  },
-  {
-   "text": "phosphore,",
-   "start": 21.1,
-   "end": 21.66
-  },
-  {
-   "text": "le",
-   "start": 21.86,
-   "end": 22.12
-  },
-  {
-   "text": "partenaire",
-   "start": 22.12,
-   "end": 22.52
-  },
-  {
-   "text": "du",
-   "start": 22.52,
-   "end": 22.66
-  },
-  {
-   "text": "calcium",
-   "start": 22.66,
-   "end": 22.98
-  },
-  {
-   "text": "dans",
-   "start": 22.98,
-   "end": 23.16
-  },
-  {
-   "text": "les",
-   "start": 23.16,
-   "end": 23.32
-  },
-  {
-   "text": "os.",
-   "start": 23.32,
-   "end": 23.52
-  },
-  {
-   "text": "La",
-   "start": 23.82,
-   "end": 24.06
-  },
-  {
-   "text": "norme :",
-   "start": 24.06,
-   "end": 24.54
-  },
-  {
-   "text": "de",
-   "start": 24.62,
-   "end": 24.82
-  },
-  {
-   "text": "zéro",
-   "start": 24.82,
-   "end": 24.82
-  },
-  {
-   "text": "virgule",
-   "start": 24.82,
-   "end": 25.08
-  },
-  {
-   "text": "huit",
-   "start": 25.08,
-   "end": 25.68
-  },
-  {
-   "text": "à",
-   "start": 25.68,
-   "end": 25.86
-  },
-  {
-   "text": "un",
-   "start": 25.86,
-   "end": 26.1
-  },
-  {
-   "text": "virgule",
-   "start": 26.1,
-   "end": 26.15
-  },
-  {
-   "text": "trois.",
-   "start": 26.1,
-   "end": 26.7
-  },
-  {
-   "text": "Il",
-   "start": 26.9,
-   "end": 27.26
-  },
-  {
-   "text": "monte",
-   "start": 27.26,
-   "end": 27.44
-  },
-  {
-   "text": "quand",
-   "start": 27.44,
-   "end": 27.62
-  },
-  {
-   "text": "les",
-   "start": 27.62,
-   "end": 27.76
-  },
-  {
-   "text": "reins",
-   "start": 27.76,
-   "end": 27.9
-  },
-  {
-   "text": "filtrent",
-   "start": 27.9,
-   "end": 28.28
-  },
-  {
-   "text": "mal.",
-   "start": 28.28,
-   "end": 28.52
-  },
-  {
-   "text": "Trois :",
-   "start": 29.393,
-   "end": 29.64
-  },
-  {
-   "text": "le",
-   "start": 29.98,
-   "end": 30.26
-  },
-  {
-   "text": "magnésium,",
-   "start": 30.26,
-   "end": 30.92
+   "end": 12.62
   },
   {
    "text": "pour",
-   "start": 31.12,
-   "end": 31.22
+   "start": 12.92,
+   "end": 13.04
   },
   {
    "text": "les",
-   "start": 31.22,
-   "end": 31.46
+   "start": 13.04,
+   "end": 13.26
   },
   {
-   "text": "nerfs,",
-   "start": 31.46,
-   "end": 31.74
+   "text": "os,",
+   "start": 13.26,
+   "end": 13.42
   },
   {
    "text": "les",
-   "start": 31.94,
-   "end": 32.14
+   "start": 13.62,
+   "end": 13.82
   },
   {
    "text": "muscles",
-   "start": 32.14,
-   "end": 32.42
+   "start": 13.82,
+   "end": 14.1
   },
   {
    "text": "et",
-   "start": 32.42,
-   "end": 32.64
+   "start": 14.1,
+   "end": 14.28
   },
   {
    "text": "le",
-   "start": 32.64,
-   "end": 32.82
+   "start": 14.28,
+   "end": 14.48
   },
   {
    "text": "cœur.",
-   "start": 32.82,
-   "end": 33.16
+   "start": 14.48,
+   "end": 14.78
   },
   {
    "text": "La",
-   "start": 33.6,
-   "end": 33.7
+   "start": 15.22,
+   "end": 15.4
   },
   {
    "text": "norme :",
-   "start": 33.7,
-   "end": 34.22
+   "start": 15.4,
+   "end": 15.92
   },
   {
    "text": "de",
-   "start": 34.42,
-   "end": 34.54
+   "start": 15.98,
+   "end": 16.24
   },
   {
-   "text": "zéro",
-   "start": 34.54,
-   "end": 34.74
+   "text": "deux",
+   "start": 16.24,
+   "end": 16.4
   },
   {
    "text": "virgule",
-   "start": 34.74,
-   "end": 34.74
+   "start": 16.4,
+   "end": 16.45
   },
   {
-   "text": "soixante-quinze",
-   "start": 34.74,
-   "end": 35.44
+   "text": "deux",
+   "start": 16.4,
+   "end": 16.96
   },
   {
    "text": "à",
-   "start": 35.44,
-   "end": 35.88
+   "start": 16.96,
+   "end": 17.12
   },
   {
-   "text": "un.",
-   "start": 35.88,
-   "end": 36.26
+   "text": "deux",
+   "start": 17.12,
+   "end": 17.38
+  },
+  {
+   "text": "virgule",
+   "start": 17.38,
+   "end": 17.43
+  },
+  {
+   "text": "six",
+   "start": 17.38,
+   "end": 17.94
+  },
+  {
+   "text": "millimoles",
+   "start": 17.94,
+   "end": 18.32
+  },
+  {
+   "text": "par",
+   "start": 18.32,
+   "end": 18.54
+  },
+  {
+   "text": "litre.",
+   "start": 18.54,
+   "end": 19.06
   },
   {
    "text": "Trop",
-   "start": 36.66,
-   "end": 36.82
+   "start": 19.24,
+   "end": 19.44
   },
   {
-   "text": "bas,",
-   "start": 36.82,
-   "end": 37.02
-  },
-  {
-   "text": "il",
-   "start": 37.18,
-   "end": 37.4
-  },
-  {
-   "text": "donne",
-   "start": 37.4,
-   "end": 37.56
+   "text": "bas :",
+   "start": 19.44,
+   "end": 19.66
   },
   {
    "text": "des",
-   "start": 37.56,
-   "end": 37.82
+   "start": 19.98,
+   "end": 20.2
   },
   {
-   "text": "crampes…",
-   "start": 37.82,
-   "end": 38.26
+   "text": "fourmillements",
+   "start": 20.2,
+   "end": 20.72
   },
   {
    "text": "et",
-   "start": 38.26,
-   "end": 38.48
+   "start": 20.72,
+   "end": 20.94
   },
   {
-   "text": "empêche",
-   "start": 38.48,
-   "end": 38.76
+   "text": "des",
+   "start": 20.94,
+   "end": 21.12
   },
   {
-   "text": "le",
-   "start": 38.76,
-   "end": 38.94
+   "text": "crampes.",
+   "start": 21.12,
+   "end": 21.482
   },
   {
-   "text": "potassium",
-   "start": 38.94,
-   "end": 39.28
-  },
-  {
-   "text": "de",
-   "start": 39.28,
-   "end": 39.54
-  },
-  {
-   "text": "remonter.",
-   "start": 39.54,
-   "end": 39.848
-  },
-  {
-   "text": "Quatre :",
-   "start": 40.66,
-   "end": 41.1
-  },
-  {
-   "text": "les",
-   "start": 41.32,
-   "end": 41.56
-  },
-  {
-   "text": "bicarbonates,",
-   "start": 41.56,
-   "end": 42.26
+   "text": "Deux :",
+   "start": 22.309,
+   "end": 22.74
   },
   {
    "text": "le",
-   "start": 42.5,
-   "end": 42.78
-  },
-  {
-   "text": "tampon",
-   "start": 42.78,
-   "end": 43.1
-  },
-  {
-   "text": "contre",
-   "start": 43.1,
-   "end": 43.34
-  },
-  {
-   "text": "l'acidité.",
-   "start": 43.34,
-   "end": 43.98
-  },
-  {
-   "text": "La",
-   "start": 44.36,
-   "end": 44.54
-  },
-  {
-   "text": "norme :",
-   "start": 44.54,
-   "end": 45.02
-  },
-  {
-   "text": "de",
-   "start": 45.2,
-   "end": 45.26
-  },
-  {
-   "text": "vingt-deux",
-   "start": 45.26,
-   "end": 45.62
-  },
-  {
-   "text": "à",
-   "start": 45.62,
-   "end": 45.86
-  },
-  {
-   "text": "trente.",
-   "start": 45.86,
-   "end": 46.4
-  },
-  {
-   "text": "Trop",
-   "start": 46.7,
-   "end": 46.88
-  },
-  {
-   "text": "bas,",
-   "start": 46.88,
-   "end": 47.14
-  },
-  {
-   "text": "le",
-   "start": 47.36,
-   "end": 47.54
-  },
-  {
-   "text": "sang",
-   "start": 47.54,
-   "end": 47.66
-  },
-  {
-   "text": "devient",
-   "start": 47.66,
-   "end": 48.0
-  },
-  {
-   "text": "trop",
-   "start": 48.0,
-   "end": 48.32
-  },
-  {
-   "text": "acide,",
-   "start": 48.32,
-   "end": 48.76
-  },
-  {
-   "text": "comme",
-   "start": 48.9,
-   "end": 49.06
-  },
-  {
-   "text": "dans",
-   "start": 49.06,
-   "end": 49.24
-  },
-  {
-   "text": "l'acidocétose",
-   "start": 49.24,
-   "end": 49.88
-  },
-  {
-   "text": "du",
-   "start": 49.88,
-   "end": 50.12
-  },
-  {
-   "text": "diabétique.",
-   "start": 50.12,
-   "end": 50.616
-  },
-  {
-   "text": "Calcium,",
-   "start": 51.417,
-   "end": 52.02
+   "start": 22.96,
+   "end": 23.2
   },
   {
    "text": "phosphore,",
-   "start": 52.18,
-   "end": 52.78
+   "start": 23.2,
+   "end": 23.76
+  },
+  {
+   "text": "le",
+   "start": 23.96,
+   "end": 24.22
+  },
+  {
+   "text": "partenaire",
+   "start": 24.22,
+   "end": 24.62
+  },
+  {
+   "text": "du",
+   "start": 24.62,
+   "end": 24.76
+  },
+  {
+   "text": "calcium",
+   "start": 24.76,
+   "end": 25.08
+  },
+  {
+   "text": "dans",
+   "start": 25.08,
+   "end": 25.26
+  },
+  {
+   "text": "les",
+   "start": 25.26,
+   "end": 25.42
+  },
+  {
+   "text": "os.",
+   "start": 25.42,
+   "end": 25.62
+  },
+  {
+   "text": "La",
+   "start": 25.92,
+   "end": 26.16
+  },
+  {
+   "text": "norme :",
+   "start": 26.16,
+   "end": 26.64
+  },
+  {
+   "text": "de",
+   "start": 26.72,
+   "end": 26.92
+  },
+  {
+   "text": "zéro",
+   "start": 26.92,
+   "end": 26.92
+  },
+  {
+   "text": "virgule",
+   "start": 26.92,
+   "end": 27.18
+  },
+  {
+   "text": "huit",
+   "start": 27.18,
+   "end": 27.78
+  },
+  {
+   "text": "à",
+   "start": 27.78,
+   "end": 27.96
+  },
+  {
+   "text": "un",
+   "start": 27.96,
+   "end": 28.2
+  },
+  {
+   "text": "virgule",
+   "start": 28.2,
+   "end": 28.25
+  },
+  {
+   "text": "trois.",
+   "start": 28.2,
+   "end": 28.8
+  },
+  {
+   "text": "Il",
+   "start": 29.0,
+   "end": 29.36
+  },
+  {
+   "text": "monte",
+   "start": 29.36,
+   "end": 29.54
+  },
+  {
+   "text": "quand",
+   "start": 29.54,
+   "end": 29.72
+  },
+  {
+   "text": "les",
+   "start": 29.72,
+   "end": 29.86
+  },
+  {
+   "text": "reins",
+   "start": 29.86,
+   "end": 30.0
+  },
+  {
+   "text": "filtrent",
+   "start": 30.0,
+   "end": 30.38
+  },
+  {
+   "text": "mal.",
+   "start": 30.38,
+   "end": 30.62
+  },
+  {
+   "text": "Trois :",
+   "start": 31.493,
+   "end": 31.74
+  },
+  {
+   "text": "le",
+   "start": 32.08,
+   "end": 32.36
   },
   {
    "text": "magnésium,",
-   "start": 52.94,
-   "end": 53.5
+   "start": 32.36,
+   "end": 33.02
   },
   {
-   "text": "bicarbonates :",
-   "start": 53.64,
-   "end": 54.38
+   "text": "pour",
+   "start": 33.22,
+   "end": 33.32
   },
   {
-   "text": "l'ionogramme",
-   "start": 54.62,
-   "end": 55.18
+   "text": "les",
+   "start": 33.32,
+   "end": 33.56
   },
   {
-   "text": "est",
-   "start": 55.18,
-   "end": 55.5
+   "text": "nerfs,",
+   "start": 33.56,
+   "end": 33.84
   },
   {
-   "text": "complet.",
-   "start": 55.5,
-   "end": 55.68
+   "text": "les",
+   "start": 34.04,
+   "end": 34.24
   },
   {
-   "text": "Prochaine",
-   "start": 55.68,
-   "end": 56.44
-  },
-  {
-   "text": "vidéo :",
-   "start": 56.44,
-   "end": 56.8
-  },
-  {
-   "text": "la",
-   "start": 57.16,
-   "end": 57.38
-  },
-  {
-   "text": "CRP",
-   "start": 57.38,
-   "end": 57.88
+   "text": "muscles",
+   "start": 34.24,
+   "end": 34.52
   },
   {
    "text": "et",
-   "start": 57.88,
-   "end": 58.04
+   "start": 34.52,
+   "end": 34.74
+  },
+  {
+   "text": "le",
+   "start": 34.74,
+   "end": 34.92
+  },
+  {
+   "text": "cœur.",
+   "start": 34.92,
+   "end": 35.26
+  },
+  {
+   "text": "La",
+   "start": 35.7,
+   "end": 35.8
+  },
+  {
+   "text": "norme :",
+   "start": 35.8,
+   "end": 36.32
+  },
+  {
+   "text": "de",
+   "start": 36.52,
+   "end": 36.64
+  },
+  {
+   "text": "zéro",
+   "start": 36.64,
+   "end": 36.84
+  },
+  {
+   "text": "virgule",
+   "start": 36.84,
+   "end": 36.84
+  },
+  {
+   "text": "soixante-quinze",
+   "start": 36.84,
+   "end": 37.54
+  },
+  {
+   "text": "à",
+   "start": 37.54,
+   "end": 37.98
+  },
+  {
+   "text": "un.",
+   "start": 37.98,
+   "end": 38.36
+  },
+  {
+   "text": "Trop",
+   "start": 38.76,
+   "end": 38.92
+  },
+  {
+   "text": "bas,",
+   "start": 38.92,
+   "end": 39.12
+  },
+  {
+   "text": "il",
+   "start": 39.28,
+   "end": 39.5
+  },
+  {
+   "text": "donne",
+   "start": 39.5,
+   "end": 39.66
+  },
+  {
+   "text": "des",
+   "start": 39.66,
+   "end": 39.92
+  },
+  {
+   "text": "crampes…",
+   "start": 39.92,
+   "end": 40.36
+  },
+  {
+   "text": "et",
+   "start": 40.36,
+   "end": 40.58
+  },
+  {
+   "text": "empêche",
+   "start": 40.58,
+   "end": 40.86
+  },
+  {
+   "text": "le",
+   "start": 40.86,
+   "end": 41.04
+  },
+  {
+   "text": "potassium",
+   "start": 41.04,
+   "end": 41.38
+  },
+  {
+   "text": "de",
+   "start": 41.38,
+   "end": 41.64
+  },
+  {
+   "text": "remonter.",
+   "start": 41.64,
+   "end": 41.948
+  },
+  {
+   "text": "Quatre :",
+   "start": 42.76,
+   "end": 43.2
+  },
+  {
+   "text": "les",
+   "start": 43.42,
+   "end": 43.66
+  },
+  {
+   "text": "bicarbonates,",
+   "start": 43.66,
+   "end": 44.36
+  },
+  {
+   "text": "le",
+   "start": 44.6,
+   "end": 44.88
+  },
+  {
+   "text": "tampon",
+   "start": 44.88,
+   "end": 45.2
+  },
+  {
+   "text": "contre",
+   "start": 45.2,
+   "end": 45.44
+  },
+  {
+   "text": "l'acidité.",
+   "start": 45.44,
+   "end": 46.08
+  },
+  {
+   "text": "La",
+   "start": 46.46,
+   "end": 46.64
+  },
+  {
+   "text": "norme :",
+   "start": 46.64,
+   "end": 47.12
+  },
+  {
+   "text": "de",
+   "start": 47.3,
+   "end": 47.36
+  },
+  {
+   "text": "vingt-deux",
+   "start": 47.36,
+   "end": 47.72
+  },
+  {
+   "text": "à",
+   "start": 47.72,
+   "end": 47.96
+  },
+  {
+   "text": "trente.",
+   "start": 47.96,
+   "end": 48.5
+  },
+  {
+   "text": "Trop",
+   "start": 48.8,
+   "end": 48.98
+  },
+  {
+   "text": "bas,",
+   "start": 48.98,
+   "end": 49.24
+  },
+  {
+   "text": "le",
+   "start": 49.46,
+   "end": 49.64
+  },
+  {
+   "text": "sang",
+   "start": 49.64,
+   "end": 49.76
+  },
+  {
+   "text": "devient",
+   "start": 49.76,
+   "end": 50.1
+  },
+  {
+   "text": "trop",
+   "start": 50.1,
+   "end": 50.42
+  },
+  {
+   "text": "acide,",
+   "start": 50.42,
+   "end": 50.86
+  },
+  {
+   "text": "comme",
+   "start": 51.0,
+   "end": 51.16
+  },
+  {
+   "text": "dans",
+   "start": 51.16,
+   "end": 51.34
+  },
+  {
+   "text": "l'acidocétose",
+   "start": 51.34,
+   "end": 51.98
+  },
+  {
+   "text": "du",
+   "start": 51.98,
+   "end": 52.22
+  },
+  {
+   "text": "diabétique.",
+   "start": 52.22,
+   "end": 52.716
+  },
+  {
+   "text": "Calcium,",
+   "start": 53.517,
+   "end": 54.12
+  },
+  {
+   "text": "phosphore,",
+   "start": 54.28,
+   "end": 54.88
+  },
+  {
+   "text": "magnésium,",
+   "start": 55.04,
+   "end": 55.6
+  },
+  {
+   "text": "bicarbonates :",
+   "start": 55.74,
+   "end": 56.48
+  },
+  {
+   "text": "l'ionogramme",
+   "start": 56.72,
+   "end": 57.28
+  },
+  {
+   "text": "est",
+   "start": 57.28,
+   "end": 57.6
+  },
+  {
+   "text": "complet.",
+   "start": 57.6,
+   "end": 57.78
+  },
+  {
+   "text": "Prochaine",
+   "start": 57.78,
+   "end": 58.54
+  },
+  {
+   "text": "vidéo :",
+   "start": 58.54,
+   "end": 58.9
   },
   {
    "text": "la",
-   "start": 58.04,
-   "end": 58.26
+   "start": 59.26,
+   "end": 59.48
+  },
+  {
+   "text": "CRP",
+   "start": 59.48,
+   "end": 59.98
+  },
+  {
+   "text": "et",
+   "start": 59.98,
+   "end": 60.14
+  },
+  {
+   "text": "la",
+   "start": 60.14,
+   "end": 60.36
   },
   {
    "text": "procalcitonine.",
-   "start": 58.26,
-   "end": 59.0
+   "start": 60.36,
+   "end": 61.1
   }
  ]
 }

@@ -15,52 +15,146 @@ import {LPI} from '../../brand/theme';
 import {CAP, Ion} from '../../brand/tubes';
 import {clamp} from '../../brand/ui';
 import {Seesaw} from '../tube-jaune/Scenes';
+import {AbsoluteFill} from 'remotion';
+import {Note} from '../../brand/bold';
+import {PixelFull, Px, PX, pxBubble, pxCounter, pxTag} from '../../brand/pixel';
+import {camAt, CamK, shadeScan, toScreen} from '../../brand/pixelcam';
+import {ARM_PT, ARM_VIEW, armOutside, ION4, MUSCLE_PT, muscleInside} from '../../brand/pixelmuscle';
+import {banner, label, NOTE_Y, ramp} from '../../brand/pixelshow';
 import {at} from './timeline';
 
 const S = {cap: CAP.gel, label: 'LE TUBE JAUNE · LES IONS 2/2', total: 4};
 
+/*
+ * Accroche v2 (5 décembre 2026, demandée : « anime une crampe, nouvelle voix, puis pose l'objectif de la vidéo ») : monde
+ * pixel + caméra fluide (`pixelcam.tsx`, `pixelmuscle.tsx`). Image 0 : le bras qui soulève un haltère, bulle « OHH… UNE
+ * CRAMPE ? » ; « crampe » : le biceps se noue (boule qui rougit et tremble), éclairs de douleur, l'haltère tombe ;
+ * « Et si c'était un ion qui manque » : le scan descend, la caméra plonge dans le biceps jusqu'aux fibres crispées ; les
+ * ions flottent entre les fibres, le magnésium manque ; les 4 ions s'inscrivent au mot ; « on décode ces quatre ions du
+ * tube jaune » : le tube se remplit, recul sur le bras qui se détend. L'ancienne accroche est dans git.
+ */
+const ION_ROWS: [string, string, keyof typeof ION4][] = [
+	['CA', 'CALCIUM', 'ca'],
+	['P', 'PHOSPHORE', 'p'],
+	['MG', 'MAGNESIUM', 'mg'],
+	['HCO3', 'BICARB.', 'hco3'],
+];
+
+/** éclair de douleur en zigzag */
+const bolt = (g: Px, x: number, y: number, dx: number, dy: number, len: number, col: string) => {
+	let px = x;
+	let py = y;
+	for (let i = 1; i <= 4; i++) {
+		const k = (i / 4) * len;
+		const side = (i % 2 === 0 ? 1 : -1) * 3;
+		const nx = Math.round(x + dx * k - dy * side);
+		const ny = Math.round(y + dy * k + dx * side);
+		for (const [ox, oy] of [[-1, 0], [2, 0], [0, -1], [0, 1], [1, -1], [1, 1]]) g.line(px + ox, py + oy, nx + ox, ny + oy, PX.panel);
+		g.line(px, py, nx, ny, col);
+		g.line(px + 1, py, nx + 1, ny, col);
+		px = nx;
+		py = ny;
+	}
+};
+
 export const Hook: React.FC = () => {
-	const CA = at('intro', 'calcium,');
-	const P = at('intro', 'phosphore,');
-	const MG = at('intro', 'magnésium,');
-	const BIC = at('intro', 'bicarbonates');
-	const CRAMPES = at('intro', 'crampes,');
-	const CONN = at('intro', 'connais');
+	const CRAMPE = at('intro', 'crampe');
+	const ET = at('intro', 'et');
+	const MANQUE = at('intro', 'manque');
+	const SANG = at('intro', 'sang');
+	const NAMES = [at('intro', 'calcium,'), at('intro', 'phosphore,'), at('intro', 'magnésium,'), at('intro', 'bicarbonates')];
+	const ON = at('intro', 'on');
+	const QUATRE = at('intro', 'quatre');
+	const TUBE = at('intro', 'tube');
+	const SCAN = ET;
+	const SCAN_END = SCAN + 48;
+	const keys: CamK[] = [
+		{at: 0, x: ARM_VIEW[0], y: ARM_VIEW[1], s: 0.56},
+		{at: CRAMPE - 2, x: ARM_PT[0] + 22, y: ARM_PT[1] + 6, s: 0.8, dur: 30},
+		{at: SCAN, x: ARM_PT[0] + 14, y: ARM_PT[1] + 10, s: 1.1, dur: 40},
+		{at: MANQUE + 4, x: MUSCLE_PT[0], y: MUSCLE_PT[1], s: 16, dur: 30},
+		{at: NAMES[0] - 4, x: MUSCLE_PT[0] + 0.6, y: MUSCLE_PT[1] + 1, s: 24, dur: 30},
+		{at: TUBE - 8, x: ARM_VIEW[0], y: ARM_VIEW[1], s: 0.6, dur: 28},
+	];
+	const scan = (f: number) => (f < TUBE - 8 ? ramp(f, SCAN, SCAN_END) : 1 - ramp(f, TUBE - 2, TUBE + 26));
+	const cramp = (f: number) => (f < QUATRE ? ramp(f, CRAMPE - 6, CRAMPE + 4) : 1 - ramp(f, QUATRE, TUBE + 30));
+	const drop = (f: number) => ramp(f, CRAMPE + 4, CRAMPE + 26);
+	const ions = (f: number) => ramp(f, MANQUE + 10, SANG + 12);
+	const fill = (f: number) => ramp(f, QUATRE, QUATRE + 24);
 	return (
-		<LabHook
-			series={S}
-			title={'Les *ions* (suite)\ndans le tube *jaune*'}
-			titleSize={92}
-			art={
-				<Live
-					render={(f) => (
-						<div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20}}>
-							{[
-								['Ca²⁺', CA, LPI.sky],
-								['P', P, LPI.pink],
-								['Mg²⁺', MG, LPI.pink],
-								['HCO₃⁻', BIC, LPI.sky],
-							].map(([l, t, tone]) => (
-								<div key={l as string} style={{opacity: f >= (t as number) - 4 ? 1 : 0.15}}>
-									<Ion label={l as string} size={150} tone={tone as string} fs={(l as string).length > 3 ? 0.26 : 0.36} />
-								</div>
-							))}
-						</div>
-					)}
-				/>
-			}
-			chips={[
-				{label: 'calcium', at: CA},
-				{label: 'phosphore', at: P, tone: LPI.pink},
-				{label: 'magnésium', at: MG},
-				{label: 'bicarbonates', at: BIC, tone: LPI.pink},
-			]}
-			notes={[
-				{text: 'crampes… ou pire', at: CRAMPES - 4},
-				{text: 'tu les connais ?', at: CONN - 6},
-			]}
-			punches={[CA + 1, P + 1, MG + 1, BIC + 1, CRAMPES + 1]}
-		/>
+		<AbsoluteFill>
+			<Live
+				render={(fr) => {
+					const sh = fr >= CRAMPE - 2 && fr < CRAMPE + 22 ? 0.5 + 0.5 * Math.sin(fr * 0.6) ** 2 : 0;
+					return (
+						<AbsoluteFill style={{transform: `translate(${Math.sin(fr * 2.3) * 12 * sh}px, ${Math.cos(fr * 1.9) * 8 * sh}px)`}}>
+							<PixelFull
+								scan={false}
+								fluid
+								hud={(g, f) => {
+									const c = camAt(keys, f);
+									if (f < SCAN + 6) pxBubble(g, 'OHH... UNE', 'CRAMPE ?', Infinity, 30, 13);
+									else if (f >= ON - 4) pxBubble(g, 'ON DECODE', 'CES 4 IONS !', Infinity, 30, 13);
+									else if (f < NAMES[0] - 6) pxBubble(g, 'UN ION QUI', 'MANQUE ?', Infinity, 30, 13);
+									pxTag(g, 'TUBE JAUNE');
+									pxCounter(g, 0, 4);
+									// éclairs de douleur autour du biceps
+									if (f >= CRAMPE - 4 && f < SCAN + 10) {
+										const [bx, by] = toScreen(c, 26, -84);
+										const flick = Math.floor(f / 3) % 2 === 0;
+										const R = 22 * c.s + 6;
+										[[-1, -0.6], [1, -0.8], [1.1, 0.3], [-1.1, 0.4], [0.2, -1.2]].forEach(([dx, dy], i) => {
+											const n = Math.hypot(dx, dy);
+											const col = (flick ? i % 2 === 0 : i % 2 === 1) ? PX.pink : '#FFFFFF';
+											bolt(g, Math.round(bx + (dx / n) * R), Math.round(by + (dy / n) * R), dx / n, dy / n, 20, col);
+										});
+										if (f >= CRAMPE) banner(g, 'CRAMPE !', 236);
+									}
+									// les 4 ions s'inscrivent au mot
+									ION_ROWS.forEach(([sym, name, key], i) => {
+										if (f < NAMES[i] - 2) return;
+										const y = 70 + i * 13;
+										const miss = key === 'mg' && f < ON;
+										const blink = miss && Math.floor(f / 5) % 2 === 0;
+										g.rect(62, y - 2, 114, 12, blink ? PX.pink : PX.panel);
+										g.rect(65, y + 1, 6, 6, ION4[key]);
+										g.textS(sym, 75, y, PX.text);
+										g.textS(miss && blink ? 'MANQUE ?' : name, 75 + sym.length * 8 + 6, y, PX.text);
+									});
+									if (f >= SANG - 4 && f < NAMES[0] - 2) label(g, f, SANG - 4, NAMES[0] - 2, 'ENTRE LES FIBRES', 16, 200, ...toScreen(c, MUSCLE_PT[0] + 0.3, MUSCLE_PT[1]), PX.text);
+									// le tube jaune se remplit des 4 ions
+									if (f >= QUATRE - 6) {
+										const kk = ramp(f, QUATRE - 6, QUATRE + 6);
+										const x = 146 + Math.round((1 - kk) * 40);
+										g.rect(x, 126, 22, 10, '#E2B007');
+										g.box(x, 126, 22, 10, PX.panel);
+										g.rect(x + 2, 136, 18, 70, '#EEF3FA');
+										g.box(x + 2, 136, 18, 70, PX.panel);
+										g.rect(x + 3, 170, 16, 8, '#F4F0E0');
+										g.rect(x + 3, 178, 16, 27, '#8E1B2E');
+										g.rect(x + 3, 146, 16, 24, '#F3D98A');
+										const n = Math.round(28 * fill(f));
+										for (let i = 0; i < n; i++) g.rect(x + 4 + ((i * 7) % 13), 148 + ((i * 11) % 20), 2, 2, ION4[ION_ROWS[i % 4][2]]);
+										if (kk >= 1) g.textS('TUBE', x - 2, 210, PX.text), g.textS('JAUNE', x - 8, 220, '#F5D76E');
+									}
+								}}
+								draw={(g, f) => {
+									const c = camAt(keys, f);
+									const inside = muscleInside({f, s: c.s, flow: f * 0.5, ions: ions(f), missing: 'mg', gone: f < ON ? 1 : 1 - ramp(f, ON, QUATRE + 10), cramp: cramp(f)});
+									shadeScan(g, c, armOutside({f, cramp: cramp(f), drop: drop(f)}), inside, scan(f));
+								}}
+							/>
+						</AbsoluteFill>
+					);
+				}}
+			/>
+			<Note at={ET - 2} to={ON - 4} y={NOTE_Y} size={46} tone={LPI.pink}>
+				et si un ion manquait ?
+			</Note>
+			<Note at={ON - 2} y={NOTE_Y} size={46}>
+				4 ions dans le tube jaune
+			</Note>
+		</AbsoluteFill>
 	);
 };
 
